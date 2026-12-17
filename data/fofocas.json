@@ -1,18 +1,932 @@
 {
- "updated": "2026-12-17T02:46:32.451Z",
+ "updated": "2026-12-17T09:39:39.837Z",
  "sources": 19,
- "count": 195,
+ "count": 193,
  "items": [
   {
-   "id": "v9pafg",
-   "title": "'Sede de Sangue', estrelado por Penélope Cruz e Johnny Depp, tem cartaz divulgado",
-   "summary": "Sede de Sangue, estrelado por Johnny Depp, teve o cartaz divulgado nesta quarta-feira (16) pela Paris Filmes. O filme de ação e suspense conta a história de uma bartender de iate particular e um passageiro misterioso que se envolvem com uma figura do mundo…",
-   "link": "https://revistaquem.globo.com/entretenimento/series-e-filmes/noticia/2026/12/sede-de-sangue-estrelado-por-penelope-cruz-e-johnny-depp-tem-cartaz-divulgado.ghtml",
-   "image": "https://s2-quem.glbimg.com/74ZwtluEf4jD4O65LozsX7TfkSM=/i.s3.glbimg.com/v1/AUTH_b0f0e84207c948ab8b8777be5a6a4395/internal_photos/bs/2026/B/2/YLiZYeT3eZQu2zGmdI0g/daydrinker-officialteaser-thumb-widetextless.png",
-   "date": "2026-12-17T02:40:33.000Z",
+   "id": "45oaqe",
+   "title": "Franciny Ehlke diz que ficou 'mais carente' do marido após nascimeto da filha",
+   "summary": "Franciny Ehlke está mais apegada a Tony Maleh depois do nascimento da primeira filha do casal, Zara, em 4 de novembro. A influencer e empresária falou sobre o assunto por meio de seu Instagram, na noite de quarta-feira (16), compartilhando uma foto…",
+   "link": "https://revistaquem.globo.com/noticias/noticia/2026/12/franciny-ehlke-diz-que-ficou-mais-carente-do-marido-apos-nascimeto-da-filha.ghtml",
+   "image": "https://s2-quem.glbimg.com/mhIcuqx7gM3javTjAuqjEVT8GNk=/i.s3.glbimg.com/v1/AUTH_b0f0e84207c948ab8b8777be5a6a4395/internal_photos/bs/2026/C/J/oYXrCbQDuFVmSrnfCLnw/francinyehlke-1793832279-4023274025041478297-18774670-1-.jpg",
+   "date": "2026-12-17T09:17:46.000Z",
    "source": "Quem",
    "feed": "Quem",
    "categories": [
+    "romances",
+    "teen",
+    "novidades"
+   ]
+  },
+  {
+   "id": "1i3sbt7",
+   "title": "Como será a programação aos domingos no 'BBB 27'? Entenda a mudança",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMzd1YzhSSXBXU1VqTWNqS2R1aGpwZFZIb3Z0OVMyOGNyWFNfcHhMSTFueFBvdjdsOXU2a3FWWkMyQnVvaHNic1hQV1djTXRNYjBjeld1YVZPQUtVWGd1MHhnYmpJb1ZYUzV4ZjM3d0NPMDlwQVo3bEJ6WWI0ZnhjdjF3QnJsY1JFU1c5ZUZ6WFo?oc=5",
+   "image": "",
+   "date": "2026-12-17T09:17:25.000Z",
+   "source": "Exame",
+   "feed": "Google Notícias",
+   "categories": [
+    "tv",
+    "novidades"
+   ]
+  },
+  {
+   "id": "122oj1b",
+   "title": "Plenário do STF: saiba quais ações estão na pauta desta 5ª feira",
+   "summary": "Ministros do Supremo analisam critérios para esterilização voluntária e decisão sobre início da reforma tributária em 2027",
+   "link": "https://www.poder360.com.br/poder-justica/plenario-do-stf-saiba-quais-acoes-estao-na-pauta-desta-5a-feira-16/",
+   "image": "https://static.poder360.com.br/uploads/2026/07/capas-posts-agenda-Lula-eleicoes-ministros-STF-STJ-indicadores-site-Poder360-03-scaled.jpg",
+   "date": "2026-12-17T09:15:58.000Z",
+   "source": "Poder360",
+   "feed": "Poder360",
+   "categories": [
+    "politica",
+    "novidades"
+   ]
+  },
+  {
+   "id": "hlt8ia",
+   "title": "Governo Lula: leia a agenda de ministros do governo nesta 5ª feira",
+   "summary": "Integrantes do governo têm reuniões sobre política econômica, compromissos no Planalto e eventos em Brasília, no Rio e em Natal",
+   "link": "https://www.poder360.com.br/poder-governo/governo-lula-leia-a-agenda-de-ministros-do-governo-nesta-5a-feira-21/",
+   "image": "https://static.poder360.com.br/uploads/2026/07/capas-posts-agenda-Lula-eleicoes-ministros-STF-STJ-indicadores-site-Poder360-09-scaled.jpg",
+   "date": "2026-12-17T09:15:46.000Z",
+   "source": "Poder360",
+   "feed": "Poder360",
+   "categories": [
+    "politica",
+    "festas",
+    "novidades"
+   ]
+  },
+  {
+   "id": "3o8umo",
+   "title": "Saiba quais ações estão na pauta do Congresso nesta 5ª feira",
+   "summary": "Sessão conjunta analisa diretrizes do Orçamento de 2027 e criação de comissão de segurança cibernética",
+   "link": "https://www.poder360.com.br/poder-congresso/saiba-quais-acoes-estao-na-pauta-do-congresso-nesta-5a-feira-7/",
+   "image": "https://static.poder360.com.br/uploads/2026/08/capas-posts-regulares-1200x675.png",
+   "date": "2026-12-17T09:15:39.000Z",
+   "source": "Poder360",
+   "feed": "Poder360",
+   "categories": [
+    "politica",
+    "novidades"
+   ]
+  },
+  {
+   "id": "1wulkn",
+   "title": "Agenda de Lula: leia os compromissos do presidente nesta 5ª feira",
+   "summary": "Chefe do Executivo participa de cerimônia no Planalto, sanciona projeto que institucionaliza a Força Nacional do SUS e viaja para São Paulo",
+   "link": "https://www.poder360.com.br/poder-governo/agenda-de-lula-leia-os-compromissos-do-presidente-nesta-5a-feira-10/",
+   "image": "https://static.poder360.com.br/uploads/2026/07/capas-posts-agenda-Lula-eleicoes-ministros-STF-STJ-indicadores-site-Poder360-scaled.png",
+   "date": "2026-12-17T09:15:23.000Z",
+   "source": "Poder360",
+   "feed": "Poder360",
+   "categories": [
+    "politica",
+    "novidades"
+   ]
+  },
+  {
+   "id": "1lpnvx8",
+   "title": "Por Você: Vanessa descobre namoro de Leandra e Toy e faz rapaz viver inferno",
+   "summary": "Uma tragédia anunciada acontecerá em Por Você: Vanessa (Alinne Moraes) rejeitará Toy (Rodrigo Lelis) como namorado de Leandra (Giovanna Grigio)",
+   "link": "https://noticiasdatv.uol.com.br/noticia/novelas/por-voce-vanessa-descobre-namoro-de-leandra-e-toy-e-faz-rapaz-viver-inferno-160876",
+   "image": "https://noticiasdatv.uol.com.br/media/uploads/2026/12/vanessa-alinne-moraes-por-voce-1512-1.jpg",
+   "date": "2026-12-17T09:15:00.000Z",
+   "source": "Notícias da TV",
+   "feed": "Notícias da TV",
+   "categories": [
+    "romances",
+    "novidades"
+   ]
+  },
+  {
+   "id": "349ygg",
+   "title": "Após chantagear Cesário, Celestina faz uma nova vítima em Lá na Minha Terra",
+   "summary": "Celestina (Lilia Cabral) colocará em prática um plano para arrancar dinheiro de Ismália (Camila Morgado) em Lá na Minha Terra. Confira resumo",
+   "link": "https://noticiasdatv.uol.com.br/noticia/novelas/apos-chantagear-cesario-celestina-faz-uma-nova-vitima-em-la-na-minha-terra-160976",
+   "image": "https://noticiasdatv.uol.com.br/media/uploads/2026/12/globo-la-na-minha-terra-celestina-cena-novela.jpg",
+   "date": "2026-12-17T09:15:00.000Z",
+   "source": "Notícias da TV",
+   "feed": "Notícias da TV",
+   "categories": [
+    "tv",
+    "novidades"
+   ]
+  },
+  {
+   "id": "65ghin",
+   "title": "Quem Ama Cuida recupera vídeos inéditos de casamento para desvendar assassinato",
+   "summary": "Quem Ama Cuida voltará à noite mais importante de sua história para esquentar a reta final. Saiba detalhes do que vai acontecer na novela das nove",
+   "link": "https://noticiasdatv.uol.com.br/noticia/novelas/quem-ama-cuida-recupera-videos-ineditos-de-casamento-para-desvendar-assassinato-160982",
+   "image": "https://noticiasdatv.uol.com.br/media/uploads/artigos_2024/globo-quem-ama-cuida-adriana-arthur-cena-novela-1.jpeg",
+   "date": "2026-12-17T09:15:00.000Z",
+   "source": "Notícias da TV",
+   "feed": "Notícias da TV",
+   "categories": [
+    "romances",
+    "tv",
+    "novidades"
+   ]
+  },
+  {
+   "id": "1m5h7bg",
+   "title": "Fim de uma era: YouTube avança e streaming passa a Globo em todo o país",
+   "summary": "Grupo que reúne YouTube e plataformas teve 31,2% dos televisores ligados em novembro, contra 31,1% da Globo; TV aberta perde 7% em 2026",
+   "link": "https://noticiasdatv.uol.com.br/noticia/daniel-castro/fim-de-uma-era-youtube-avanca-e-streaming-passa-a-globo-em-todo-o-pais-160983",
+   "image": "https://noticiasdatv.uol.com.br/media/uploads/2026/12/neymar-craque-neto-donos-da-bola-band-reproducao.jpg",
+   "date": "2026-12-17T09:10:00.000Z",
+   "source": "Notícias da TV",
+   "feed": "Notícias da TV",
+   "categories": [
+    "tv",
+    "novidades"
+   ]
+  },
+  {
+   "id": "1rk4vd6",
+   "title": "Saiba quais indicadores saem nesta 5ª feira",
+   "summary": "Banco Central, IFI, CNC e CNI divulgam relatórios e dados; exterior tem decisões de juros na Zona do Euro, Reino Unido e México",
+   "link": "https://www.poder360.com.br/poder-economia/saiba-quais-indicadores-saem-nesta-5a-feira/",
+   "image": "https://static.poder360.com.br/uploads/2026/12/indicadores-17dez.png",
+   "date": "2026-12-17T09:00:53.000Z",
+   "source": "Poder360",
+   "feed": "Poder360",
+   "categories": [
+    "politica",
+    "novidades"
+   ]
+  },
+  {
+   "id": "1mxgfq9",
+   "title": "Ministérios da Justiça e Segurança devem dividir o mesmo prédio",
+   "summary": "Equipes ocuparão áreas distintas do edifício em Brasília; reorganização física acompanha separação administrativa",
+   "link": "https://www.poder360.com.br/poder-governo/ministerios-da-justica-e-seguranca-devem-dividir-o-mesmo-predio/",
+   "image": "https://static.poder360.com.br/uploads/2021/12/ministerio_da_justica.jpeg",
+   "date": "2026-12-17T09:00:47.000Z",
+   "source": "Poder360",
+   "feed": "Poder360",
+   "categories": [
+    "politica",
+    "novidades"
+   ]
+  },
+  {
+   "id": "4msq14",
+   "title": "69% citam inflação ou juros como maiores preocupações para a economia",
+   "summary": "Pesquisa PoderData mostra que 37% afirmam que o aumento de preços é a principal preocupação econômica, enquanto 32% mencionam os juros altos",
+   "link": "https://www.poder360.com.br/poderdata/69-citam-inflacao-ou-juros-como-maiores-preocupacoes-para-a-economia/",
+   "image": "https://static.poder360.com.br/uploads/2026/12/pd-tema-preocupantes-16-dez-2026-01-scaled.png",
+   "date": "2026-12-17T09:00:34.000Z",
+   "source": "Poder360",
+   "feed": "Poder360",
+   "categories": [
+    "politica",
+    "novidades"
+   ]
+  },
+  {
+   "id": "qyyn4q",
+   "title": "Look do dia: Florence Pugh e seu maxi casaco amarelo escultural",
+   "summary": "Atriz aposta no contraste dramático do preto clássico com volume escultural Dolce&Gabbana na estreia de Avengers: Doomsday.",
+   "link": "https://capricho.abril.com.br/moda/look-do-dia-florence-pugh-e-seu-maxi-casaco-amarelo-escultural/",
+   "image": "https://capricho.abril.com.br/wp-content/uploads/2026/10/florence-pugh-penteados-tapete-vermelho-2026-1.jpg",
+   "date": "2026-12-17T09:00:23.000Z",
+   "source": "Capricho",
+   "feed": "Capricho",
+   "categories": [
+    "tv",
+    "novidades"
+   ]
+  },
+  {
+   "id": "e7mamf",
+   "title": "Sessão da Tarde hoje: Qual filme a Globo exibe nesta quinta-feira (17/12/2026)",
+   "summary": "A animação \"Minions 2: A Origem de Gru\" agita a tarde da TV Globo com muita comédia, nostalgia dos anos 1970 e confusões ao lado dos ajudantes amarelos.",
+   "link": "https://capricho.abril.com.br/entretenimento/sessao-da-tarde-hoje-qual-filme-a-globo-exibe-nesta-quinta-feira-17-12-2026/",
+   "image": "https://capricho.abril.com.br/wp-content/uploads/2026/12/Minions-2-A-Origem-de-Gru.png",
+   "date": "2026-12-17T09:00:21.000Z",
+   "source": "Capricho",
+   "feed": "Capricho",
+   "categories": [
+    "tv",
+    "novidades"
+   ]
+  },
+  {
+   "id": "1j4s1pn",
+   "title": "Copa do Brasil reduz em 1 milhão de km a distância percorrida por times",
+   "summary": "Novo critério regionalizado reduz em 82% os jogos com uso de avião e elimina voos com escala",
+   "link": "https://www.poder360.com.br/poder-sportsmkt/copa-do-brasil-reduz-em-1-milhao-de-km-o-total-de-viagens-na-1a-fase/",
+   "image": "https://static.poder360.com.br/uploads/2026/12/copa-do-brasil-reduz-viagens-aereas-distancia-percorrida-16-dez-2026-1-scaled.png",
+   "date": "2026-12-17T09:00:11.000Z",
+   "source": "Poder360",
+   "feed": "Poder360",
+   "categories": [
+    "politica",
+    "novidades"
+   ]
+  },
+  {
+   "id": "p1ifyf",
+   "title": "De Taylor Swift a Marta: relembre os famosos que se casaram em 2026",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE10cGdteWV3OFdFY3ZGQ0J4blhPNElORmEyd1JwMkQyMzJrbDhPUXZGUzJqQXBfeUZ0RVA5emV6WERibUUtdVFaemI5eE1Cc21OME1QdjJzWVBJemRnQUQ5SUxjWXFhODMzRGdRZmVlVQ?oc=5",
+   "image": "",
+   "date": "2026-12-17T09:00:00.000Z",
+   "source": "tmc.com.br",
+   "feed": "Google Notícias",
+   "categories": [
+    "teen",
+    "novidades"
+   ]
+  },
+  {
+   "id": "1y8q246",
+   "title": "Sob Lula, 53% não têm R$ 500 para emergência, diz PoderData",
+   "summary": "Percentual subiu 19 pontos em 1 ano; só 39% dos eleitores dizem ter o dinheiro disponível para lidar com um imprevisto",
+   "link": "https://www.poder360.com.br/poderdata/sob-lula-53-nao-tem-r-500-para-emergencia-diz-poderdata/",
+   "image": "https://static.poder360.com.br/uploads/2026/12/pd-500-emergencia-16-dez-2026-01-scaled.png",
+   "date": "2026-12-17T08:57:29.000Z",
+   "source": "Poder360",
+   "feed": "Poder360",
+   "categories": [
+    "politica",
+    "novidades"
+   ]
+  },
+  {
+   "id": "45lzea",
+   "title": "Número de empresas inadimplentes chega a 9,5 mi em outubro",
+   "summary": "Total representa alta de 1% ante os 9,4 mi de setembro; dívidas não pagas no mês foram de 70,2 mi, somando R$ 254,2 bi",
+   "link": "https://www.poder360.com.br/poder-economia/numero-de-empresas-inadimplentes-chega-a-95-mi-em-outubro/",
+   "image": "https://static.poder360.com.br/uploads/2026/12/inadimplencia-empresas-16-dez-2026-01-scaled.png",
+   "date": "2026-12-17T08:49:56.000Z",
+   "source": "Poder360",
+   "feed": "Poder360",
+   "categories": [
+    "politica",
+    "novidades"
+   ]
+  },
+  {
+   "id": "1lky8sd",
+   "title": "Rafa Justus conta como vai passar as festas de fim de ano entre as famílias judaica e católica",
+   "summary": "Rafaella Justus, de 17 anos, já sabe como vai dividir as festas de fim de ano entre as famílias. Em entrevista à Quem durante a Christmas Party de Andréa Guimarães, em São Paulo, a filha de Roberto Justus e Ticiane Pinheiro explicou que a família do pai…",
+   "link": "https://revistaquem.globo.com/entrevistas/noticia/2026/12/rafa-justus-conta-como-vai-passar-as-festas-de-fim-de-ano-entre-as-familias-judaica-e-catolica.ghtml",
+   "image": "https://s2-quem.glbimg.com/cHHfgKTOcKwxRghIboIPQ-kP6aA=/i.s3.glbimg.com/v1/AUTH_b0f0e84207c948ab8b8777be5a6a4395/internal_photos/bs/2026/1/L/ihEB9nSSSWyR6gmYOiEQ/befunky-collage-3-.png",
+   "date": "2026-12-17T08:26:31.000Z",
+   "source": "Quem",
+   "feed": "Quem",
+   "categories": [
+    "festas",
+    "novidades"
+   ]
+  },
+  {
+   "id": "sgghw1",
+   "title": "Megan Fox revela estar dois anos sem sexo; veja outras famosas que aderiram ao celibato",
+   "summary": "Passar meses ou até anos sem relações sexuais pode ter diferentes significados, dependendo do momento de vida de cada pessoa. Para algumas, a abstinência começa após o fim de um relacionamento; para outras, representa uma decisão consciente de priorizar o…",
+   "link": "https://revistaquem.globo.com/noticias/noticia/2026/12/megan-fox-revela-estar-dois-anos-sem-sexo-veja-outras-famosas-que-aderiram-ao-celibato.ghtml",
+   "image": "https://s2-quem.glbimg.com/op_hYilCRHCSg8XfWOyLhjT25Qg=/i.s3.glbimg.com/v1/AUTH_b0f0e84207c948ab8b8777be5a6a4395/internal_photos/bs/2026/U/l/g0JG7uTymkUxhU7dTTdg/whatsapp-image-2026-12-15-at-16.14.166.jpeg",
+   "date": "2026-12-17T08:26:05.000Z",
+   "source": "Quem",
+   "feed": "Quem",
+   "categories": [
+    "novidades"
+   ]
+  },
+  {
+   "id": "xk9alx",
+   "title": "Sabrina Sato, Viviane Araujo e Juju Salimeni apostam em 'bumbum de colágeno' para o Carnaval 2027",
+   "summary": "A preparação para o Carnaval 2027 vai além dos ensaios de samba, da alimentação e dos treinos físicos. Entre os cuidados estéticos adotados por rainhas de bateria e musas está o chamado “bumbum de colágeno”, procedimento que utiliza substâncias injetáveis…",
+   "link": "https://revistaquem.globo.com/eventos/carnaval/noticia/2026/12/sabrina-sato-viviane-araujo-e-juju-salimeni-apostam-em-bumbum-de-colageno-para-o-carnaval-2027.ghtml",
+   "image": "https://s2-quem.glbimg.com/evvFd76kV6BSplqqFa6wEcmhtao=/i.s3.glbimg.com/v1/AUTH_b0f0e84207c948ab8b8777be5a6a4395/internal_photos/bs/2026/i/N/kZO1iVSh2YxkZBsyx3Nw/whatsapp-image-2026-12-15-at-16.14.155.jpeg",
+   "date": "2026-12-17T08:25:23.000Z",
+   "source": "Quem",
+   "feed": "Quem",
+   "categories": [
+    "festas",
+    "novidades"
+   ]
+  },
+  {
+   "id": "1uyhvga",
+   "title": "'Vingadores: Doutor Destino': 6 coisas que você precisa saber antes de assistir ao filme",
+   "summary": "O Universo Cinematográfico da Marvel (MCU) reúne diversos filmes, séries e cenas pós-créditos que se conectam e ajudam a construir suas histórias. Com tantos lançamentos, acompanhar todos os acontecimentos pode ser um desafio até para quem já conhece os…",
+   "link": "https://revistaquem.globo.com/entretenimento/series-e-filmes/noticia/2026/12/vingadores-doutor-destino-6-coisas-que-voce-precisa-saber-antes-de-assistir-ao-filme.ghtml",
+   "image": "https://s2-quem.glbimg.com/E9ygqiymPB0aZvYC6IA1LeQ1TG4=/i.s3.glbimg.com/v1/AUTH_b0f0e84207c948ab8b8777be5a6a4395/internal_photos/bs/2026/3/s/oitgmrR1yRqJdyRutIAA/avengers-doomsday-trailer-still-7.jpg",
+   "date": "2026-12-17T08:16:05.000Z",
+   "source": "Quem",
+   "feed": "Quem",
+   "categories": [
+    "tv",
+    "novidades"
+   ]
+  },
+  {
+   "id": "re0ghj",
+   "title": "Gabriela Loran fala sobre mudança de gênero e importância da visibilidade trans: 'Todo mundo está em transição'",
+   "summary": "Gabriela Loran ganhou bastante visibilidade neste ano, sobretudo, após agregar ao elenco da novela de sucesso Três Graças. Recentemente, a atriz comentou sobre a importância da representatividade transsexual na televisão brasileira, iniciada pelo seu papel…",
+   "link": "https://revistaquem.globo.com/noticias/noticia/2026/12/gabriela-loran-fala-sobre-mudanca-de-genero-e-importancia-da-visibilidade-trans-todo-mundo-esta-em-transicao.ghtml",
+   "image": "https://s2-quem.glbimg.com/6pC1s80LMPz0pl-YwSydwAtpWTk=/i.s3.glbimg.com/v1/AUTH_b0f0e84207c948ab8b8777be5a6a4395/internal_photos/bs/2026/d/A/kYSmILRlm5ioJqeaOEpw/antes-20-.png",
+   "date": "2026-12-17T08:13:38.000Z",
+   "source": "Quem",
+   "feed": "Quem",
+   "categories": [
+    "tv",
+    "novidades"
+   ]
+  },
+  {
+   "id": "1j8i8qq",
+   "title": "'Duna 3': o que você precisa saber antes de assistir ao capítulo final da trilogia",
+   "summary": "Duna 3 estreia na quinta-feira (17) e muitos fãs não se lembram dos rumos tomados por Paul Atreides (Timothée Chalamet) desde o lançamento segundo filme, em 2024. Com um plano de fundo que mistura guerra religiosa a violência e rebelião, leia o que você…",
+   "link": "https://revistaquem.globo.com/entretenimento/series-e-filmes/noticia/2026/12/duna-3-o-que-voce-precisa-saber-antes-de-assistir-ao-capitulo-final-da-trilogia.ghtml",
+   "image": "https://s2-quem.glbimg.com/uQbdgCSPAFEdrv_BXA6r66YJmX0=/i.s3.glbimg.com/v1/AUTH_b0f0e84207c948ab8b8777be5a6a4395/internal_photos/bs/2026/1/N/g59dIPT2O45YBmgFviuQ/captura-de-tela-2026-12-14-as-16.40.13.png",
+   "date": "2026-12-17T08:10:00.000Z",
+   "source": "Quem",
+   "feed": "Quem",
+   "categories": [
+    "tv",
+    "novidades"
+   ]
+  },
+  {
+   "id": "10wj2lc",
+   "title": "Neymar, Scooby, Hamilton e mais: de união estável a beijos no Carnaval, relembre os romances de Anitta",
+   "summary": "A vida amorosa de Anitta voltou a movimentar as notícias após rumores de uma possível reaproximação com Pedro Scooby, com quem a cantora namorou em 2019. A especulação surgiu depois que o surfista, de 38 anos, esteve na quadra da Mangueira, no Rio de…",
+   "link": "https://revistaquem.globo.com/noticias/noticia/2026/12/neymar-scooby-hamilton-e-mais-de-uniao-estavel-a-beijos-no-carnaval-relembre-os-romances-de-anitta.ghtml",
+   "image": "https://s2-quem.glbimg.com/Vlq-CGalmLdFWYI0ciuIg6eZFt0=/i.s3.glbimg.com/v1/AUTH_b0f0e84207c948ab8b8777be5a6a4395/internal_photos/bs/2026/h/R/ty2twkRXaMbk6DfWXOrQ/fotojet-76-.jpg",
+   "date": "2026-12-17T08:00:01.000Z",
+   "source": "Quem",
+   "feed": "Quem",
+   "categories": [
+    "romances",
+    "festas",
+    "novidades"
+   ]
+  },
+  {
+   "id": "1f6vmtf",
+   "title": "A atriz Marina Ruy Barbosa se pronunciou nesta quarta-feira (16) para negar os rumores de um possível relacionamento com o deputado federal André Janones (Rede-MG). A manifestação ocorreu após o parlamentar afirmar, em entrevista ao podcast do jor",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1mZnRNclRsVXUzaWJpSGZjM0ZFS1hsMWdIQ2ltZzRsWHdWdVVtNHM1RlVtTW4yUmNQVE9mTVllMEtBSVZyRzR5SkZPeDBSYVNaUTU2ZFVB?oc=5",
+   "image": "",
+   "date": "2026-12-17T07:50:11.000Z",
+   "source": "Instagram",
+   "feed": "Google Notícias",
+   "categories": [
+    "romances",
+    "politica",
+    "festas",
+    "novidades"
+   ]
+  },
+  {
+   "id": "1qij4bi",
+   "title": "A história de 'Flash', música que conquistou Nando Reis e ganhou 3 versões em menos de um ano",
+   "summary": "“Flash”: a história da música que ganhou três versões e conquistou Nando Reis Três versões de uma mesma música lançadas em menos de um ano. Cada uma com uma levada (do sertanejo acústico ao piseiro). Mas todas ocupando boas posições nos rankings das…",
+   "link": "https://g1.globo.com/pop-arte/sertanejo/noticia/2026/12/17/a-historia-de-flash-musica-que-conquistou-nando-reis-e-ganhou-3-versoes-em-menos-de-um-ano.ghtml",
+   "image": "https://s2-g1.glbimg.com/KFeRKJ6_7XfTvQB96XOExQd3BPo=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/X/2/kT7cLMTPuIHJZXC2n4Ew/novo-projeto-53-.jpg",
+   "date": "2026-12-17T07:00:01.000Z",
+   "source": "g1 Pop & Arte",
+   "feed": "g1 Pop & Arte",
+   "categories": [
+    "tv",
+    "novidades"
+   ]
+  },
+  {
+   "id": "13b6vl0",
+   "title": "GTA 6: Justice revela bastidores de hits do jogo com SZA, Tame Impala e Djo",
+   "summary": "Justice, dupla francesa de música eletrônica, compôs trilha sonora do GTA 6 Divulgação/Rockstar Após mais de 20 anos de carreira, foi com o GTA 6 que a dupla francesa Justice conseguiu seu primeiro grande hit: \"Flower in a Hurricane\", parceria com SZA,…",
+   "link": "https://g1.globo.com/pop-arte/musica/noticia/2026/12/17/gta-6-justice-revela-bastidores-de-hits-do-jogo-com-sza-tame-impala-e-djo.ghtml",
+   "image": "https://s2-g1.glbimg.com/bj1P_XW4EC1q3WboePTjm5f3rJg=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/k/N/12yKNMR7ydDBVPlnegeA/justice1.webp",
+   "date": "2026-12-17T07:00:00.000Z",
+   "source": "g1 Pop & Arte",
+   "feed": "g1 Pop & Arte",
+   "categories": [
+    "tv",
+    "novidades"
+   ]
+  },
+  {
+   "id": "1317stt",
+   "title": "Djavan vive ano consagrador na rota de turnê mundial que celebra os 50 anos de sucesso do artista",
+   "summary": "Djavan compila as músicas mais famosas da carreira no show 'Djavanear 50 anos – Só sucessos' Pridia / Reprodução Facebook Djavan ♫ RETROSPECTIVA 2026 ♬ Djavan terá muito o que comemorar quando, no dia 31 de dezembro, subir em um dos palcos armados na Praia…",
+   "link": "https://g1.globo.com/pop-arte/musica/blog/mauro-ferreira/post/2026/12/17/djavan-vive-ano-consagrador-na-rota-de-turne-mundial-que-celebra-os-50-anos-de-sucesso-do-artista.ghtml",
+   "image": "https://s2-g1.glbimg.com/nnzbBchB5oL9wksVSdI2riN8gv8=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/G/n/5vLVRURiStbg7PGBJ9zQ/djavan.jpg",
+   "date": "2026-12-17T07:00:00.000Z",
+   "source": "g1 Pop & Arte",
+   "feed": "g1 Pop & Arte",
+   "categories": [
+    "festas",
+    "novidades"
+   ]
+  },
+  {
+   "id": "1fs3o71",
+   "title": "Resumo de Quem Ama Cuida: Capítulos da novela das nove da Globo - 17 a 26/12",
+   "summary": "Veja resumo dos próximos capítulos de Quem Ama Cuida e saiba o que vai acontecer na novela das nove da Globo, protagonizada por Leticia Colin",
+   "link": "https://noticiasdatv.uol.com.br/noticia/novelas/resumo-de-quem-ama-cuida-capitulos-da-novela-das-nove-da-globo-151043",
+   "image": "https://noticiasdatv.uol.com.br/media/uploads/artigos_2024/globo-quem-ama-cuida-leticia-colin-chay-suede.jpg",
+   "date": "2026-12-17T06:06:00.000Z",
+   "source": "Notícias da TV",
+   "feed": "Notícias da TV",
+   "categories": [
+    "tv",
+    "novidades"
+   ]
+  },
+  {
+   "id": "1mppyyp",
+   "title": "Brunna Gonçalves beija Ludmilla no teto de limusine ao celebrar os 35 anos em NY; vídeos",
+   "summary": "Brunna Gonçalves, aniversariante dessa quarta-feira (16), começou as celebrações de seus 35 anos em grande estilo! A dançarina e ex-BBB passeou por Nova York (EUA), para onde viajou com a esposa, a cantora Ludmilla, de 31 anos, e alguns amigos. Nas redes…",
+   "link": "https://revistaquem.globo.com/noticias/noticia/2026/12/brunna-goncalves-beija-ludmilla-no-teto-de-limusine-ao-celebrar-os-35-anos-em-ny-videos.ghtml",
+   "image": "https://s2-quem.glbimg.com/rSqQnFq0kYGoYJMoYoe2vzPI4qg=/i.s3.glbimg.com/v1/AUTH_b0f0e84207c948ab8b8777be5a6a4395/internal_photos/bs/2026/1/7/VznNf3TaaBXpuS2rw35A/lud.jpg",
+   "date": "2026-12-17T06:05:15.000Z",
+   "source": "Quem",
+   "feed": "Quem",
+   "categories": [
+    "romances",
+    "novidades"
+   ]
+  },
+  {
+   "id": "cayzh",
+   "title": "Resumo de Por Você: Capítulos da novela das sete da Globo - 17 a 26/12",
+   "summary": "Veja resumo dos próximos capítulos de Por Você e saiba o que vai acontecer na novela das sete da Globo, protagonizada por Sheron Menezzes",
+   "link": "https://noticiasdatv.uol.com.br/noticia/novelas/resumo-de-por-voce-capitulos-da-novela-das-sete-da-globo-155161",
+   "image": "https://noticiasdatv.uol.com.br/media/uploads/artigos_2024/globo-por-voce-alinne-moraes-sheron-menezzes.jpg",
+   "date": "2026-12-17T06:05:00.000Z",
+   "source": "Notícias da TV",
+   "feed": "Notícias da TV",
+   "categories": [
+    "tv",
+    "novidades"
+   ]
+  },
+  {
+   "id": "1547b45",
+   "title": "Resumo de Lá na Minha Terra: Capítulos da novela das seis da Globo - 17 a 26/12",
+   "summary": "Confira resumo dos capítulos de Lá na Minha Terra | Saiba o que acontece na novela das seis da Globo, estrelada por Dira Paes, Mateus Solano e Daniel de Oliveira",
+   "link": "https://noticiasdatv.uol.com.br/noticia/novelas/resumo-de-la-na-minha-terra-capitulos-da-novela-das-seis-da-globo-158931",
+   "image": "https://noticiasdatv.uol.com.br/media/uploads/artigos_2024/-globo-la-na-minha-terra-rosenda-dira-paes-bd.jpeg",
+   "date": "2026-12-17T06:04:00.000Z",
+   "source": "Notícias da TV",
+   "feed": "Notícias da TV",
+   "categories": [
+    "tv",
+    "novidades"
+   ]
+  },
+  {
+   "id": "r9cmhi",
+   "title": "Resumo de Iludida: Capítulos da novela turca da Record - 17/12 a 18/12",
+   "summary": "Confira resumo dos capítulos de Iludida e saiba o que vai acontecer na novela turca da Record | Trama é protagonizada por Cansu Dere e Caner Cindoruk",
+   "link": "https://noticiasdatv.uol.com.br/noticia/novelas/resumo-de-iludida-capitulos-da-novela-turca-da-record-155627",
+   "image": "https://noticiasdatv.uol.com.br/media/uploads/artigos_2024/record-iludida-cansu-dere.jpg",
+   "date": "2026-12-17T06:03:00.000Z",
+   "source": "Notícias da TV",
+   "feed": "Notícias da TV",
+   "categories": [
+    "tv",
+    "novidades"
+   ]
+  },
+  {
+   "id": "1vev6hh",
+   "title": "Resumo de A Dona do Pedaço: Capítulos do Vale a Pena Ver de Novo - 17 a 25/12",
+   "summary": "Confira resumo dos próximos capítulos de A Dona do Pedaço e saiba o que vai acontecer na novela reprisada no Vale a Pena Ver de Novo, na Globo",
+   "link": "https://noticiasdatv.uol.com.br/noticia/novelas/resumo-de-a-dona-do-pedaco-capitulos-do-vale-a-pena-ver-de-novo-reprise-da-globo-159658",
+   "image": "https://noticiasdatv.uol.com.br/media/uploads/2026/11/josiane-maria-da-paz-a-dona-do-pedaco-1811.jpg",
+   "date": "2026-12-17T06:02:00.000Z",
+   "source": "Notícias da TV",
+   "feed": "Notícias da TV",
+   "categories": [
+    "tv",
+    "novidades"
+   ]
+  },
+  {
+   "id": "10e16pd",
+   "title": "Resumo de Roque Santeiro: Capítulos da novela do Edição Especial - 17 a 26/12",
+   "summary": "Confira resumo dos próximos capítulos de Roque Santeiro e saiba o que vai acontecer na novela reprisada na faixa Edição Especial, na Globo",
+   "link": "https://noticiasdatv.uol.com.br/noticia/novelas/resumo-de-roque-santeiro-capitulos-da-novela-do-edicao-especial-157461",
+   "image": "https://noticiasdatv.uol.com.br/media/uploads/artigos_2024/roque-santeiro-lima-duarte-regina-duarte-jose-wilker-0110.jpg",
+   "date": "2026-12-17T06:01:00.000Z",
+   "source": "Notícias da TV",
+   "feed": "Notícias da TV",
+   "categories": [
+    "tv",
+    "novidades"
+   ]
+  },
+  {
+   "id": "1o6tf5n",
+   "title": "Choveu mais ou menos que o normal na sua cidade? Consulte os dados da primavera de 2026",
+   "summary": "Brasil dividido: chuva recorde em quase mil cidades, seca histórica em 145 Quanto choveu na sua cidade em 2026? O volume ficou acima ou abaixo do esperado? Foi um dos períodos mais chuvosos ou mais secos dos últimos 29 anos? Um levantamento exclusivo do…",
+   "link": "https://g1.globo.com/politica/noticia/2026/12/17/choveu-mais-ou-menos-que-o-normal-na-sua-cidade-consulte-os-dados-da-primavera-de-2026.ghtml",
+   "image": "https://s2-g1.glbimg.com/ZAp7IskIfr-dkVnnACIoQZX-7Js=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/h/Y/D7TdqERsemtm8nUaMkyQ/montagem-horizontal-1280x720px.jpg",
+   "date": "2026-12-17T06:00:01.000Z",
+   "source": "g1 Política",
+   "feed": "g1 Política",
+   "categories": [
+    "politica",
+    "novidades"
+   ]
+  },
+  {
+   "id": "kailru",
+   "title": "Brasil de extremos: mais de 1,1 mil cidades do Brasil batem recordes de chuva ou seca em 29 anos; VEJA LISTA",
+   "summary": "Brasil dividido: chuva recorde em quase mil cidades, seca histórica em 145 Mais de 1,1 mil municípios brasileiros registraram volumes recordes de chuva ou de falta dela entre setembro e novembro de 2026. Os dados são de um levantamento exclusivo do Centro…",
+   "link": "https://g1.globo.com/meio-ambiente/noticia/2026/12/17/brasil-de-extremos-mais-de-11-mil-cidades-do-brasil-batem-recordes-de-chuva-ou-seca-em-29-anos-veja-lista.ghtml",
+   "image": "https://s2-g1.glbimg.com/KBlX6k3y8rGTwv5jOueNRhZCZKM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/B/N/Phg6LPQ1e8MYBiaeZrXQ/sp2-tunel-anhangabau-20261014-1725.sub.01-frame-21135.jpeg",
+   "date": "2026-12-17T06:00:00.000Z",
+   "source": "g1 Política",
+   "feed": "g1 Política",
+   "categories": [
+    "politica",
+    "novidades"
+   ]
+  },
+  {
+   "id": "1e16kw1",
+   "title": "EXCLUSIVO: Brasil dos extremos: quase mil cidades têm chuva recorde em 29 anos, enquanto outras 145 enfrentam seca histórica",
+   "summary": "Brasil dividido: chuva recorde em quase mil cidades, seca histórica em 145 O Brasil está dividido, e a culpa é do El Niño. O fenômeno causado pelo aquecimento do Oceano Pacífico provocou um efeito de \"quebra\" do mapa do Brasil ao meio: enquanto centenas de…",
+   "link": "https://g1.globo.com/meio-ambiente/noticia/2026/12/17/exclusivo-brasil-extremos-1000-cidades-chuva-seca.ghtml",
+   "image": "https://s2-g1.glbimg.com/ZAp7IskIfr-dkVnnACIoQZX-7Js=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/h/Y/D7TdqERsemtm8nUaMkyQ/montagem-horizontal-1280x720px.jpg",
+   "date": "2026-12-17T06:00:00.000Z",
+   "source": "g1 Política",
+   "feed": "g1 Política",
+   "categories": [
+    "politica",
+    "novidades"
+   ]
+  },
+  {
+   "id": "lm2hw5",
+   "title": "Namoro de Kaia Gerber chega ao fim em meio a rumores de crise no casamento dos pais",
+   "summary": "A atriz e modelo Kaia Gerber, de 25 anos de idade, e o ator Lewis Pullman, de 33 anos, terminaram o namoro de quase dois anos, de acordo com informações do Page Six. O fim do relacionamento acontece em meio a rumores de crise no casamento dos pais de Kaia,…",
+   "link": "https://revistaquem.globo.com/noticias/noticia/2026/12/namoro-de-kaia-gerber-chega-ao-fim-em-meio-a-rumores-de-crise-no-casamento-dos-pais.ghtml",
+   "image": "https://s2-quem.glbimg.com/_UHsl3BZS5JNi-8mDSdH_K8wo4w=/i.s3.glbimg.com/v1/AUTH_b0f0e84207c948ab8b8777be5a6a4395/internal_photos/bs/2026/r/h/s1cHvqQJO3S6agO3IxnQ/k2.jpg",
+   "date": "2026-12-17T05:41:39.000Z",
+   "source": "Quem",
+   "feed": "Quem",
+   "categories": [
+    "romances",
+    "novidades"
+   ]
+  },
+  {
+   "id": "1g316x0",
+   "title": "Meghan Markle e príncipe Harry devem passar mais um Natal longe da família real britânica! Segundo a revista People, o casal ficou de fora do tradicional almoço pré-natalino promovido pelo rei Charles III nesta quarta-feira (16), no Palácio de Buckingham,",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBSYjdLOFJFVDItdlBxZHV0bHVycHl5M0tMZmp4ZjdQcE5aaGJfU25hME5PTzNKUjJodDgyVm11N2hWVjZ3b0c5Vk1hNG1zMS1YWlE?oc=5",
+   "image": "",
+   "date": "2026-12-17T05:03:52.000Z",
+   "source": "Instagram",
+   "feed": "Google Notícias",
+   "categories": [
+    "novidades"
+   ]
+  },
+  {
+   "id": "mpa1lr",
+   "title": "Oscar 2027: ausência latino-americana não reflete força do cinema regional",
+   "summary": "Ausência se repete em 2027, após duas indicações consecutivas do Brasil, e reacende debate sobre a projeção do cinema latino-americano",
+   "link": "https://www.metropoles.com/entretenimento/pela-43a-vez-america-latina-esta-fora-da-categoria-internacional-do-oscar",
+   "image": "https://images.metroimg.com/2025/12/16112243/Oscar1-4-e1769205316869.jpg",
+   "date": "2026-12-17T05:00:27.000Z",
+   "source": "Metrópoles Entret.",
+   "feed": "Metrópoles Entret.",
+   "categories": [
+    "tv",
+    "novidades"
+   ]
+  },
+  {
+   "id": "br791l",
+   "title": "Michelle Bolsonaro troca farpas com internauta após ser criticada por motivo inusitado: ‘Mulher abnegada’",
+   "summary": "O QUE ROLOU? Michelle Bolsonaro rebate internauta após receber crítica por motivo inesperado",
+   "link": "https://contigo.com.br/noticias/famosos/michelle-bolsonaro-troca-farpas-com-internauta-apos-ser-criticada-por-motivo-inusitado-mulher-abnegada.phtml",
+   "image": "https://contigo.com.br/wp-content/uploads/2026/12/Michelle-Bolsonaro--406x228.jpg",
+   "date": "2026-12-17T04:19:11.000Z",
+   "source": "Contigo",
+   "feed": "Contigo",
+   "categories": [
+    "politica",
+    "novidades"
+   ]
+  },
+  {
+   "id": "76mafh",
+   "title": "Reforma tributária: Senado aprova mudanças para o agro e reciclagem",
+   "summary": "Plenário do Senado Federal Divulgação O Senado aprovou nesta quarta-feira (16) dois projetos que mudam regras de cobrança dos impostos criados pela reforma tributária, o Imposto sobre Bens e Serviços (IBS) e a Contribuição sobre Bens e Serviços (CBS). O…",
+   "link": "https://g1.globo.com/politica/noticia/2026/12/17/reforma-tributaria-senado-aprova-mudancas-para-o-agro-e-reciclagem.ghtml",
+   "image": "https://s2-g1.glbimg.com/SSRUugqqqBUIDXwyXfhPqYVp9WY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/R/o/0R0srsSwWqq7ebKSAbRQ/whatsapp-image-2026-12-10-at-15.32.03.jpeg",
+   "date": "2026-12-17T04:17:54.000Z",
+   "source": "g1 Política",
+   "feed": "g1 Política",
+   "categories": [
+    "politica",
+    "novidades"
+   ]
+  },
+  {
+   "id": "itt1hq",
+   "title": "Em Dubai, Virginia entrega bumbum 'na nuca', tanquinho e marca do bronze",
+   "summary": "Virginia Fonseca, que desembarcou esta semana em Dubai, nos Emirados Árabes, para curtir uma temporada no país com amigos e os três filhos - Maria Alice, 5, Maria Flor, 4, e José Leonardo, 2 - abriu o álbum de fotos e vídeos, nessa quarta-feira (16), com…",
+   "link": "https://revistaquem.globo.com/saude/fitness/noticia/2026/12/em-dubai-virginia-entrega-bumbum-na-nuca-tanquinho-e-marca-do-bronze.ghtml",
+   "image": "https://s2-quem.glbimg.com/7nB3D2MFwswzmmiGYq7Qvh80d18=/i.s3.glbimg.com/v1/AUTH_b0f0e84207c948ab8b8777be5a6a4395/internal_photos/bs/2026/b/B/t2uAx8S4yxk85fOVcjAQ/virginia.jpg",
+   "date": "2026-12-17T04:09:08.000Z",
+   "source": "Quem",
+   "feed": "Quem",
+   "categories": [
+    "novidades"
+   ]
+  },
+  {
+   "id": "bqtrpb",
+   "title": "O deputado federal André Janones (Rede-MG), de 42 anos, se pronunciou nesta quarta-feira (16) após Marina Ruy Barbosa, de 31 anos, negar os rumores de um relacionamento amoroso entre os dois. O parlamentar concordou com a atriz, afirmou que nun",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE54OE1RS2dRd0twRnlwNjAwc3dnVmpmRy1GSzhCTFBBSnlGeGp1dVRqQ2Vpa1c2OE5iTXFnc0xTQS0xbXQxX3BYcm9YV29YeHlibjkyMFRB?oc=5",
+   "image": "",
+   "date": "2026-12-17T03:49:45.000Z",
+   "source": "Instagram",
+   "feed": "Google Notícias",
+   "categories": [
+    "romances",
+    "politica",
+    "novidades"
+   ]
+  },
+  {
+   "id": "1ts798c",
+   "title": "Meghan Markle e príncipe Harry ficam de fora de evento de Natal do rei Charles III, diz site Príncipe Harry e Meghan Markle estariam apostando em uma nova estratégia para melhorar a relação com o público britânico, segundo especialista. (Crédito: Getty)",
+   "summary": "Meghan e Harry devem passar as festas de fim de ano nos Estados Unidos",
+   "link": "https://hugogloss.uol.com.br/famosos/royals/meghan-markle-harry/",
+   "image": "https://media.hugogloss.uol.com.br/uploads/2026/12/IMG_3017-399x499.jpeg",
+   "date": "2026-12-17T03:43:57.000Z",
+   "source": "Hugo Gloss",
+   "feed": "Hugo Gloss",
+   "categories": [
+    "festas",
+    "novidades"
+   ]
+  },
+  {
+   "id": "1kbj90l",
+   "title": "'A Estranha na Cama': veja pôster e primeiras imagens de suspense com Paolla Oliveira e Bella Campos",
+   "summary": "A Netflix divulgou nesta quinta-feira (17) o pôster oficial e as primeiras imagens de A Estranha na Cama, seu novo suspense sensual estrelado por Paolla Oliveira, Bella Campos e Emílio Dantas. Com estreia marcada para o dia 20 de janeiro de 2027, o longa…",
+   "link": "https://revistaquem.globo.com/entretenimento/series-e-filmes/noticia/2026/12/a-estranha-na-cama-veja-poster-e-primeiras-imagens-de-suspense-com-paolla-oliveira-e-bella-campos.ghtml",
+   "image": "https://s2-quem.glbimg.com/2OBcUFRr5YB50RYmJzRbzp2ztg0=/i.s3.glbimg.com/v1/AUTH_b0f0e84207c948ab8b8777be5a6a4395/internal_photos/bs/2026/0/J/0e1MDiRe6OfOfUIkzACQ/paolla-1-.jpg",
+   "date": "2026-12-17T03:41:17.000Z",
+   "source": "Quem",
+   "feed": "Quem",
+   "categories": [
+    "tv",
+    "novidades"
+   ]
+  },
+  {
+   "id": "6f7m5h",
+   "title": "Influenciadora que negou a Cristo se batiza em igreja evangélica nove anos depois",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZVZsSkZIWkZDN3hBbXZRRHEwT09uWUFyUEZ0ZnBBUnFsY3BUall1RW12VnZaT2t5Uko1ZUVPM3RrY0hhZ3BoMlF2VjFIUzRpWGtEX3FzczBmUDdfUFp3TU1ibkoxNWlUcDlQQXFhcU1odk9JRkhVWVVBTURTdjM3VHVnWVFsMVFYa29LR0FBVi15N2VnYVYxVnF3VkpWVHdBOUxXRTVyUVBySVBDSEV3?oc=5",
+   "image": "",
+   "date": "2026-12-17T03:40:00.000Z",
+   "source": "Exibir Gospel",
+   "feed": "Google Notícias",
+   "categories": [
+    "teen",
+    "novidades"
+   ]
+  },
+  {
+   "id": "kbrty7",
+   "title": "Diretor do SBT demitido após quase 30 anos de casa posta texto e Celso Portiolli rebate: ‘Tenho certeza’",
+   "summary": "PERDEU O EMPREGO! Diretor com quase três décadas de SBT demitido se manifesta e Celso Portiolli deixa comentário",
+   "link": "https://contigo.com.br/noticias/famosos/diretor-do-sbt-demitido-apos-quase-30-anos-de-casa-posta-texto-e-celso-portiolli-rebate-tenho-certeza.phtml",
+   "image": "https://contigo.com.br/wp-content/uploads/2026/12/Silvio-Santos-Fabiano-Wicher-e-Celso-Portiolli-406x228.jpg",
+   "date": "2026-12-17T03:32:22.000Z",
+   "source": "Contigo",
+   "feed": "Contigo",
+   "categories": [
+    "tv",
+    "novidades"
+   ]
+  },
+  {
+   "id": "1a5axvu",
+   "title": "Terceira temporada de 'Landman' estreia em 2027; veja trailer",
+   "summary": "A terceira temporada de Landman, que estreia no começo de 2027, teve trailer e imagens divulgados pelo Paramount+. A produção - estrelada por Billy Bob Thornton - tem um elenco de peso, como os indicados ao Oscar: Demi Moore, Andy Garcia e Sam Elliott.…",
+   "link": "https://revistaquem.globo.com/entretenimento/series-e-filmes/noticia/2026/12/terceira-temporada-de-landman-estreia-em-2027-veja-trailer.ghtml",
+   "image": "https://s2-quem.glbimg.com/QPBZwSzCBgC1Ml8Rf_3bhsTawWs=/i.s3.glbimg.com/v1/AUTH_b0f0e84207c948ab8b8777be5a6a4395/internal_photos/bs/2026/f/x/BSCeb7R8CS9Sa0dV6mBw/lanman.jpg",
+   "date": "2026-12-17T03:30:14.000Z",
+   "source": "Quem",
+   "feed": "Quem",
+   "categories": [
+    "tv",
+    "novidades"
+   ]
+  },
+  {
+   "id": "1ybzny3",
+   "title": "Defesa pede ao STF redução de pena do ex-presidente Jair Bolsonaro",
+   "summary": "O ex-presidente Jair Bolsonaro foi preso de forma preventiva neste sábado (22) Wilton Junior/Estadão Conteúdo Após o Supremo Tribunal Federal (STF) dar aval à Lei da Dosimetria, a defesa de Jair Bolsonaro pediu à Corte a redução da pena do ex-presidente.…",
+   "link": "https://g1.globo.com/politica/noticia/2026/12/17/defesa-pede-ao-stf-reducao-de-pena-do-ex-presidente-jair-bolsonaro.ghtml",
+   "image": "https://s2-g1.glbimg.com/CXwcvDK2jCBny3h_g1NJZ8v3Hp0=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/e/4/i42ancSL2brcS3AkTG4A/age20251122001.jpg",
+   "date": "2026-12-17T03:23:56.000Z",
+   "source": "g1 Política",
+   "feed": "g1 Política",
+   "categories": [
+    "politica",
+    "novidades"
+   ]
+  },
+  {
+   "id": "8kl5mb",
+   "title": "Michelle Obama revela conselhos inusitados das filhas sobre vibradores; assista Michelle Obama. (Foto: Reprodução/IMO Podcast)",
+   "summary": "Michelle Obama contou que aprendeu sobre o assunto com as filhas e amigas delas",
+   "link": "https://hugogloss.uol.com.br/famosos/michelle-obama-filhas/",
+   "image": "https://media.hugogloss.uol.com.br/uploads/2026/12/Captura-de-Tela-2026-12-16-as-23.08.24-617x343.png",
+   "date": "2026-12-17T03:16:45.000Z",
+   "source": "Hugo Gloss",
+   "feed": "Hugo Gloss",
+   "categories": [
+    "novidades"
+   ]
+  },
+  {
+   "id": "d2hdoz",
+   "title": "Andrea Beltrão e Fabio Assunção voltam a viver um casal em série 'Enfim Sós'",
+   "summary": "Andrea Beltrão e Fabio Assunção voltarão a fazer par romântico em Enfim Sós. Após o sucesso do casal Sueli e Jorge, de Tapas & Beijos, os dois viverão Marta e Alberto na nova série brasileira da Netflix que estreia no dia 6 de janeiro. Na história, eles…",
+   "link": "https://revistaquem.globo.com/entretenimento/series-e-filmes/noticia/2026/12/andrea-beltrao-e-fabio-assuncao-voltam-a-viver-um-casal-em-serie-enfim-sos.ghtml",
+   "image": "https://s2-quem.glbimg.com/1uPk_h0wtFI5m3cNo7Nc3onMAFc=/i.s3.glbimg.com/v1/AUTH_b0f0e84207c948ab8b8777be5a6a4395/internal_photos/bs/2026/X/R/ddMNyNQhiIA4QkvpdP9A/enfim-sos-n-s1-e2-00-01-08-18-r.jpg",
+   "date": "2026-12-17T03:14:46.000Z",
+   "source": "Quem",
+   "feed": "Quem",
+   "categories": [
+    "tv",
+    "romances",
+    "novidades"
+   ]
+  },
+  {
+   "id": "1rxzym9",
+   "title": "Câmara aprova projeto que reduz para 16 anos idade mínima para dirigir, mas exige acompanhamento",
+   "summary": "CNH digital Redes sociais/ Reprodução/Arquivo A Câmara dos Deputados aprovou nesta quarta-feira (16) um projeto de lei que reduz de 18 para 16 anos a idade mínima para conduzir veículos. Dos 16 aos 18 anos, a permissão será restrita aos perímetros urbanos,…",
+   "link": "https://g1.globo.com/politica/noticia/2026/12/17/camara-aprova-projeto-que-reduz-para-16-anos-idade-minima-para-dirigir-mas-exige-acompanhamento.ghtml",
+   "image": "https://s2-g1.glbimg.com/EqdxoKtX_dw5qRitoJ6zevVQsnk=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/h/V/toBygERVylVPegsquNuQ/cnh-dg-.jpg",
+   "date": "2026-12-17T03:10:52.000Z",
+   "source": "g1 Política",
+   "feed": "g1 Política",
+   "categories": [
+    "politica",
+    "novidades"
+   ]
+  },
+  {
+   "id": "1l87if0",
+   "title": "Filha de Ferrugem faz festa com tema do pai e usa terno igual ao dele",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOVy03NDRXaDN3UXBtdXdidlBBTW9iZk5vQ0tzcExsMmFXand4NllQVk00cGpZek9sV3BlV3R4SEpNTFJpWUZTWHJ6cFpjdEUxN2V5YTY4d0IxdjlSY2xZbFRVYXl4aVgxdXR4MzhNd0lyX3IwOWtRV3U2R0NTRWc0ckhDbUxmTWxQaVVXaThFbG5GM296R0FKR1FpQVlUVmRQZkJYRVZOdnFrQTQ2dng2UWdtTzlCbEJiRjBlQTZTUk1reldZWmRz0gHMAUFVX3lxTE9HMktDNHljWlg4SnBkMUdfRzBBb3Z2bXRPcUg3WEZSazhZTnhNSTdWbXYxaEJWWDZ5ckVOdmRzVnVLbkVSSkNPQ20wQUE5NDlRTnk1cXgtQWR3QnBicjVaMFNmU09aNkJpMFVQSXpXdG1adjhzZjMydGlUZml0TDh2TWhzOXc4Qjl5R0ZiVVJfajdMVXQ3SFVwWkRwaVBjUjhZdXYxZEVkSTItR3hyUGNmUUNTV3I2ZHNqYktqbzVFYjdfUHFvNmNRTl9yUg?oc=5",
+   "image": "",
+   "date": "2026-12-17T03:10:00.000Z",
+   "source": "NaTelinha",
+   "feed": "Google Notícias",
+   "categories": [
+    "festas",
+    "novidades"
+   ]
+  },
+  {
+   "id": "1pspw4a",
+   "title": "Sensitiva faz previsão preocupante sobre Erika Hilton para 2027: ‘Cuidado’",
+   "summary": "TEM QUE SE CUIDAR? Sensitiva choca com previsão sobre Erika Hilton em 2027",
+   "link": "https://contigo.com.br/noticias/famosos/sensitiva-faz-previsao-preocupante-sobre-erika-hilton-para-2027-cuidado.phtml",
+   "image": "https://contigo.com.br/wp-content/uploads/2026/12/Erika-Hilton--406x228.jpg",
+   "date": "2026-12-17T03:09:16.000Z",
+   "source": "Contigo",
+   "feed": "Contigo",
+   "categories": [
+    "novidades"
+   ]
+  },
+  {
+   "id": "19zenco",
+   "title": "Aos 34 anos, Neymar administra império imobiliário com propriedades de luxo espalhadas pelo mundo; conheça",
+   "summary": "Neymar adquiriu cobertura em Dubai, e terreno em Bal Harbour, na região de Miami; veja detalhes dos imóveis",
+   "link": "https://caras.com.br/casa-dos-famosos/aos-34-anos-neymar-administra-imperio-imobiliario-com-propriedades-de-luxo-espalhadas-pelo-mundo-conheca.phtml",
+   "image": "https://caras.com.br/wp-content/uploads/2026/09/neymar-jr-GettyImages-2053065452-copy-406x228.jpg",
+   "date": "2026-12-17T03:06:48.000Z",
+   "source": "Caras",
+   "feed": "Caras",
+   "categories": [
+    "politica",
+    "novidades"
+   ]
+  },
+  {
+   "id": "1v1jox9",
+   "title": "Ex-ator mirim tem planos diferentes para o futuro aos 24 anos",
+   "summary": "Ator que interpretou Davi na novela infantil falou sobre seus planos acadêmicos ainda na infância e, anos depois, também mencionou novos desejos",
+   "link": "https://caras.com.br/sem-categoria/ex-ator-mirim-tem-planos-diferentes-para-o-futuro-aos-24-anos.phtml",
+   "image": "https://caras.com.br/wp-content/uploads/2026/12/Guilherme-Seta-1-406x228.jpg",
+   "date": "2026-12-17T03:01:15.000Z",
+   "source": "Caras",
+   "feed": "Caras",
+   "categories": [
+    "tv",
+    "novidades"
+   ]
+  },
+  {
+   "id": "yf5yb6",
+   "title": "Após pedido de Fachin, TSE deve julgar inegibilidade de Deltan Dallagnol nesta quinta",
+   "summary": "O Trubunal Superior Eleitoral (TSE) deve julgar nesta quinta-feira (17) a validade do registro de candidatura do senador eleito Deltan Dallagnol (Novo-PR). Dallagnol teve o registro de candidatura aceito no Tribunal Regional Eleitoral do Paraná (TRE-PR)…",
+   "link": "https://g1.globo.com/politica/noticia/2026/12/17/apos-pedido-de-fachin-tse-deve-julgar-inegibilidade-de-deltan-dallagnol-nesta-quinta.ghtml",
+   "image": "https://s2-g1.glbimg.com/9wHPpjXmvTtT6xvNKXctuRVjfl4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/C/M/CBOzy3TXqi80tcM5otRA/55461989581-dcd063a0ae-k.jpg",
+   "date": "2026-12-17T03:00:00.000Z",
+   "source": "g1 Política",
+   "feed": "g1 Política",
+   "categories": [
+    "politica",
+    "novidades"
+   ]
+  },
+  {
+   "id": "1x2scci",
+   "title": "Fim de Virginia e Vini Jr., treta entre Marina Ruy Barbosa e Luma Costa e mais: os babados dos famosos em 2026",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOaFdIU0dwMWxuTWdYcS1EUXdUMzRQLTM2TklXZFdUQXoxeUJBb3Z2bkJqZDhwYUZxSEVZWjlKSE9LN3liUE1VYjk2TnlCdndVTlNOV2ZsaTRWOExBNXphWG5xaHhhQ2hMNDVHY2JKaDZud0hFX0RSRWRpMWx0LU1jX0hMWWVtbk9BVWxaMTdUdEt6c2FhUDVubnliSUNjNzFhZ3U3aHVsbFhxdlhVSTNfWWcxUWFGYUhIbnNyeDZPVEw0dmg0Y1dNNHIyYXgyWmZ6aElVSHYwZFJ4N2dPWTFIMUFQM1Rrd0VDbF9iYzZFaDJzQlN2anY2c9IBhwJBVV95cUxPczJ6aFk1VmRSejVFNlhGaHlSckFvb3FpdWRtai14VmlEbXdMZUR3SF9XUkJ5WWRIUHVKMGJjS3BJTktLOEtEam5FeERJWXp4MVQ4M3NqajEya1ViT3NtMUVEQ2VkX3lwNWc0WkVxMndZRy1waUtrR2U5bmpMTUVDa1NneElLWWpNVlEzM0VXTTlESnZSMlNMblZKdGppZm9oWWphT1BnekxlbTR5ZE02V1ZSdGxJNGVjaEJDcWF6ZXIxLW9fMm1VMjV6V0FrQ2NqcG1wYXJpNl9VT3g1WkltXzFQODhtN2lBX0hfeExvYlZXTnd2Y1ZuMmx1dnMyaFBHeG9qTEZQVQ?oc=5",
+   "image": "",
+   "date": "2026-12-17T03:00:00.000Z",
+   "source": "Gshow",
+   "feed": "Google Notícias",
+   "categories": [
+    "romances",
+    "novidades"
+   ]
+  },
+  {
+   "id": "kg4ifq",
+   "title": "Celine Dion ganha novo documentário",
+   "summary": "Celine Dion ganhará um novo documentário. Após Eu Sou: Celine Dion, o Prime Video anunciou nesta quarta-feira (16) o novo longa-metragem documental: Celine Dion: I Will Go On. A produção é da cineasta indicada ao Oscar e vencedora do Emmy Irene Taylor, que…",
+   "link": "https://revistaquem.globo.com/entretenimento/series-e-filmes/noticia/2026/12/celine-dion-ganha-novo-documentario.ghtml",
+   "image": "https://s2-quem.glbimg.com/4qLj283iBpXk8W2nI8tk2i7o4g4=/i.s3.glbimg.com/v1/AUTH_b0f0e84207c948ab8b8777be5a6a4395/internal_photos/bs/2026/J/r/5Z52iJQB6Ige2vCvMrqQ/celine.jpg",
+   "date": "2026-12-17T02:57:41.000Z",
+   "source": "Quem",
+   "feed": "Quem",
+   "categories": [
+    "tv",
+    "novidades"
+   ]
+  },
+  {
+   "id": "1ehvl6a",
+   "title": "Marina Ruy Barbosa se pronuncia sobre rumores de romance com Janones Marina Ruy Barbosa reage após torcida para romance com Janones: 'Primeiro encontro deles'; assista (Reprodução/Leo Dias ; Marcelo Sá Barretto / Agnews)",
+   "summary": "Marina Ruy Barbosa esclareceu a relação com o deputado André Janones após entrevista do parlamentar sobre a aproximação dos dois",
+   "link": "https://hugogloss.uol.com.br/famosos/marina-ruy-barbosa-janones/",
+   "image": "https://media.hugogloss.uol.com.br/uploads/2026/12/WhatsApp-Image-2026-12-11-at-19.15.14-333x499.jpeg",
+   "date": "2026-12-17T02:55:50.000Z",
+   "source": "Hugo Gloss",
+   "feed": "Hugo Gloss",
+   "categories": [
+    "romances",
+    "novidades"
+   ]
+  },
+  {
+   "id": "czrj3e",
+   "title": "Câmara aprova regras mais rígidas para suplementos; adulteração pode levar a 20 anos de prisão",
+   "summary": "Suplementos alimentares Adobe Stock A Câmara dos Deputados aprovou nesta quarta-feira (16) o projeto de lei que muda as regras para fabricação, venda, rotulagem e publicidade de suplementos alimentares. O texto também aumenta as penas para quem falsificar…",
+   "link": "https://g1.globo.com/politica/noticia/2026/12/16/camara-aprova-regras-mais-rigidas-para-suplementos-adulteracao-pode-levar-a-20-anos-de-prisao.ghtml",
+   "image": "https://s2-g1.glbimg.com/vazLsk_K_c7lRdBaeOoetQanA4U=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/U/l/BsZIs5QhqQtfhwNkV7Dw/adobestock-305770488.jpeg",
+   "date": "2026-12-17T02:54:36.000Z",
+   "source": "g1 Política",
+   "feed": "g1 Política",
+   "categories": [
+    "politica",
+    "novidades"
+   ]
+  },
+  {
+   "id": "6y179r",
+   "title": "Aos 41 anos, ex-participante de reality mantém fazenda de R$ 6 milhões com piscina de luxo e cavalos de raça em MG",
+   "summary": "Propriedade rural no interior mineiro combina arquitetura rústica e moderna, área gourmet completa e cocheiras equipadas.",
+   "link": "https://caras.com.br/casa-dos-famosos/aos-41-anos-ex-participante-de-reality-mantem-fazenda-de-r-6-milhoes-com-piscina-de-luxo-e-cavalos-de-raca-em-mg.phtml",
+   "image": "https://caras.com.br/wp-content/uploads/2026/12/fazenda-kamila-siomioni-406x228.jpg",
+   "date": "2026-12-17T02:51:16.000Z",
+   "source": "Caras",
+   "feed": "Caras",
+   "categories": [
+    "tv",
     "novidades"
    ]
   },
@@ -53,35 +967,6 @@
    "feed": "Caras",
    "categories": [
     "tv",
-    "novidades"
-   ]
-  },
-  {
-   "id": "1xuyw3f",
-   "title": "Após Marina Ruy Barbosa negar romance, Janones se manifesta: 'Nem toda admiração é paixão'",
-   "summary": "André Janones se pronunciou nesta quarta-feira (16) após Marina Ruy Barbosa negar os rumores de um possível romance entre os dois. O deputado federal publicou uma nota de esclarecimento nas redes sociais e explicou suas declarações sobre a aproximação com…",
-   "link": "https://revistaquem.globo.com/noticias/noticia/2026/12/apos-marina-ruy-barbosa-negar-romance-janones-se-manifesta-nem-toda-admiracao-e-paixao.ghtml",
-   "image": "https://s2-quem.glbimg.com/_xMI0tob9IAnghm3INH0S0dJIgs=/i.s3.glbimg.com/v1/AUTH_b0f0e84207c948ab8b8777be5a6a4395/internal_photos/bs/2026/j/i/XKEbhHQze2oTbyRrQCwQ/design-sem-nome-32-.jpg",
-   "date": "2026-12-17T02:31:37.000Z",
-   "source": "Quem",
-   "feed": "Quem",
-   "categories": [
-    "romances",
-    "festas",
-    "novidades"
-   ]
-  },
-  {
-   "id": "re6efy",
-   "title": "Grupo de trabalho conclui relatório sobre microrreatores nucleares",
-   "summary": "Análise sobre a viabilidade de implantar a tecnologia foi entregue ao comitê chefiado pelo Gabinete de Segurança Institucional",
-   "link": "https://www.poder360.com.br/poder-energia/grupo-de-trabalho-conclui-relatorio-sobre-microrreatores-nucleares/",
-   "image": "https://static.poder360.com.br/uploads/2026/12/angra3-foto-1200x675.jpg",
-   "date": "2026-12-17T02:25:46.000Z",
-   "source": "Poder360",
-   "feed": "Poder360",
-   "categories": [
-    "romances",
     "novidades"
    ]
   },
@@ -140,73 +1025,16 @@
    ]
   },
   {
-   "id": "10lltk",
-   "title": "Maraisa faz chá de lingerie antes de casamento com Fernando Mocó; veja fotos",
-   "summary": "A contagem regressiva para o casamento de Maraisa, de 38 anos, com o empresário Fernando Mocó, de 45, já começou. A cantora, que forma dupla sertaneja com a irmã gêmea, Maiara, apareceu em um registro compartilhado nas redes sociais por Milena, sua futura…",
-   "link": "https://revistaquem.globo.com/noticias/noticia/2026/12/maraisa-faz-cha-de-lingerie-antes-de-casamento-com-fernando-moco-veja-fotos.ghtml",
-   "image": "https://s2-quem.glbimg.com/qL0_k7vf31tFGFVkwmDGLzMw7hg=/i.s3.glbimg.com/v1/AUTH_b0f0e84207c948ab8b8777be5a6a4395/internal_photos/bs/2026/H/P/cePXBTRwSwu5WQV6b2zg/design-sem-nome-31-.jpg",
-   "date": "2026-12-17T02:02:34.000Z",
-   "source": "Quem",
-   "feed": "Quem",
+   "id": "n3hzvi",
+   "title": "Aos 56 anos, personalidade da internet comanda fazenda de cacau com sensores no solo e fertirrigação digital em ES",
+   "summary": "Cercada por lagoa e com formato que lembra uma mão aberta, propriedade abastece linha de chocolates finos da marca.",
+   "link": "https://caras.com.br/casa-dos-famosos/aos-56-anos-personalidade-da-internet-comanda-fazenda-de-cacau-com-sensores-no-solo-e-fertirrigacao-digital-em-es.phtml",
+   "image": "https://caras.com.br/wp-content/uploads/2026/12/fazenda-ale-costa-406x228.jpg",
+   "date": "2026-12-17T02:07:59.000Z",
+   "source": "Caras",
+   "feed": "Caras",
    "categories": [
-    "romances",
-    "novidades"
-   ]
-  },
-  {
-   "id": "efei30",
-   "title": "Câmara aprova projeto que muda regras de custeio das baterias",
-   "summary": "Relatório de Danilo Forte amplia alcance do texto e permite compensação por cortes de geração; proposta vai ao Senado",
-   "link": "https://www.poder360.com.br/poder-congresso/camara-aprova-projeto-que-muda-regras-de-custeio-das-baterias/",
-   "image": "https://static.poder360.com.br/uploads/2026/12/plenario-camara-16dez2026-1200x675.jpg",
-   "date": "2026-12-17T01:53:08.000Z",
-   "source": "Poder360",
-   "feed": "Poder360",
-   "categories": [
-    "politica",
-    "novidades"
-   ]
-  },
-  {
-   "id": "1f6vmtf",
-   "title": "A atriz Marina Ruy Barbosa se pronunciou nesta quarta-feira (16) para negar os rumores de um possível relacionamento com o deputado federal André Janones (Rede-MG). A manifestação ocorreu após o parlamentar afirmar, em entrevista ao podcast do jor",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1mZnRNclRsVXUzaWJpSGZjM0ZFS1hsMWdIQ2ltZzRsWHdWdVVtNHM1RlVtTW4yUmNQVE9mTVllMEtBSVZyRzR5SkZPeDBSYVNaUTU2ZFVB?oc=5",
-   "image": "",
-   "date": "2026-12-17T01:53:06.000Z",
-   "source": "Instagram",
-   "feed": "Google Notícias",
-   "categories": [
-    "romances",
-    "politica",
-    "festas",
-    "novidades"
-   ]
-  },
-  {
-   "id": "132ub4s",
-   "title": "Musa dos anos 1980, Roberta Close faz aparição rara e agita a web",
-   "summary": "A modelo e empresária Roberta Close, de 62 anos de idade, fez uma aparição raríssima na web com uma foto recente tirada com o amigo e escritor Fábio Fabrício Fabretti. Ele usou seu perfil do Instagram para prestar uma homenagem à amiga, que é discreta nas…",
-   "link": "https://revistaquem.globo.com/noticias/noticia/2026/12/musa-dos-anos-1980-roberta-close-faz-aparicao-rara-e-agita-a-web.ghtml",
-   "image": "https://s2-quem.glbimg.com/WXBbjQY3TDKZvz1u91D5a5Rbzvw=/i.s3.glbimg.com/v1/AUTH_b0f0e84207c948ab8b8777be5a6a4395/internal_photos/bs/2026/B/4/lZPKjYQSK6jm9w8bLqAw/123df.jpg",
-   "date": "2026-12-17T01:49:23.000Z",
-   "source": "Quem",
-   "feed": "Quem",
-   "categories": [
-    "novidades"
-   ]
-  },
-  {
-   "id": "1qfeveu",
-   "title": "“Quero IA popular falando nós quer, nós vai”, diz Lula",
-   "summary": "Presidente defendeu democratização de linguagem de IAs para que toda a população tenha acesso às ferramentas",
-   "link": "https://www.poder360.com.br/poder-governo/quero-ia-popular-falando-nos-quer-nos-vai-diz-lula/",
-   "image": "https://i.ytimg.com/vi/piP8jTIVniM/hqdefault.jpg",
-   "date": "2026-12-17T01:44:13.000Z",
-   "source": "Poder360",
-   "feed": "Poder360",
-   "categories": [
-    "politica",
+    "tv",
     "novidades"
    ]
   },
@@ -224,6 +1052,19 @@
    ]
   },
   {
+   "id": "5cmmy6",
+   "title": "Aos 57 anos, ex-jogador troca estádios europeus por fazenda de 200.000.000 m² com pecuária e lavouras na AR",
+   "summary": "Ex-atacante argentino administra terras em Santa Fe ao lado do pai e aposta na diversificação agrícola após deixar os gramados.",
+   "link": "https://caras.com.br/casa-dos-famosos/aos-57-anos-ex-jogador-troca-estadios-europeus-por-fazenda-de-200-000-000-m%c2%b2-com-pecuaria-e-lavouras-na-ar.phtml",
+   "image": "https://caras.com.br/wp-content/uploads/2026/07/batistuta-406x228.jpg",
+   "date": "2026-12-17T01:40:23.000Z",
+   "source": "Caras",
+   "feed": "Caras",
+   "categories": [
+    "novidades"
+   ]
+  },
+  {
    "id": "1t1eyf4",
    "title": "Fisiculturista Gorila Albino morre aos 28 anos em SP; saiba detalhes reproducao Instagram",
    "summary": "Fisiculturista estava internado em coma induzido desde o início do mês",
@@ -233,47 +1074,6 @@
    "source": "Hugo Gloss",
    "feed": "Hugo Gloss",
    "categories": [
-    "novidades"
-   ]
-  },
-  {
-   "id": "fc3seh",
-   "title": "Marina Ruy Barbosa sobre suposto romance com Janones: 'Vontade de sempre me associarem a algum homem'",
-   "summary": "Marina Ruy Barbosa decidiu colocar um ponto final nas especulações sobre um possível romance com André Janones. Nesta quarta-feira (16), a atriz se pronunciou no X após o deputado federal revelar que os dois tiveram uma \"conexão muito grande\" ao se…",
-   "link": "https://revistaquem.globo.com/noticias/noticia/2026/12/marina-ruy-barbosa-se-pronuncia-apos-andre-janones-sugerir-aproximacao-nao-tem-romance-nenhum.ghtml",
-   "image": "https://s2-quem.glbimg.com/8Dh_LMD3GrAP0rlJIGcRZCgLX5s=/i.s3.glbimg.com/v1/AUTH_b0f0e84207c948ab8b8777be5a6a4395/internal_photos/bs/2026/h/5/Qmz5xfTcan0Jd0maPGOQ/design-sem-nome-30-.jpg",
-   "date": "2026-12-17T01:38:39.000Z",
-   "source": "Quem",
-   "feed": "Quem",
-   "categories": [
-    "romances",
-    "novidades"
-   ]
-  },
-  {
-   "id": "19bxnmd",
-   "title": "Jade Picon deixa marquinha de sol à mostra em look com costas desnudas",
-   "summary": "Jade Picon, de 25 anos, lançou em São Paulo, nesta quarta-feira (16), uma collab de moda praia com o estilista Amir Slama, de 61 anos. A atriz, de 25, deixou a marquinha de sol e do biquíni à mostra ao eleger um look com costas desnudas. O vestido ainda…",
-   "link": "https://revistaquem.globo.com/noticias/noticia/2026/12/jade-picon-deixa-marquinha-de-sol-a-mostra-em-look-com-costas-desnudas.ghtml",
-   "image": "https://s2-quem.glbimg.com/yG3-MCszHQoulfi4aftCndN9ia0=/i.s3.glbimg.com/v1/AUTH_b0f0e84207c948ab8b8777be5a6a4395/internal_photos/bs/2026/W/R/dav165SaWDccd4pG73MQ/jade-1-.jpg",
-   "date": "2026-12-17T01:34:32.000Z",
-   "source": "Quem",
-   "feed": "Quem",
-   "categories": [
-    "novidades"
-   ]
-  },
-  {
-   "id": "1e8escq",
-   "title": "Mano Brown referencia depoimento de Lula na Lava Jato em clipe; assista",
-   "summary": "Vídeo encena audiência judicial semelhante à de Lula em Curitiba; faixa integra novo EP do grupo, após 12 anos de hiato",
-   "link": "https://www.poder360.com.br/poder-cultura/mano-brown-referencia-depoimento-de-lula-na-lava-jato-em-clipe-assista/",
-   "image": "https://static.poder360.com.br/uploads/2026/12/ManoBrown-clipe-OChefe-1200x675.jpg",
-   "date": "2026-12-17T01:24:00.000Z",
-   "source": "Poder360",
-   "feed": "Poder360",
-   "categories": [
-    "politica",
     "novidades"
    ]
   },
@@ -305,15 +1105,16 @@
    ]
   },
   {
-   "id": "1bqvqr0",
-   "title": "Maíra Cardi posta momentos em família com cliques raros da caçula",
-   "summary": "A empresária Maíra Cardi, de 43 anos de idade, costuma preservar a vida pessoal, especialmente a filha caçula, Eloah, de 1 ano, que ela teve com o atual marido, o coach de finanças Thiago Nigro, o Primo Rico, de 36. Porém, nesta quarta-feira (16), Maíra…",
-   "link": "https://revistaquem.globo.com/noticias/filhos-dos-famosos/noticia/2026/12/maira-cardi-posta-momentos-em-familia-com-cliques-raros-da-cacula.ghtml",
-   "image": "https://s2-quem.glbimg.com/n6i5Ffyusz599FAXEUnthIW2p6o=/i.s3.glbimg.com/v1/AUTH_b0f0e84207c948ab8b8777be5a6a4395/internal_photos/bs/2026/B/M/lZvLk6QgaE1AppAnx8cg/abre.jpg",
-   "date": "2026-12-17T01:20:53.000Z",
-   "source": "Quem",
-   "feed": "Quem",
+   "id": "1itbs09",
+   "title": "Ana Campagnolo se encontra com Valdemar após polêmica",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMExOd1FLZ0xiaW16VGZKU1hvbVVjdzVzOE96aTZoTVpjNFZfbTVheUlaaTl3R3dPWWhhYXBsdV9DNnMwYVVUa2k4SXdGY2h6MWMyczVncEZsOWtmSW1aSnJ5UG9YZW9iN0VUeHVGZHFmTnRSVnBYR0JDWlRtOXpGdkFhUlhJRU1mbk02ZUp1NVo3NlRoMF9zMER3MExnYlhHRWpOQw?oc=5",
+   "image": "",
+   "date": "2026-12-17T01:19:00.000Z",
+   "source": "Pleno.News",
+   "feed": "Google Notícias",
    "categories": [
+    "politica",
     "novidades"
    ]
   },
@@ -332,34 +1133,6 @@
    ]
   },
   {
-   "id": "1uxmr0w",
-   "title": "Thalita Zampirolli exibe abdômen definido e revela dieta com 50 ovos por dia para o Carnaval 2027",
-   "summary": "Thalita Zampirolli, de 37 anos, já está intensificando os preparativos para o Carnaval 2027. Rainha de bateria da Acadêmicos de Niterói, a atriz exibiu o abdômen definido durante um treino de musculação e compartilhou detalhes da rotina de exercícios e…",
-   "link": "https://revistaquem.globo.com/saude/fitness/noticia/2026/12/thalita-zampirolli-exibe-abdomen-definido-revela-dieta-com-50-ovos-por-dia-para-o-carnaval-2027.ghtml",
-   "image": "https://s2-quem.glbimg.com/_fGTQsTIsF1hjSDVqRgIc1HmhZ8=/i.s3.glbimg.com/v1/AUTH_b0f0e84207c948ab8b8777be5a6a4395/internal_photos/bs/2026/1/I/jl3o6mT6KMSYD4dNBD9A/fotojet-80-.jpg",
-   "date": "2026-12-17T01:10:43.000Z",
-   "source": "Quem",
-   "feed": "Quem",
-   "categories": [
-    "festas",
-    "novidades"
-   ]
-  },
-  {
-   "id": "1qkusnb",
-   "title": "Jornada de trabalho de jornalistas fica igual com 5 X 2, diz Marinho",
-   "summary": "Ministro explicou que para categorias que já cumprem o novo limite de 42 horas semanais, como é o caso de profissionais de veículos de mídia, basta só adequar essa jornada à escala 5 X 2, conforme decidiu o STF; com isso, a carga diária vai para 8 horas e…",
-   "link": "https://www.poder360.com.br/poder-midia/jornada-de-trabalho-de-jornalistas-fica-igual-com-5-x-2-diz-marinho/",
-   "image": "https://i.ytimg.com/vi/fc8k8K91R0s/hqdefault.jpg",
-   "date": "2026-12-17T01:08:29.000Z",
-   "source": "Poder360",
-   "feed": "Poder360",
-   "categories": [
-    "politica",
-    "novidades"
-   ]
-  },
-  {
    "id": "senctx",
    "title": "Participante da ‘Dança dos Famosos’ morreu após luta contra o câncer",
    "summary": "Relembre! Atriz Françoise Forton morreu em janeiro de 2022 após luta contra o câncer; saiba detalhes",
@@ -369,61 +1142,6 @@
    "source": "Contigo",
    "feed": "Contigo",
    "categories": [
-    "novidades"
-   ]
-  },
-  {
-   "id": "qhs1d0",
-   "title": "MDB declara apoio à reeleição de Alcolumbre",
-   "summary": "Bancada afirma que senador tem experiência na condução dos trabalhos legislativos e capacidade de articulação entre diferentes forças políticas",
-   "link": "https://www.poder360.com.br/poder-congresso/mdb-declara-apoio-a-reeleicao-de-alcolumbre/",
-   "image": "https://static.poder360.com.br/uploads/2026/12/WhatsApp-Image-2026-12-16-at-18.38.23-1.jpeg",
-   "date": "2026-12-17T01:05:06.000Z",
-   "source": "Poder360",
-   "feed": "Poder360",
-   "categories": [
-    "politica",
-    "novidades"
-   ]
-  },
-  {
-   "id": "9nkgf6",
-   "title": "Carol Nakamura fica presa no trânsito e faz xixi em garrafinha: 'Errei e fiz no chão'",
-   "summary": "Carol Nakamura contou uma situação inusitada que passou ao ficar presa no trânsito de São Paulo. A atriz, de 43 anos, estava muito apertada para ir ao banheiro e resolveu aderir à ideia da amiga com quem estava, dona do carro, \"fazer xixi em uma…",
-   "link": "https://revistaquem.globo.com/noticias/noticia/2026/12/carol-nakamura-fica-presa-no-transito-e-faz-xixi-em-garrafinha-errei-e-fiz-no-chao.ghtml",
-   "image": "https://s2-quem.glbimg.com/lI2x92J7IEpCC_cNqGOe3h3I-S8=/i.s3.glbimg.com/v1/AUTH_b0f0e84207c948ab8b8777be5a6a4395/internal_photos/bs/2026/F/q/hTiuULQcO4wEED6wkKsg/carol-nakamura.jpg",
-   "date": "2026-12-17T01:00:56.000Z",
-   "source": "Quem",
-   "feed": "Quem",
-   "categories": [
-    "novidades"
-   ]
-  },
-  {
-   "id": "10m77a1",
-   "title": "Apontado como affair de Ana Castela, Jon Vlogs revela maior sonho da vida e surpreende fãs",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQdnd4bEVDbDBMT3ZyX29PS3ZaZ0pXQWthS3ZDVHhIdFFTRm9QZTJIeWdXX0FzdmhOamZUaU9fR2M4ejI5Wkh5b1R2anJRdnpiSVkzTHdyX3BkUTFrNUJSZHpLRXJnZlA4VW5LWTlCeXc2U0lkLTJPdjM1WWhSbWtvOUlrSjhhVmJqUmdFakN6R3Fwc3dxTm1veXdOS2htYUZEcjlESVVmNGRyT2RGR3ZJbW1xcnBDYkxQTmpQOF83aXNsSjJGZGpBTFotSnhhQWJz0gHWAUFVX3lxTE5xVnpaUHZMbkowRno2Q2x5T1hlZmdFWkJvbzRHQVhYNncyeXpvbGNQVnF0REpNZnlISm1vaHhOdHkwb2ZFdHlULVU2V1JaNTcxbVd0RmptWmN1bEdUcm13NXBSY2V3WXVsazV6OVBkMUdpQ2xLNEp5ZmFjTWllc21EZ1NVMGJXRGhwMFZsSHl0bjVxZ1FyZTU5VHYyVGgtRUU0ZHMwOEZfSXFFRkYtR3YySUhubzJDaHc3dEp2TWI1SzNKSW1UVGl6WVNLbHBYaTlqcVZaaXc?oc=5",
-   "image": "",
-   "date": "2026-12-17T00:59:00.000Z",
-   "source": "Banda B",
-   "feed": "Google Notícias",
-   "categories": [
-    "romances",
-    "novidades"
-   ]
-  },
-  {
-   "id": "ie67ll",
-   "title": "Miss Bumbum Kerolay Chaves recusa papel de Maria em peça de Natal e explica motivo",
-   "summary": "A Miss Bumbum 2025 e influenciadora Kerolay Chaves, de 25 anos de idade, afirma ter recusado um convite para interpretar Maria, mãe de Jesus, em uma peça de teatro de Natal. A mineira, que trabalha com a produção de conteúdo adulto, diz não gostar de…",
-   "link": "https://revistaquem.globo.com/noticias/noticia/2026/12/miss-bumbum-kerolay-chaves-recusa-papel-de-maria-em-peca-de-natal-e-explica-motivo.ghtml",
-   "image": "https://s2-quem.glbimg.com/3SaQVEPSG6dtySjNJxNd_RssyPo=/i.s3.glbimg.com/v1/AUTH_b0f0e84207c948ab8b8777be5a6a4395/internal_photos/bs/2026/m/0/nFnt59SuKJwPyzLdfX5g/8yatm6atnijznjpjci5sbvnmlvj2bsdgzlbkzvrmch52blxmo4mdmxazm4ijnzozzlbnauc3bsfdzmjzmjjgnizjm0cty3qgzymdmjljmirzmwitnlzjngjtjlzjngjtjzudn4mjryusnwizmx8vl1etlf9vlwitlfpzn.jpg",
-   "date": "2026-12-17T00:57:47.000Z",
-   "source": "Quem",
-   "feed": "Quem",
-   "categories": [
-    "teen",
     "novidades"
    ]
   },
@@ -438,21 +1156,6 @@
    "feed": "Contigo",
    "categories": [
     "tv",
-    "novidades"
-   ]
-  },
-  {
-   "id": "fg8d3n",
-   "title": "Ludmilla celebra 7 anos de casamento com Brunna Gonçalves e aniversário da esposa: 'Minha pessoa favorita'",
-   "summary": "Ludmilla, de 31 anos, se declarou a Brunna Gonçalves na noite desta quarta-feira (16), por meio do seu Instagram, para celebrar o aniversário de 35 anos da dançarina e também o aniversário de casamento. As duas completam hoje sete meses de união. Em Nova…",
-   "link": "https://revistaquem.globo.com/noticias/noticia/2026/12/ludmilla-celebra-7-anos-de-casamento-com-brunna-goncalves-e-aniversario-da-esposa-minha-pessoa-favorita.ghtml",
-   "image": "https://s2-quem.glbimg.com/eOgf1B4qPsLm3yLUD9H_JgB5Q_g=/i.s3.glbimg.com/v1/AUTH_b0f0e84207c948ab8b8777be5a6a4395/internal_photos/bs/2026/f/5/bzArW0TCG5AwI3S0md6Q/ludmilla.jpg",
-   "date": "2026-12-17T00:54:10.000Z",
-   "source": "Quem",
-   "feed": "Quem",
-   "categories": [
-    "romances",
-    "festas",
     "novidades"
    ]
   },
@@ -485,19 +1188,6 @@
    ]
   },
   {
-   "id": "1lkzqef",
-   "title": "Gretchen rebateu as críticas que recebeu após divulgar o resultado de um procedimento estético. Em entrevista ao “Jornal dos Famosos”, da @leodiastv nesta quarta-feira (16), a cantora explicou que a intervenção foi além do abdômen e revelou quais regiõ",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0yaTBYS3B1VDJ6cDE5ckNwN0diSDBjMHNXR0xnUGpWdHdXdXFBRTZTNmVJUmx0WC15T3dtYnhLUnZub0VMRnVrdFRiVlhzdlE3YUE?oc=5",
-   "image": "",
-   "date": "2026-12-17T00:50:10.000Z",
-   "source": "Instagram",
-   "feed": "Google Notícias",
-   "categories": [
-    "novidades"
-   ]
-  },
-  {
    "id": "1bfurrv",
    "title": "Deboche? Thayse Teixeira faz declaração polêmica após demissões do SBT: ‘Me conforta’",
    "summary": "PEGOU PESADO? Thayse Teixeira choca com declaração após demissões no SBT",
@@ -512,19 +1202,6 @@
    ]
   },
   {
-   "id": "1i4h6kp",
-   "title": "Filho de Bruno, dupla com Marrone, impressiona ao ostentar corpo musculoso aos 18 anos: 'Gigante'",
-   "summary": "De tijolinho em tijolinho, Enzo Rabelo, de 18 anos, vem construindo um físico musculoso. O cantor, filho de Bruno, da dupla sertaneja com Marrone, chamou atenção nas redes sociais nesta quarta-feira (16) ao compartilhar um álbum de fotos durante um treino…",
-   "link": "https://revistaquem.globo.com/saude/fitness/noticia/2026/12/filho-de-bruno-dupla-com-marrone-impressiona-ao-ostentar-corpo-musculoso-aos-18-anos-gigante.ghtml",
-   "image": "https://s2-quem.glbimg.com/k-qToOTiLibye1a3IbcEoqFHsYw=/i.s3.glbimg.com/v1/AUTH_b0f0e84207c948ab8b8777be5a6a4395/internal_photos/bs/2026/P/B/oxGOSjSZKZhxE92grtnw/design-sem-nome-27-.jpg",
-   "date": "2026-12-17T00:49:03.000Z",
-   "source": "Quem",
-   "feed": "Quem",
-   "categories": [
-    "novidades"
-   ]
-  },
-  {
    "id": "19vxb0k",
    "title": "Keke Palmer confronta Justin Timberlake sobre Britney Spears e Janet Jackson; assista Keke Palmer confronta Justin Timberlake sobre Britney Spears e Janet Jackson; assista! (Foto: Getty/ Reprodução/ YouTube)",
    "summary": "Keke questionou o cantor sobre as consequências de suas atitudes e os privilégios que marcaram sua trajetória",
@@ -533,33 +1210,6 @@
    "date": "2026-12-17T00:43:28.000Z",
    "source": "Hugo Gloss",
    "feed": "Hugo Gloss",
-   "categories": [
-    "novidades"
-   ]
-  },
-  {
-   "id": "dyobsr",
-   "title": "Lula sugere Quaest para definir territórios ucranianos; Kiev rebate",
-   "summary": "Presidente propõe consulta sobre preferência por Rússia ou Ucrânia; governo ucraniano diz que população já decidiu em referendo em 1991",
-   "link": "https://www.poder360.com.br/poder-governo/lula-sugere-quaest-para-definir-territorios-ucranianos-kiev-rebate/",
-   "image": "https://i.ytimg.com/vi/sd6-F8Yt3lw/hqdefault.jpg",
-   "date": "2026-12-17T00:42:24.000Z",
-   "source": "Poder360",
-   "feed": "Poder360",
-   "categories": [
-    "politica",
-    "novidades"
-   ]
-  },
-  {
-   "id": "1eru1fu",
-   "title": "Real motivo da morte de vice-campeã de fisiculturismo aos 30 anos vem à tona",
-   "summary": "Amélie Trisson, vice-campeã do Bigman Spain Pro, teve a morte confirmada pela Federação Internacional de Fisiculturismo e recebeu homenagens de colegas de profissão",
-   "link": "https://contigo.com.br/noticias/famosos/real-motivo-da-morte-de-vice-campea-de-fisiculturismo-aos-30-anos-vem-a-tona.phtml",
-   "image": "https://contigo.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-16-at-15.48.04-406x228.jpg",
-   "date": "2026-12-17T00:40:29.000Z",
-   "source": "Contigo",
-   "feed": "Contigo",
    "categories": [
     "novidades"
    ]
@@ -581,8 +1231,8 @@
   },
   {
    "id": "1i5clhz",
-   "title": "Senado aprova MP do Desenrola 3.0; medida também prorroga Gás do Povo por cinco anos",
-   "summary": "O Senado Federal aprovou nesta quarta-feira (16) a medida provisória (MP) que cria o programa Desenrola Brasil 3.0, voltado à renegociação de dívidas de consumidores inadimplentes. O texto também prevê a prorrogação por cinco anos do programa Gás do Povo,…",
+   "title": "Congresso aprova MP do Desenrola 3.0; medida também prorroga Gás do Povo por cinco anos",
+   "summary": "O Congresso Federal aprovou nesta quarta-feira (16) a medida provisória (MP) que cria o programa Desenrola Brasil 3.0, voltado à renegociação de dívidas de consumidores inadimplentes. O texto também prevê a prorrogação por cinco anos do programa Gás do…",
    "link": "https://g1.globo.com/politica/noticia/2026/12/16/senado-aprova-mp-do-desenrola-30-medida-tambem-prorroga-gas-do-povo-por-cinco-anos.ghtml",
    "image": "https://s2-g1.glbimg.com/DHNb5OaDrG-IvqcIF-pZHHIpX3U=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2024/U/Y/jB4AF9QjSVcFM46UBkZA/fta20240520073-1-.jpg",
    "date": "2026-12-17T00:36:10.000Z",
@@ -590,48 +1240,6 @@
    "feed": "g1 Política",
    "categories": [
     "politica",
-    "novidades"
-   ]
-  },
-  {
-   "id": "199m6e5",
-   "title": "Aos 37 anos, cantor administra refúgio rural com criação de gado de elite e estrutura que prioriza o conforto da família",
-   "summary": "Conhecido em todo o Brasil por sua carreira no universo sertanejo, o cantor Gusttavo Lima também investe na vida no campo",
-   "link": "https://caras.com.br/casa-dos-famosos/aos-37-anos-cantor-administra-refugio-rural-com-criacao-de-gado-de-elite-e-estrutura-que-prioriza-o-conforto-da-familia.phtml",
-   "image": "https://caras.com.br/wp-content/uploads/2026/12/SaveClip.App_958335178_18679460755063795_209687769143270949_n4-406x228.jpg",
-   "date": "2026-12-17T00:32:12.000Z",
-   "source": "Caras",
-   "feed": "Caras",
-   "categories": [
-    "politica",
-    "novidades"
-   ]
-  },
-  {
-   "id": "9hno2i",
-   "title": "Antes de Virginia, Zé Felipe ficou noivo de famosa; veja quem",
-   "summary": "Cantor Zé Felipe ficou noivo de famosa antes de iniciar relacionamento com a influenciadora Virginia Fonseca",
-   "link": "https://contigo.com.br/noticias/famosos/antes-de-virginia-ze-felipe-ficou-noivo-de-famosa-veja-quem.phtml",
-   "image": "https://contigo.com.br/wp-content/uploads/2026/12/SaveClip.App_902586367_186533047-406x228.jpg",
-   "date": "2026-12-17T00:30:34.000Z",
-   "source": "Contigo",
-   "feed": "Contigo",
-   "categories": [
-    "romances",
-    "teen",
-    "novidades"
-   ]
-  },
-  {
-   "id": "l7t2yd",
-   "title": "Fut dos 'parças'! Thiaguinho abre álbum de encontro com Neymar e amigos: 'Felicidade de estarmos juntos'",
-   "summary": "Thiaguinho, de 43 anos, compartilhou uma série de registros de um encontro especial com amigos. Entre os convidados estava Neymar, de 34, que participou de uma partida de futebol organizada para reunir nomes do esporte, da música e pessoas próximas. O…",
-   "link": "https://revistaquem.globo.com/eventos/noticia/2026/12/fut-dos-parcas-thiaguinho-abre-album-de-encontro-com-neymar-e-amigos.ghtml",
-   "image": "https://s2-quem.glbimg.com/npO1ytld-NlwFzHbbwIYXfWKSvU=/i.s3.glbimg.com/v1/AUTH_b0f0e84207c948ab8b8777be5a6a4395/internal_photos/bs/2026/Q/H/UZdYhNSLCfF5F3Yb1jBA/fotojet-79-.jpg",
-   "date": "2026-12-17T00:30:33.000Z",
-   "source": "Quem",
-   "feed": "Quem",
-   "categories": [
     "novidades"
    ]
   },
@@ -650,47 +1258,6 @@
    ]
   },
   {
-   "id": "1ve4tam",
-   "title": "CNJ cria grupo para mapear ações de risco fiscal à União",
-   "summary": "Coordenado por conselheiro do CNJ, grupo reúne AGU, PGFN e MPF e tem 180 dias para entregar diagnóstico",
-   "link": "https://www.poder360.com.br/poder-justica/cnj-cria-grupo-para-mapear-acoes-de-risco-fiscal-a-uniao/",
-   "image": "https://static.poder360.com.br/uploads/2026/12/Fachada-do-CNJ.-Credito-Romulo-SerpaAgencia-CNJ-1200x675.png",
-   "date": "2026-12-17T00:28:32.000Z",
-   "source": "Poder360",
-   "feed": "Poder360",
-   "categories": [
-    "politica",
-    "novidades"
-   ]
-  },
-  {
-   "id": "16b3pug",
-   "title": "Musa da Gaviões, Natacha Horana fala de bumbum 'perfeito' e suspeitas de silicone",
-   "summary": "Natacha Horana, de 35 anos de idade, tem chamado a atenção nos ensaios da Gaviões da Fiel pelo bumbum avantajado e definido. Musa da escola de samba, a dançarina e atriz, que tem cerca de 100 cm de quadril, garante que as curvas são resultado de uma…",
-   "link": "https://revistaquem.globo.com/eventos/carnaval/noticia/2026/12/musa-da-gavioes-natacha-horana-fala-de-bumbum-perfeito-e-suspeitas-de-silicone.ghtml",
-   "image": "https://s2-quem.glbimg.com/_ZbpkKr-fU3qiO0CUy0FJ5Hji4s=/i.s3.glbimg.com/v1/AUTH_b0f0e84207c948ab8b8777be5a6a4395/internal_photos/bs/2026/p/v/o20XUiSPONV3xVJayeaw/b2g1fb.jpg",
-   "date": "2026-12-17T00:18:14.000Z",
-   "source": "Quem",
-   "feed": "Quem",
-   "categories": [
-    "novidades"
-   ]
-  },
-  {
-   "id": "1tx4c4b",
-   "title": "Romance? Janones fala sobre Marina Ruy Barbosa: ‘Conexão muito grande’",
-   "summary": "CONTOU TUDO! Janones abre o jogo sobre Marina Ruy Barbosa após rumores de romance",
-   "link": "https://contigo.com.br/noticias/famosos/romance-janones-fala-sobre-marina-ruy-barbosa-conexao-muito-grande.phtml",
-   "image": "https://contigo.com.br/wp-content/uploads/2026/12/Andre-Janones-e-Marina-Ruy-Barbosa-406x228.jpg",
-   "date": "2026-12-17T00:17:51.000Z",
-   "source": "Contigo",
-   "feed": "Contigo",
-   "categories": [
-    "romances",
-    "novidades"
-   ]
-  },
-  {
    "id": "173nj90",
    "title": "Selton Mello vai dirigir e atuar em filme rodado em Buenos Aires, diz revista",
    "summary": "Selton Mello Richard Shotwell/Invision/AP O ator Selton Mello vai dirigir seu primeiro longa-metragem filmado fora do Brasil. A informação é da revista \"Variety\". Intitulado \"El Tiempo de las Cosas\", o quarto filme do também cineasta será rodado em Buenos…",
@@ -701,20 +1268,6 @@
    "feed": "g1 Pop & Arte",
    "categories": [
     "tv",
-    "novidades"
-   ]
-  },
-  {
-   "id": "sb5nmu",
-   "title": "Leia a íntegra do PL que regulamenta a IA",
-   "summary": "Câmara aprovou urgência por 298 votos a 154; texto do Senado tem 80 artigos e pode mudar com o parecer do relator",
-   "link": "https://www.poder360.com.br/poder-integras/leia-a-integra-do-pl-que-regulamenta-a-ia/",
-   "image": "https://static.poder360.com.br/uploads/2024/10/inteligencia-artificial.jpg",
-   "date": "2026-12-17T00:15:11.000Z",
-   "source": "Poder360",
-   "feed": "Poder360",
-   "categories": [
-    "politica",
     "novidades"
    ]
   },
@@ -760,63 +1313,6 @@
    ]
   },
   {
-   "id": "1l3geiv",
-   "title": "Exército de Israel mata capacetes-azuis da ONU na Síria",
-   "summary": "Guterres diz que 2 nepaleses morreram e 12 ficaram feridos no Golã; Exército israelense fala em erro e abre investigação",
-   "link": "https://www.poder360.com.br/poder-internacional/exercito-de-israel-mata-capacetes-azuis-da-onu-na-siria/",
-   "image": "https://static.poder360.com.br/uploads/2026/12/Capacetes-azuis-na-Missao-da-ONU-no-Mali-Gema-CortesMINUSMA-1200x675.png",
-   "date": "2026-12-17T00:08:18.000Z",
-   "source": "Poder360",
-   "feed": "Poder360",
-   "categories": [
-    "politica",
-    "novidades"
-   ]
-  },
-  {
-   "id": "814xz7",
-   "title": "Aos 32 anos, ex-BBB cria filho em mansão de R$ 9 milhões com sala de cinema e lago que se tornou refúgio em SP",
-   "summary": "Influenciadora troca interior por imóvel em Pinheiros para facilitar rotina do filho e aposta em refúgio moderno com piscina, cinema e lazer",
-   "link": "https://caras.com.br/atualidades/32-anos-ex-bbb-filho-mansa-9-milhoes-cinema-lago-refugio-sp.phtml",
-   "image": "https://caras.com.br/wp-content/uploads/2026/12/Design-sem-nome-2026-12-16T143141.144-406x228.jpg",
-   "date": "2026-12-17T00:07:07.000Z",
-   "source": "Caras",
-   "feed": "Caras",
-   "categories": [
-    "tv",
-    "teen",
-    "novidades"
-   ]
-  },
-  {
-   "id": "1ghqqeo",
-   "title": "Gleici Damasceno e Fernanda Bande são confirmadas no BBB 27, adianta colunista",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQk5wSWszcWFFdkZqWER0Q0lQZnlrMDRRWTkyUUdZdTV4REpvVmlIMWMwWkJmTWloWWZNeGpacXFsZFFGeXJBYTV0MG8xZS0tZmRTeDVLLW1qQXVrbm9kVmdpZmxjbXNuUUFGQlFzS0NZMDFpTVAyX01Ccl84Yi1POE5BZ19lQ29nT2ZTX2pwS1N6NTlIQ08zenF5d0o1dnA1cUZwVExXa1Y2aG9ad3NBeTQ4QVVJVUtC?oc=5",
-   "image": "",
-   "date": "2026-12-17T00:06:45.000Z",
-   "source": "Rádio Itatiaia",
-   "feed": "Google Notícias",
-   "categories": [
-    "tv",
-    "novidades"
-   ]
-  },
-  {
-   "id": "aeyook",
-   "title": "Duda Nagle aos 43: ator engata noivado após separação e revela planos para o futuro em família",
-   "summary": "Aos 43 anos, Duda Nagle reflete sobre a vida afetiva, detalha a rotina da guarda compartilhada de Zoe e o noivado com nutricionista",
-   "link": "https://caras.com.br/atualidades/duda-nagle-aos-43-ator-engata-noivado-apos-separacao-e-revela-planos-para-o-futuro-em-familia.phtml",
-   "image": "https://caras.com.br/wp-content/uploads/2026/12/duda-nagle--406x228.jpg",
-   "date": "2026-12-17T00:02:18.000Z",
-   "source": "Caras",
-   "feed": "Caras",
-   "categories": [
-    "romances",
-    "novidades"
-   ]
-  },
-  {
    "id": "1wgj19i",
    "title": "Entenda o termo Raul e o estilo que inspira a nova série brasileira da Netflix",
    "summary": "A gente te explica as referências presentes na produção.",
@@ -845,30 +1341,17 @@
    ]
   },
   {
-   "id": "1yj9sju",
-   "title": "Com beijo em Neymar, Bruna Biancardi compartilha momentos na cozinha ao lado da família; fotos",
-   "summary": "Bruna Biancardi, de 32 anos, entrou no clima do programa culinário e compartilhou momentos descontraídos na cozinha ao lado da família. A influenciadora publicou registros em que aparece acompanhada de Neymar e das filhas, Mavie e Mel, nesta quarta-feira…",
-   "link": "https://revistaquem.globo.com/noticias/filhos-dos-famosos/noticia/2026/12/com-beijinho-doce-no-neymar-bruna-biancardi-compartilha-momentos-na-cozinha-ao-lado-da-familia.ghtml",
-   "image": "https://s2-quem.glbimg.com/eq4ypS22KbssPiLTMmosPIEDo4s=/i.s3.glbimg.com/v1/AUTH_b0f0e84207c948ab8b8777be5a6a4395/internal_photos/bs/2026/A/n/CbPBeGRwerAK2N2M0MAg/fotojet-77-.jpg",
-   "date": "2026-12-16T23:55:07.000Z",
-   "source": "Quem",
-   "feed": "Quem",
+   "id": "1ire4vu",
+   "title": "Há 2 meses separada de Pedro Scooby, Cintia Dicker mantém 'casamento' com Salgueiro para o Carnaval 2027; surfista reage e web pede para famosos retomarem relação de 7 anos: 'Voltem!'",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi_wJBVV95cUxOREhsamlaMVJicWNpTDBnZlM3V2Q0V1VwNngtUEd0QUFfcDNsOE1FS19PY1BwdEp6T0x5SXVlTXo0TDhEZlZqNUVYQTN0YUZnLS12M1ZGWC1WN2lqZmxQek9XaHkxb0VkU0laZjVpQ3k2V1Bld2dNbkgxWlhYQlZubWZjSXptSTlDLWVtQUxhVnNpQy1tS081MmVOUVJ0SEdLeEQ2cmR1ZU8xclZNd1RyV2M4VjZXU2lpMnZjeFFDMkRYNzJXckRJSGxKNVRISHJOakdkY29YZEVMLWpaMmVzZkVWVmo5QkZReGNIY0FKdWI4U1dtMFY0VmRpZVlLcUw3OGx2M0toVC1pdzlmTG5ZMTRoMHN6dFpHOWlTNnNJa3kyNlhWNkdQZVQzTkJWZzNLWnRUa2V0VVBLZlljclVyR3FVRzhBdTIzbHRGSWttNzdzc05KUzhfVVpMQjloc3E3LTJveWVlRGNtUFROQkZNanNEQnJjXzAwZEJZM0hIMA?oc=5",
+   "image": "",
+   "date": "2026-12-16T23:58:05.000Z",
+   "source": "Terra",
+   "feed": "Google Notícias",
    "categories": [
-    "teen",
-    "novidades"
-   ]
-  },
-  {
-   "id": "flz7x7",
-   "title": "Resumo de Iludida: Próximo capítulo da novela turca, quinta, 17 de dezembro",
-   "summary": "Resumo do próximo capítulo de Iludida, novela turca da Record | Volkan (Caner Cindoruk) verá Aras (Berkay Ates) na casa de Asya (Cansu Dere)",
-   "link": "https://noticiasdatv.uol.com.br/noticia/novelas/resumo-de-iludida-proximo-capitulo-da-novela-turca-quinta-17-de-dezembro-160654",
-   "image": "https://noticiasdatv.uol.com.br/media/uploads/2026/11/volkan-caner-condoruk-iludida-1311.jpg",
-   "date": "2026-12-16T23:50:00.000Z",
-   "source": "Notícias da TV",
-   "feed": "Notícias da TV",
-   "categories": [
-    "tv",
+    "romances",
+    "festas",
     "novidades"
    ]
   },
@@ -887,72 +1370,15 @@
    ]
   },
   {
-   "id": "ba061l",
-   "title": "Aos 53 anos, Latino é pai de 10 herdeiros e vive relação próxima com alguns e tem conflitos com outros",
-   "summary": "Pai de dez filhos de diferentes relacionamentos, artista tem entre os herdeiros Suzanna Freitas, filha de Kelly Key, e Dayanna Maia, atriz que integrou série da Netflix; conheça todos",
-   "link": "https://caras.com.br/atualidades/aos-53-anos-latino-e-pai-de-10-herdeiros-e-vive-relacao-proxima-com-alguns-e-tem-conflitos-com-outros.phtml",
-   "image": "https://caras.com.br/wp-content/uploads/2026/10/latino--406x228.jpg",
-   "date": "2026-12-16T23:35:51.000Z",
-   "source": "Caras",
-   "feed": "Caras",
+   "id": "1lkzqef",
+   "title": "Gretchen rebateu as críticas que recebeu após divulgar o resultado de um procedimento estético. Em entrevista ao “Jornal dos Famosos”, da @leodiastv nesta quarta-feira (16), a cantora explicou que a intervenção foi além do abdômen e revelou quais regiõ",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0yaTBYS3B1VDJ6cDE5ckNwN0diSDBjMHNXR0xnUGpWdHdXdXFBRTZTNmVJUmx0WC15T3dtYnhLUnZub0VMRnVrdFRiVlhzdlE3YUE?oc=5",
+   "image": "",
+   "date": "2026-12-16T23:23:12.000Z",
+   "source": "Instagram",
+   "feed": "Google Notícias",
    "categories": [
-    "tv",
-    "novidades"
-   ]
-  },
-  {
-   "id": "1g6mf43",
-   "title": "Sindicato do RJ acusa Globo de descumprir regras da transição para a escala 5x2",
-   "summary": "Sindicato de Jornalistas do RJ acusa Globo de aumentar de forma unilateral a jornada de trabalho dos profissionais. Emissora ainda não comentou",
-   "link": "https://noticiasdatv.uol.com.br/noticia/televisao/sindicato-do-rj-acusa-globo-de-descumprir-regras-da-transicao-para-a-escala-5x2-161021",
-   "image": "https://noticiasdatv.uol.com.br/media/uploads/2026/12/padrao-globo-sindicato.jpg",
-   "date": "2026-12-16T23:32:00.000Z",
-   "source": "Notícias da TV",
-   "feed": "Notícias da TV",
-   "categories": [
-    "tv",
-    "novidades"
-   ]
-  },
-  {
-   "id": "vz9nrp",
-   "title": "Aos 41 anos, Nicole Bahls preserva rotina de cuidados com os porcos em sítio que serve de refúgio para mais de 80 animais",
-   "summary": "A influenciadora digital e empresária Nicole Bahls voltou a encantar os seguidores com registros de sua rotina no campo",
-   "link": "https://caras.com.br/casa-dos-famosos/aos-41-anos-nicole-bahls-preserva-rotina-de-cuidados-com-os-porcos-em-sitio-que-serve-de-refugio-para-mais-de-80-animais.phtml",
-   "image": "https://caras.com.br/wp-content/uploads/2026/12/nicole0-406x228.jpg",
-   "date": "2026-12-16T23:31:02.000Z",
-   "source": "Caras",
-   "feed": "Caras",
-   "categories": [
-    "teen",
-    "novidades"
-   ]
-  },
-  {
-   "id": "1ley0ai",
-   "title": "Defesa pede ao STF a redução de pena do general Braga Netto para 14 anos",
-   "summary": "14 de dezembro - Walter Souza Braga Netto é preso pela Polícia Federal. General da reserva e candidato a vice-presidente na chapa com Jair Bolsonaro na eleição de 2022, ele é alvo do inquérito que apura uma tentativa de golpe de estado. Braga Netto foi…",
-   "link": "https://g1.globo.com/politica/noticia/2026/12/16/defesa-pede-ao-stf-a-reducao-de-pena-do-general-braga-netto-para-14-anos.ghtml",
-   "image": "https://s2-g1.glbimg.com/kLyWJZ9Mtmrx_Eu79VVpTiSEY6k=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2024/4/P/sP5oQcSraHMhcTan7abQ/age20241215006.jpg",
-   "date": "2026-12-16T23:29:10.000Z",
-   "source": "g1 Política",
-   "feed": "g1 Política",
-   "categories": [
-    "politica",
-    "novidades"
-   ]
-  },
-  {
-   "id": "1epifb0",
-   "title": "Parados na enchente, âncoras da Record precisam de 'resgate' para trabalhar",
-   "summary": "Os âncoras Eduardo Ribeiro e Mariana Godoy enfrentaram um dia caótico em São Paulo, com trânsito intenso e resgate por motocicleta na tempestade",
-   "link": "https://noticiasdatv.uol.com.br/noticia/televisao/parados-na-enchente-ancoras-da-record-precisam-de-resgate-para-trabalhar-161022",
-   "image": "https://noticiasdatv.uol.com.br/media/uploads/2026/12/instagram-edu-ribeiro-mariana-godoy-1612.jpg",
-   "date": "2026-12-16T23:29:00.000Z",
-   "source": "Notícias da TV",
-   "feed": "Notícias da TV",
-   "categories": [
-    "tv",
     "novidades"
    ]
   },
@@ -980,20 +1406,6 @@
    "feed": "Google Notícias",
    "categories": [
     "festas",
-    "novidades"
-   ]
-  },
-  {
-   "id": "xcfxn8",
-   "title": "Eles disseram sim! Relembre os famosos que ficaram noivos em 2026",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNOGdqV2h6dWVTV1dBcndVaTFoNktnSEpWNldXeGpOUFpSNWdXbjJhUzZyWU9GVU10UXJjSk5ubTNIbXVzRGtScnc1TllWSkZfbWRMTm9WM3ZwWTFTUmVBNzc2MXVaVWo2cHJ0clpKaXpqOFk0NFpGTWFoQnpNX2RUTW1Nb2ZSajNJeS01a1dSTGpLWEY0ZUV5QkJlZlhESURKVTJ6SGdHdXphdHdTMV9j?oc=5",
-   "image": "",
-   "date": "2026-12-16T23:09:59.000Z",
-   "source": "Estrelando",
-   "feed": "Google Notícias",
-   "categories": [
-    "romances",
     "novidades"
    ]
   },
@@ -1067,48 +1479,6 @@
    ]
   },
   {
-   "id": "10ucojs",
-   "title": "Por Você: Lucas salva vida de Samuca e encara o lado mais revoltante de Aroldo",
-   "summary": "Lucas (Amaury Lorenzo) e Aroldo (Humberto Morais) se enfrentarão novamente em Por Você. O diretor protegerá Samuca (Kadu Spinola) do pai",
-   "link": "https://noticiasdatv.uol.com.br/noticia/novelas/por-voce-lucas-salva-vida-de-samuca-e-encara-o-lado-mais-revoltante-de-aroldo-160545",
-   "image": "https://noticiasdatv.uol.com.br/media/uploads/2026/12/aroldo-lucas-por-voce-0212.jpg",
-   "date": "2026-12-16T22:40:00.000Z",
-   "source": "Notícias da TV",
-   "feed": "Notícias da TV",
-   "categories": [
-    "tv",
-    "novidades"
-   ]
-  },
-  {
-   "id": "1xeaic7",
-   "title": "Rita Guedes nega briga com Livinho após falar de 'injustiça' na Dança dos Famosos",
-   "summary": "Rita Guedes desabafou sobre a Dança dos Famosos e disse ter enfrentado 'encontros infelizes'. Ela negou indireta a Livinho e aos outros finalistas",
-   "link": "https://noticiasdatv.uol.com.br/noticia/televisao/rita-guedes-nega-briga-com-livinho-apos-falar-de-injustica-na-danca-dos-famosos-160977",
-   "image": "https://noticiasdatv.uol.com.br/media/uploads/2026/12/padrao-rita-guedes-e-livinho.jpg",
-   "date": "2026-12-16T22:38:00.000Z",
-   "source": "Notícias da TV",
-   "feed": "Notícias da TV",
-   "categories": [
-    "tv",
-    "novidades"
-   ]
-  },
-  {
-   "id": "1tjpy0r",
-   "title": "Com título do PSG no Mundial, CazéTV tem o triplo de audiência de canal da Globo",
-   "summary": "Qual foi a audiência de PSG x Mamelodi na CazéTV e na Ge TV? Mundial de Clubes rendeu o melhor desempenho do canal de Casimiro desde a Copa",
-   "link": "https://noticiasdatv.uol.com.br/noticia/audiencias/com-titulo-do-psg-no-mundial-cazetv-tem-o-triplo-de-audiencia-de-canal-da-globo-161005",
-   "image": "https://noticiasdatv.uol.com.br/media/uploads/2026/12/vs-youtube-582highlightspsg2-0mamelodisundownsfifaclubworldcupfinal-youtube-12-19.jpg",
-   "date": "2026-12-16T22:28:00.000Z",
-   "source": "Notícias da TV",
-   "feed": "Notícias da TV",
-   "categories": [
-    "tv",
-    "novidades"
-   ]
-  },
-  {
    "id": "1x2rsc8",
    "title": "Thais Carla exibe nova forma física após cirurgias reparadoras e perda de 131 kg: “Nunca mostrei pra vocês assim”; veja Thais Carla exibe nova forma física após cirurgias reparadoras e perda de 131 kg: “Nunca mostrei pra vocês assim”; veja",
    "summary": "Thais Carla também atualizou os fãs sobre a recuperação e revelou que ainda pretende fazer outras plásticas",
@@ -1150,20 +1520,6 @@
    ]
   },
   {
-   "id": "1np66pk",
-   "title": "Resumo de Por Você: Próximo capítulo da novela, quinta, 17 de dezembro",
-   "summary": "Resumo do próximo capítulo de Por Você, novela das sete | Lucas (Amaury Lorenzo) impedirá a aproximação de Aroldo (Humberto Morais) com o caçula",
-   "link": "https://noticiasdatv.uol.com.br/noticia/novelas/resumo-de-por-voce-proximo-capitulo-da-novela-quinta-17-de-dezembro-160832",
-   "image": "https://noticiasdatv.uol.com.br/media/uploads/2026/11/lucas-amaury-lorenzo-por-voce-2809.jpg",
-   "date": "2026-12-16T22:20:00.000Z",
-   "source": "Notícias da TV",
-   "feed": "Notícias da TV",
-   "categories": [
-    "tv",
-    "novidades"
-   ]
-  },
-  {
    "id": "rxvd6e",
    "title": "MC Livinho diz que rompeu com time de futebol após pagar passagens do próprio bolso",
    "summary": "MC Livinho no Rock in Rio 2024 Reprodução/TV Globo MC Livinho disse que rompeu seu contrato com o time de futebol Cianorte Futebol Clube, do Paraná, por descumprimento contratual, e não por desistência unilateral do cantor. Segundo o posicionamento…",
@@ -1193,6 +1549,21 @@
    ]
   },
   {
+   "id": "lca9ck",
+   "title": "Pedro Scooby nega novo affair com Anitta e explica ida a evento no Rio de Janeiro",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPZnB1WkxLR0ZmWmxHMExFX0JCbjRMM0x5cWl1cmM4Ri1YNHIyVE92bkJNQmRVYmNVN1QycVBRZ3FkQi1Uek1CV1VrNENORDl3WGcwSFItdC1tdHN6YTNCa0Nqb0FNdjJxUXZmLUkyZ0ZCVnpDc1J0c1JGcnhOVlA0WlhQNTFESkU?oc=5",
+   "image": "",
+   "date": "2026-12-16T22:01:12.000Z",
+   "source": "Jornal Metropolitan",
+   "feed": "Google Notícias",
+   "categories": [
+    "romances",
+    "festas",
+    "novidades"
+   ]
+  },
+  {
    "id": "64wrl4",
    "title": "Ex-PSG Mauro Icardi anuncia gravidez de China Suárez, apontada como pivô de traição no casamento",
    "summary": "",
@@ -1207,16 +1578,16 @@
    ]
   },
   {
-   "id": "11gbr5s",
-   "title": "Serginho campeão? Enquete atualizada adianta quem vai vencer A Fazenda 18",
-   "summary": "Sergio Hondjakoff deve sair milionário de A Fazenda 18. Ele disputa o título de campeão da temporada com Ariela Carasso, Eduarda Braum e Maíra Charken",
-   "link": "https://noticiasdatv.uol.com.br/noticia/a-fazenda/serginho-campeao-enquete-atualizada-adianta-quem-vai-vencer-a-fazenda-18-161000",
-   "image": "https://noticiasdatv.uol.com.br/media/uploads/2026/12/ariela-duda-maira-sergio-record.jpg",
-   "date": "2026-12-16T21:49:00.000Z",
-   "source": "Notícias da TV",
-   "feed": "Notícias da TV",
+   "id": "mtwrwe",
+   "title": "Roberto Viotto comemora 20 anos de sua clínica com festa para amigos e famosos",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNY2RlYjBScmljOExSRlVWSlp5M090TFl6VWl0dXl6a3F1SDBWSHFKcktfeHBBc3RMV01zRUJyOEpOTzFUNmpqOGZ6UkdGVVBNMmdrRlZldDRkLTJ1TzFXcGZfU3VxcnlUSVhpZjlFU0xiMXdPS2xRYUhVR0lCckhGVW16R2Q1bkNfRnY5Q2N0WEd5WV9VenFzbEhQU2RaU2VqS3lsVQ?oc=5",
+   "image": "",
+   "date": "2026-12-16T21:50:55.000Z",
+   "source": "O Buxixo",
+   "feed": "Google Notícias",
    "categories": [
-    "tv",
+    "festas",
     "novidades"
    ]
   },
@@ -1250,20 +1621,6 @@
    ]
   },
   {
-   "id": "poit2o",
-   "title": "Câmara aprova projeto que proíbe a recusa de abertura de conta e crédito a políticos, inclusive investigados",
-   "summary": "Câmara aprova projeto que proíbe a recusa de abertura de conta e crédito a políticos A Câmara dos Deputados aprovou nesta quarta-feira (16) um projeto de lei que proíbe que bancos recusem a abertura de contas e liberação de crédito a \"pessoas expostas…",
-   "link": "https://g1.globo.com/politica/noticia/2026/12/16/camara-aprova-projeto-que-proibe-a-recusa-de-abertura-de-conta-e-credito-a-politicos-inclusive-investigados.ghtml",
-   "image": "https://s2-g1.glbimg.com/PgXCeP5biaQduoxDqnTYZAWpK0A=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/G/7/zTlJErQBOksJUf0WamIQ/kayo-magalhaes.jpg",
-   "date": "2026-12-16T21:41:22.000Z",
-   "source": "g1 Política",
-   "feed": "g1 Política",
-   "categories": [
-    "politica",
-    "novidades"
-   ]
-  },
-  {
    "id": "hy0phs",
    "title": "Gravadora de Doechii rebate acusações de Gotye em processo milionário por uso de sample em “Anxiety” Gravadora de Doechii se defendeu em meio à processo judicial movido por Gotye. (Foto: Reprodução; YouTube)",
    "summary": "A gravadora de Doechii afirmou ter obtido autorização para utilizar o sample de Gotye e apresentou sua versão sobre a disputa judicial.",
@@ -1282,7 +1639,7 @@
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPYXdJTHUyalZhR3R1TFpCc3I4N1NWRW1lUjNWdVZqVHlGSVlYaXhESnVKQnB6TURyMHF1THVoZVZQTDYtLUo2aHJTRk1fTWY0dkxaNkpLblY2X05tN0FSMFdnT0dXcTN4V0lpZW5tdEJZcVpocXRmMTRGMlJqcHd3ZkJwMXphZE1FdUxmc0UweUdyWlJJc1g3YzlMdlZEUWlRU25qMnVWVThCUUtIaEphc2hFMWZ0dFlFcERvcWNaZUU2M2ctTEE?oc=5",
    "image": "",
-   "date": "2026-12-16T21:37:42.000Z",
+   "date": "2026-12-16T21:37:22.000Z",
    "source": "Carta de Notícias",
    "feed": "Google Notícias",
    "categories": [
@@ -1301,34 +1658,6 @@
    "feed": "Metrópoles Entret.",
    "categories": [
     "festas",
-    "novidades"
-   ]
-  },
-  {
-   "id": "1m7dse2",
-   "title": "Nunes Marques atende pedido de Fachin e vai julgar caso de Deltan no TSE nesta quinta",
-   "summary": "O presidente do Tribunal Superior Eleitoral (TSE), ministro Kassio Nunes Marques, decidiu colocar em julgamento na quinta-feira (17) a validade do registro de candidatura do senador eleito Deltan Dallagnol (Novo-PR). Nunes Marques atendeu a um pedido do…",
-   "link": "https://g1.globo.com/politica/noticia/2026/12/16/nunes-marques-atende-pedido-de-fachin-e-vai-incluir-o-caso-do-deltan-na-pauta-de-quinta-do-tse.ghtml",
-   "image": "https://s2-g1.glbimg.com/9wHPpjXmvTtT6xvNKXctuRVjfl4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/C/M/CBOzy3TXqi80tcM5otRA/55461989581-dcd063a0ae-k.jpg",
-   "date": "2026-12-16T21:30:29.000Z",
-   "source": "g1 Política",
-   "feed": "g1 Política",
-   "categories": [
-    "politica",
-    "novidades"
-   ]
-  },
-  {
-   "id": "p0rlna",
-   "title": "Lá na Minha Terra: Cesário é condenado e decide voltar às origens na cadeia",
-   "summary": "O castigo que Cesário/Severino (Daniel de Oliveira) merece finalmente chegará. O farsante será condenado à prisão em Lá na Minha Terra",
-   "link": "https://noticiasdatv.uol.com.br/noticia/novelas/la-na-minha-terra-cesario-e-condenado-e-decide-voltar-as-origens-na-cadeia-160554",
-   "image": "https://noticiasdatv.uol.com.br/media/uploads/2026/12/cesario-daniel-de-oliveira-la-na-minha-terra-0912.jpg",
-   "date": "2026-12-16T21:30:00.000Z",
-   "source": "Notícias da TV",
-   "feed": "Notícias da TV",
-   "categories": [
-    "tv",
     "novidades"
    ]
   },
@@ -1361,14 +1690,14 @@
    ]
   },
   {
-   "id": "18ob3p2",
-   "title": "Resumo de Lá Na Minha Terra: Próximo capítulo da novela, quinta, 17 de dezembro",
-   "summary": "Resumo do próximo capítulo de Lá Na Minha Terra, novela das seis | Cesário/Severino (Daniel de Oliveira) será condenado por falsidade ideológica",
-   "link": "https://noticiasdatv.uol.com.br/noticia/novelas/resumo-de-la-na-minha-terra-proximo-capitulo-da-novela-quinta-17-de-dezembro-160648",
-   "image": "https://noticiasdatv.uol.com.br/media/uploads/2026/12/cesario-daniel-de-oliveira-la-na-minha-terra-0912-3.jpg",
-   "date": "2026-12-16T21:20:00.000Z",
-   "source": "Notícias da TV",
-   "feed": "Notícias da TV",
+   "id": "sv028b",
+   "title": "Remo segue preparação para a estreia no Brasileiro da Série B",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMWotUjZjdWxKSWZrb1pYeUVYOXVDeS1PY240WEY4ak9vRzMzZjBWMDBWdHVINnJ2QkdpUWxocC0tV3JRWjgzblFZNHZFd3Nod3lsWURTUWNPVEs1LUx3X3FPUlh0ZlMyZVFvbUFMRTBwcG9RMnhmS1RHTlctZEFpSHZ2NGVZWmU0aDI3VXcyWjdNZlBUYjRXV2hDclNDSXMxazd3YlpfTUvSAagBQVVfeXFMTTFqLVI2Y3VsSklma29aWHlFWDl1Q3ktT2NuNFhGOGpPb0czM2YwVjAwVnR1SDZydkJHaVFsaHAtLVdyUVo4M25RWTR2RXdzaHd5bFlEU1FjT1RLNS1Md19xT1JYdGZTMmVRb21BTEUwcHBvUTJ4ZktUR05XLWRBaUh2djRlWVplNGgyN1V3Mlo3TWZQVGI0V1doQ3JTQ0lzMWs3d2JaX01L?oc=5",
+   "image": "",
+   "date": "2026-12-16T21:19:00.000Z",
+   "source": "Gazeta Esportiva",
+   "feed": "Google Notícias",
    "categories": [
     "tv",
     "novidades"
@@ -1394,7 +1723,7 @@
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE0yUjV5RTFaWXlGVVNEdGgwUUdDdXdwSEpwUUw1dXpnZXJtN1k0N3FhVzBTUUJqbWxNVGJMUlJFWWdFc096d1l6ZEw1SDJ1SGdTQTBJb2otaw?oc=5",
    "image": "",
-   "date": "2026-12-16T21:04:44.000Z",
+   "date": "2026-12-16T21:06:43.000Z",
    "source": "AFP Checamos",
    "feed": "Google Notícias",
    "categories": [
@@ -1403,44 +1732,16 @@
    ]
   },
   {
-   "id": "5giece",
-   "title": "Influenciadora 60+ abre o jogo sobre emagrecimento e ataques etaristas",
+   "id": "1aewzy9",
+   "title": "Neymar organiza festão de dois dias com programação especial em hotel de luxo em SP",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxObVpEQ2xmZE9qVEthVnFNN0V0NGV2U2JjNG1udGtkVkVTRERON1ZRMW1FNW5tS0NEd1h5ZkZhdkNieHJWZWlHOGNZVVNrek9kdWE5RVN4VFFCMG45Y3RBdmZCamJaNkRyWHc5Tk1pc1BVTHJ0MnZNblhZbERaS0NrRmFWdVlCdml0Z3hxSzcxVWJ1MGVoVEtwRUkxRU1qZ0lu?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWW5kNl9GeXNwUnRYMzE0d3dCeXZlLU5nV2JKTk8wOXBnQk5QUlZlRHdoUk04aHJBOWhxd2JMSUp5NEVOZVFjWExMdEFJMjJlaG5PaVlKMkw1VnhzTXdITzQ2Nklsb2RFN0lTLXBtLThyaTZ0SGlvTUtxOGd1amxoWlFENmFPZkdhdjBLMzhnckRLUGhScHJhNzNWYVVycW9xWGE2UFk3anZCYXNCalUyZUJvckNVWE020gG-AUFVX3lxTE1lMGdVdmNEVWp0bndaMFBTX05rNTJzQ2RZSWN1Z1g3SWxDYjVpZWNrM1lTeTlIYjFWZ2VlQ1NVU2R5enN1VklCOTV1RzFJcktvakJ2OEZyRDg4a3hsU3B6SFlheTh4ajhoWEN0RUc4VVVZdFhINnlNQk9mM1NnOXNVY0hqV0hlS29zMkRJclR5SE9GbXN4SVBzRUVYS3JFUlR2RDJPZExNa3VBUEs5azhFcFJ1Sk1iamNjOWMtWnc?oc=5",
    "image": "",
-   "date": "2026-12-16T21:00:00.000Z",
-   "source": "OFuxico",
+   "date": "2026-12-16T21:05:50.000Z",
+   "source": "Portal Leo Dias",
    "feed": "Google Notícias",
    "categories": [
-    "teen",
-    "novidades"
-   ]
-  },
-  {
-   "id": "16v1hhc",
-   "title": "Fiuk pode ser alvo de ação judicial após reclamações sobre conteúdo adulto",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOeGk1LXBBSENyN2VCbkpZRkZlV19GOWpaaWtxZ24yUVJkMjVGNEg3N1k4MGU4NVJxaU5MNEMyc3FDcno3LW9jZ3ViMHpzd2RSRlk4TlZDZGw5VGJxWURhMzQ4MHFHTG4yQ3NYZklJdG9xa1ZZWkNnTkprYm5SMlgwQXRnRTFMaU5Oa3kzdmFYSWdNX2tYb3ZwZEg4Ul9iZjI0RUcwcFVJR1FqNlI4VWJoTFg4QldqbUtXcHRlTkZJZlc5Q2poNUZUSjhvRUpQTnhkNFpDblZNamFVS3k1ei1tVHhKWUZYWGxIc3c?oc=5",
-   "image": "",
-   "date": "2026-12-16T20:59:01.000Z",
-   "source": "Rede Atlântida",
-   "feed": "Google Notícias",
-   "categories": [
-    "teen",
-    "novidades"
-   ]
-  },
-  {
-   "id": "jqqz2i",
-   "title": "Justiça de SP toma decisão sobre instrutor réu pela morte de jovem em salto de rope jump Maria Eduarda Rodrigues de Freitas, de 21 anos, morreu após realizar um salto de rope Jump sem a corda de segurança (Foto: Reprodução/Instagram)",
-   "summary": "Justiça explicou o motivo da determinação envolvendo Maicon Fernandes Cintra",
-   "link": "https://hugogloss.uol.com.br/brasil/justica-reu-rope-jump/",
-   "image": "https://media.hugogloss.uol.com.br/uploads/2026/08/os-presos-sao-luis-felipe-feliciano-egoroff-32-vitor-de-freitas-goncalves-27-e-maicon-fernandes-cintra-42-1781640186175_v2_750x421.png-617x346.jpg",
-   "date": "2026-12-16T20:53:24.000Z",
-   "source": "Hugo Gloss",
-   "feed": "Hugo Gloss",
-   "categories": [
-    "teen",
+    "festas",
     "novidades"
    ]
   },
@@ -1473,20 +1774,6 @@
    ]
   },
   {
-   "id": "7cq5n2",
-   "title": "Decisão de Fux sobre diplomação de Deltan é novo episódio da guerra de decisões individuais entre ministros do STF; entenda",
-   "summary": "Fux suspende decisão de Dino e libera diplomação de Deltan pela Justiça Eleitoral A guerra de decisões individuais sobre a diplomação do senador eleito pelo Paraná Deltan Dallagnol (Novo) pode levar o presidente do Supremo Tribunal Federal (STF), Edson…",
-   "link": "https://g1.globo.com/politica/noticia/2026/12/16/decisao-de-fux-sobre-diplomacao-de-deltan-e-novo-episodio-da-guerra-de-decisoes-individuais-entre-ministros-do-stf-entenda.ghtml",
-   "image": "https://s2-g1.glbimg.com/KPVCX04idLuwOIN8I_7iFa7pyM8=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/X/9/qqADZyR9AV9mrkPmYiAg/fux-dino.png",
-   "date": "2026-12-16T20:48:04.000Z",
-   "source": "g1 Política",
-   "feed": "g1 Política",
-   "categories": [
-    "politica",
-    "novidades"
-   ]
-  },
-  {
    "id": "3zvxwf",
    "title": "Douglas Ruas elogia escolha de Alckmin e já tenta marcar com Lula",
    "summary": "",
@@ -1515,19 +1802,6 @@
    ]
   },
   {
-   "id": "ipzz6d",
-   "title": "Kaká Diniz, marido de Simone Mendes, surpreende ao revelar valor do investimento para lançar músicas da cantora: “Menos você não consegue”; assista Kaká Diniz, marido de Simone Mendes, surpreende ao revelar valor do investimento para lançar músicas da cantora: “Menos você não consegue”; assista",
-   "summary": "Kaká Diniz disse que já mobilizou mais de 260 influenciadores em uma campanha de divulgacão",
-   "link": "https://hugogloss.uol.com.br/famosos/kaka-diniz-simone-mendes/",
-   "image": "https://media.hugogloss.uol.com.br/uploads/2025/05/simone-kaka-617x419.jpg",
-   "date": "2026-12-16T20:13:34.000Z",
-   "source": "Hugo Gloss",
-   "feed": "Hugo Gloss",
-   "categories": [
-    "novidades"
-   ]
-  },
-  {
    "id": "18jm9s9",
    "title": "De sapatilha a salto: como escolher o calçado para usar com calça aladim no verão",
    "summary": "Veja opções de sapatos que ajudam a criar looks estilosos com a peça volumosa nos dias mais quentes do ano",
@@ -1542,6 +1816,20 @@
    ]
   },
   {
+   "id": "5b97n5",
+   "title": "De Juliette a Miley Cyrus: 9 casamentos de famosos que marcaram 2026",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5FNHNLUGs2Wk1fUm1iOTJJUTliOHBuTEtWakpfX3djS0lYYk1FMGY2XzB6UU1fNWlaSmxDRHl1bkFpVHVxVktHVEtTdjhEdDRMOEt0c2hSMjByOThxaEpMYzNfVWNsZmFPMXc?oc=5",
+   "image": "",
+   "date": "2026-12-16T19:58:51.000Z",
+   "source": "Entretê Spin OFF",
+   "feed": "Google Notícias",
+   "categories": [
+    "romances",
+    "novidades"
+   ]
+  },
+  {
    "id": "nhiwuk",
    "title": "Trap de Teto ganha toque original com afrobeat e baticum baiano em álbum que inclui Anitta e Carlinhos Brown",
    "summary": "Teto lança o álbum 'Original', gravado inteiramente em Salvador (BA), com a presença de artistas da cidade, como Léo Santana Nino Franco / Divulgação ♫ CRÍTICA DE ÁLBUM Título: “Original” Artista: Teto Cotação: ★ ★ ★ ♬ Aos 25 anos, festejados em 19 de…",
@@ -1552,34 +1840,6 @@
    "feed": "g1 Pop & Arte",
    "categories": [
     "tv",
-    "novidades"
-   ]
-  },
-  {
-   "id": "5b97n5",
-   "title": "De Juliette a Miley Cyrus: 9 casamentos de famosos que marcaram 2026",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5FNHNLUGs2Wk1fUm1iOTJJUTliOHBuTEtWakpfX3djS0lYYk1FMGY2XzB6UU1fNWlaSmxDRHl1bkFpVHVxVktHVEtTdjhEdDRMOEt0c2hSMjByOThxaEpMYzNfVWNsZmFPMXc?oc=5",
-   "image": "",
-   "date": "2026-12-16T19:52:02.000Z",
-   "source": "Entretê Spin OFF",
-   "feed": "Google Notícias",
-   "categories": [
-    "romances",
-    "novidades"
-   ]
-  },
-  {
-   "id": "1dxuu4v",
-   "title": "STF arquiva ação de Flávio contra Lula por declaração polêmica",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNZTNidzZJNWU2ZW04OFF6dWtLM0pfRW1zcXgwWjdYOVNSTENCVEZPaU80bEJsaWRqRGVEdGVxTTBFeWZDaklrSzhIZElWX3E0b1JjNWhJNFJUWjVVWjhua3dPU2FZLXVTTmxXcnFoeGZGanNLbkJabEtXS2tsQmk2R0xfQk82S25wRWY5ZnNRbUtqV1FiS0RjWnZJelgwYVVXWFRxZjFCYVY5Sl9YMVlVczY3ZGdEaEFneG42Rm1HanpEZ0F6?oc=5",
-   "image": "",
-   "date": "2026-12-16T19:50:00.000Z",
-   "source": "Tribuna do Agreste",
-   "feed": "Google Notícias",
-   "categories": [
-    "politica",
     "novidades"
    ]
   },
@@ -1639,33 +1899,6 @@
    ]
   },
   {
-   "id": "3nba45",
-   "title": "Rita Guedes diz ter sofrido “injustiça maldosa” nos bastidores do “Dança dos Famosos” e faz desabafo Rita Guedes diz ter sofrido “injustiça maldosa” nos bastidores do “Dança dos Famosos” e faz desabafo",
-   "summary": "Rita Guedes fez desabafo após o fim da competição; declaração acontece em meio a relatos de atritos entre participantes",
-   "link": "https://hugogloss.uol.com.br/famosos/rita-guedes-danca-dos-famosos/",
-   "image": "https://media.hugogloss.uol.com.br/uploads/2026/12/rita-guedes-617x333.jpg",
-   "date": "2026-12-16T19:23:36.000Z",
-   "source": "Hugo Gloss",
-   "feed": "Hugo Gloss",
-   "categories": [
-    "novidades"
-   ]
-  },
-  {
-   "id": "1t6gh3w",
-   "title": "Senado aprova projeto de regulamentação econômica das big techs, sem moderação de conteúdo",
-   "summary": "Projeto de lei cria condições para que Cade fiscalize cumprimento das regras de concorrência pelas big techs Jornal Nacional/ Reprodução O Senado Federal aprovou nesta quarta-feira (16) o projeto do governo do presidente Luiz Inácio Lula da Silva (PT) que…",
-   "link": "https://g1.globo.com/politica/noticia/2026/12/16/senado-vota-nesta-quarta-regulamentacao-economica-das-big-techs-sem-moderacao-de-conteudo.ghtml",
-   "image": "https://s2-g1.glbimg.com/DHePY4cSaBIre8Ds9TrNp_zNzA4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/J/C/LJjgzASN6GAT7qv0yVdQ/globo-canal-4-20261117-2000-frame-88954.jpeg",
-   "date": "2026-12-16T19:17:53.000Z",
-   "source": "g1 Política",
-   "feed": "g1 Política",
-   "categories": [
-    "politica",
-    "novidades"
-   ]
-  },
-  {
    "id": "zbs036",
    "title": "Kayla Harrison é criticada por brasileira e pede desculpas após polêmica no UFC 335; entenda",
    "summary": "",
@@ -1676,20 +1909,6 @@
    "feed": "Google Notícias",
    "categories": [
     "politica",
-    "novidades"
-   ]
-  },
-  {
-   "id": "1l8tp19",
-   "title": "'Não significa que': a reação sincera do surfista Pedro Scooby aos rumores de novo affair Anitta, sete anos após fim de relacionamento",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOTV83NU8zRHZzRGFxOXYwSVhGdUphcUlVb0V4d0lSM0hZZlN3S3J0YlhwNURjRkhXSXVCdHZwZkx0cTcwOC1IZEpJQmwtdFVzUjB6clkwMmxkVElMSU5MWW5xQ0QxaFBVOWZFNEJpRjloVzFfclVlZVhKWmR1OElUYWZpalNETm9wT0pSNWVRSldfT2MwQkpGT0dvdTh6ZkJWM0doaVpOeWgxN1dmM0xWak42aTdMMGlzT3ctaVVPWEp5MHdFbG5fNGh1T3I3STk5d2dBMkVqX2tUUU5uZlRYTGgtRENTam5HSWVLY0QyZ3hld2E4UXN0bktUdTBHWkM2WnfSAYcCQVVfeXFMUEVpTVZrNTVOS3NwTTBzQXphOFUwQk5HZnBNek81S2VoM0lISm5XaW9ERV9nT0hHQlRvZFo1Wkd0RjNGZHloNm5tQ0p2MkY2Zkc3T2gwVko3RkQwbHBxRFBHc0l5OE5LZUdjLW9ScWVvMDR4bURCcTlkMVY1VExaSWxGN0k1bnBVT3o0TFdiTDAwLWJhV0plb1pPcGpJVnFQMVNqUVBFVkkwZlB6TThRZ083T2lKUDBKdnJhV28wLUZoUkdSQ2ZBVmZoZmprRDV2Vk9xZDNJbmtfNkZRNkVjSUtvM0RwLVI0ekRRdzh3SU93bE5wM0Jzem5aRjN1enFpTm5KdFVXRHc?oc=5",
-   "image": "",
-   "date": "2026-12-16T18:43:00.000Z",
-   "source": "Purepeople",
-   "feed": "Google Notícias",
-   "categories": [
-    "romances",
     "novidades"
    ]
   },
@@ -1708,44 +1927,16 @@
    ]
   },
   {
-   "id": "b6coto",
-   "title": "José Raposo assinala aniversário do neto Matias: \"Amo-o\"",
+   "id": "1tcerip",
+   "title": "Influenciadora paraense vende meio litro de açaí por R$ 300 a turista em Copacabana e recebe críticas",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi-gJBVV95cUxOcnBUQmtBS0NKWXFHclVaaFE3WHkxODRra1hwbDBndV96M0xpc2pYUkI4SWgxVUEzZWNqMkxRV2xLTjBJVW5YVGptUmNvZ0dNZnh2V0djQ3l6a1ktNF82c1UwVWE2V2xSeFRPbDY3b1JlVXVqT0hsQTFUT1BBaWZ2bDZreHNIQXFfNXRRZW1tN2VYRDRJSnlFb2pxanZJTU0weXpKdkc1dkJkSmVPNnRRU3JHTl82TnY0VHM3VHFUQk1YMjZQR1VZQ0s3ay1VNVpucmtwRVA0QmNUaW5oM2tWMjZCT3U1Q0lIMG5yelZUa3NlazZybGtlRWUyUldYX2JJMXo2TWk0LXZ1MGM5TmlqNTVpTE9UdGxFX3lrd3h3dW1ieDI1VTZzUlI2bEVLQXFZOWhFNzNBYno4LU5OZ3NlUVAxZEl4OThVenBacURUOVZFRWVETFd6MGpBRnhLM284cjV4aVJzbVI5MXdTTDJQQnk3bUJFcHo4dVE?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQMk1yWWJ4bml0T1FTM000TG5YOS1manNhS1RsVkxFcEx1eXg1a2xHaVpmblc3TXV0SlNHTGJYa2JuYlU2QUZxaEZVZDZEMFh3bk1ieWpaeG54ZWJCUEpmWlVENTVaeXVNUFRSY0JoN2Q5eXFrMjZXZ19Od2JNN3V2bERIYjZCRlB1RjZJMjRCRUY5LXhrQ0pMSFJWTl9lalgwejFPUGN2cXRMUDN3bUxNMmQ5bGxBMzZqVnBaUXFKQVE3T0F6bXJBQmFfNzJGZklqWjU4dC0xeUg?oc=5",
    "image": "",
-   "date": "2026-12-16T18:33:09.000Z",
-   "source": "SIC",
+   "date": "2026-12-16T18:11:49.000Z",
+   "source": "RomaNews.com.br",
    "feed": "Google Notícias",
    "categories": [
-    "festas",
-    "novidades"
-   ]
-  },
-  {
-   "id": "kuvqhj",
-   "title": "Lucas Lucco confirma namoro com médica e revela detalhes do novo romance",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMHh6azFwLVM5RFZsZmcyTmlfYjctdjFDX0FXZ3YxXzZPWnRENlA1VTZjZXJoaVRPenlGOWNZaklwdHNFcWVld2JrQmJYUlR1M0NFaGtBUjRYNGhXWnE3T3R3ekJlQzdFbGdEOEtZajI1UWc2QzZOMk5yQWZSU3YxbFpBUUxxalMtZHlvSmhtdm1iWHBpdmlWOHBnd3o4SU51RzcwQXVLdHk0Z9IBrwFBVV95cUxNdE1BNFE4YXFoQ2dwX2RzQUd5TkoxZEZ0cG1JQXJQWHh2SHdmOXh6UFdKc2ROTS02aFZfRmpUOXRlcjNwdkJ1bWV1VWlWbjJ6U2dsLTZEdi0yaXZ2UkExRGNWUVRhTmlTSnFyT05qOElEaWkyNlgxa2xfMzg3bXdLcWlVaGxZZHZuMzYtcllSYVcwQU81QzJvWUZjZkR5ajNVUEIyNVNNWVNJWDdxYU84?oc=5",
-   "image": "",
-   "date": "2026-12-16T18:33:02.000Z",
-   "source": "Portal Leo Dias",
-   "feed": "Google Notícias",
-   "categories": [
-    "romances",
-    "novidades"
-   ]
-  },
-  {
-   "id": "1wk1fuq",
-   "title": "É #FAKE que Janja tenha sido excluída de foto oficial com primeiras-damas do G20",
-   "summary": "É #FAKE Janja tenha sido excluída de foto oficial com primeiras-damas do G20 Reprodução Circulam nas redes sociais publicações alegando que a primeira-dama Janja da Silva teria sido barrada da foto oficial das primeiras-damas no G20, nos Estados Unidos. É…",
-   "link": "https://g1.globo.com/fato-ou-fake/noticia/2026/12/16/e-fake-que-janja-tenha-sido-excluida-de-foto-oficial-com-primeiras-damas-do-g20.ghtml",
-   "image": "https://s2-g1.glbimg.com/cDrJh2Y089wlmRdnNsTE1lNxDm0=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/J/P/XmFcDhSj2vTL8S8LBEvA/2026-12-15t004447z-1397805254-rc2t7pa7h5vo-rtrmadp-3-g20-summit-spouses.jpg",
-   "date": "2026-12-16T18:07:36.000Z",
-   "source": "g1 Política",
-   "feed": "g1 Política",
-   "categories": [
-    "politica",
+    "teen",
     "novidades"
    ]
   },
@@ -1834,34 +2025,6 @@
    ]
   },
   {
-   "id": "71tgae",
-   "title": "Anitta e Pedro Scooby estariam vivendo affair sete anos após término",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNTnNWaUpxUzg1VEM4WW5XcWRuVFJIbXNkcHpSSTl3aWpfWXoxcWJLM1ozMEdyMkZqazZMX09hd2VpSkVjd015RkVjem5fT3g0UmRmaEYxZ3BMVnRMczJxZExjZTl4RnNUQmUwUjBfb2s4Zm93TXRNcWM0S0taVVpWSmFQTW1KTmNDZlJQMVNqQUcxWk43clFpQ1VvT3g4eXB5aE02QkZzdzAzZEpKVDZDaUUtWVJxVmFwUGo2Ql9GSHBqdUtZ?oc=5",
-   "image": "",
-   "date": "2026-12-16T17:49:40.000Z",
-   "source": "Clube FM Brasil",
-   "feed": "Google Notícias",
-   "categories": [
-    "romances",
-    "novidades"
-   ]
-  },
-  {
-   "id": "1adds7g",
-   "title": "Câmara aprova Estatuto do Aprendiz com multa de R$ 1,5 mil para empresas que não cumprirem cota",
-   "summary": "Câmara dos Deputados votou nesta quarta-feira (16) o Estatuto do Aprendiz Thiago Cristino/Câmara dos Deputados A Câmara dos Deputados aprovou nesta quarta-feira (15) o projeto de lei que cria o Estatuto do Aprendiz. Com as regras, empresas que descumprirem…",
-   "link": "https://g1.globo.com/politica/noticia/2026/12/16/camara-aprova-estatuto-do-aprendiz-com-multa-de-r-15-mil-para-empresas-que-nao-cumprirem-cota.ghtml",
-   "image": "https://s2-g1.glbimg.com/2jgsxcMrJDJZGNXDPWdd8pghMto=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/Q/b/CCIyVAQkuEsrxhAWMmog/thiago-cristino.jpg",
-   "date": "2026-12-16T17:47:24.000Z",
-   "source": "g1 Política",
-   "feed": "g1 Política",
-   "categories": [
-    "politica",
-    "novidades"
-   ]
-  },
-  {
    "id": "lbom34",
    "title": "Céline Dion terá volta aos palcos retratada em documentário",
    "summary": "Celine Dion na abertura das Olímpiadas em Paris OLYMPIC BROADCASTING SERVICES/Pool via REUTERS O documentário \"Céline Dion: I Will Go On\", sobre o retorno aos palcos da artista canadense em Paris, será exibido no Prime Video, anunciou a plataforma de…",
@@ -1872,20 +2035,6 @@
    "feed": "g1 Pop & Arte",
    "categories": [
     "tv",
-    "novidades"
-   ]
-  },
-  {
-   "id": "1r7r2s9",
-   "title": "Câmara rejeita urgência para projeto que abre caminho para turbinar Fundo Partidário",
-   "summary": "Fachada do Congresso Nacional, a sede das duas Casas do Poder Legislativo brasileiro, durante o amanhecer Pedro França/Agência Senado A Câmara dos Deputados rejeitou nesta quarta-feira (16) a urgência para um projeto de lei que altera regras do Fundo…",
-   "link": "https://g1.globo.com/politica/noticia/2026/12/16/camara-rejeita-urgencia-para-projeto-que-abre-caminho-para-turbinar-fundo-partidario.ghtml",
-   "image": "https://s2-g1.glbimg.com/9Vi8LEyNc02o6xOl8ZIA3oDr4OA=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2019/P/I/MtVOiVTlGpdVAlCMidCw/45734985075-f30a90631e-o.jpg",
-   "date": "2026-12-16T17:32:54.000Z",
-   "source": "g1 Política",
-   "feed": "g1 Política",
-   "categories": [
-    "politica",
     "novidades"
    ]
   },
@@ -2044,71 +2193,32 @@
    ]
   },
   {
-   "id": "j639kd",
-   "title": "Influenciadora pinta \"caloteira\" em portão, cobra dívida aos gritos e viraliza no Pará",
+   "id": "1eyt03y",
+   "title": "Como num filme em Manhattan: Catarina Gama celebra pedido de casamento da melhor amiga no cenário mais romântico de Nova Iorque",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNNXc2QTlQbXhvY002T3ZWZF85cFc1WElvdzhpbGIyTHd4dkRrZVJVLUVWSzBMTmREY0ZQTWw3RTN3bngxVklMaTR0aFdNUFJXWnVrWWExbG5oSHBPTmR1MTNXNm4xMzFpaHNDenB2eVVERGUtVGxqZzdVa19nRHMteUFGOHN3eGhXamVPNld6WnA3enR5SS1FNndyTkZaN3ZJNVpuM19Wa2dOUVNudnpUdm5vakZzeS1JZmVFbS0wMEktQdIBygFBVV95cUxOWmIwSXp6RElqbEstbV9RYm1jSWtZT3A2LVl1c3BhTE9yUmhXSzJkOTBwZ0g4bmNoR0xibDVXQ0UtSUZ3cGEtbm5XZWpOVTFDLU0xMHRaQXVGQTlac1V4eWtLU3UzNmk4NFE5dnJ0ZlVSOUlrU2NwQThoRzY4b2dSelJpZ1FFdW9VaFc0Ql9qT2ItUURJV0E1OFVVRzNCeVVkLXNkaUNpZ2JnNFBSVUJ2ZVFCMUVyX0gyRGFMU09NcXpCREtwMVl5Z3Vn?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQbHpsNkJmUk1WYmI4SHRXc2RtV0NfaUVrMy1uZy1mUndpeEdaQ1phUFBkaF9vOEFlb2loRkFZTnJoc090cHJ5bzlQWFc3VF9UXy1lcGo4bzdsN3NRQTRCcmJMLU8wZmJfQnlleFNWcTN3XzZOS19fT0t6cjVScXpieTdtUlVqZFpYZkFEUmNjVjVabmVjT2NwdmF4YnYyN1ZmUDc2T3lJM2F2c2VnaEt5VlBsaWdQdmt3MWlkSmZiNnVwNkZnaDU4Sm1sMDVwVWhFeWl6WnRWTU9rTnlkUVAtbmE3cDFzeWZ1Mk1Qdk9BQ3JGc0R2UVE?oc=5",
    "image": "",
-   "date": "2026-12-16T14:38:47.000Z",
-   "source": "DOL",
-   "feed": "Google Notícias",
-   "categories": [
-    "teen",
-    "novidades"
-   ]
-  },
-  {
-   "id": "zjipf",
-   "title": "Satellite Awards divulga lista de indicados para 2027 e Brasil fica de fora",
-   "summary": "Indicados ao Satellite Awards 2027 foram divulgados nesta quarta-feira (16/12). Cerimônia ocorrerá em 14 de fevereiro",
-   "link": "https://www.metropoles.com/entretenimento/satellite-awards-divulga-lista-de-indicados-para-2027-e-brasil-fica-de-fora",
-   "image": "https://images.metroimg.com/2025/12/22132836/a-odisseia-christopher-nolan-anne-hathaway.jpg",
-   "date": "2026-12-16T14:34:17.000Z",
-   "source": "Metrópoles Entret.",
-   "feed": "Metrópoles Entret.",
-   "categories": [
-    "novidades"
-   ]
-  },
-  {
-   "id": "1r25h4s",
-   "title": "Globo adapta filme Antártida para série e define estreia em 2027",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRDVVMW5STEJzQ3dSRGtmZlFnb2V0QkFXRTdNNUl3Z1VOcVdnenZCYmcwdTA1TWZVV0lSZ3FwanRDUkhCeHRnWHh3MU9EYW9lNzlNeFY3cVcxU20wbVZkZUdwQ25PVFA4bGdqLWtqV18xYUlhRnE5bFpHUU51ZWdYVHRTMXV3T0pNNklUUC1NOGJ2b1JLZnh1aHVfTTRGYTBjOGgxNm9rTXk?oc=5",
-   "image": "",
-   "date": "2026-12-16T14:22:07.000Z",
-   "source": "Observatório da TV",
-   "feed": "Google Notícias",
-   "categories": [
-    "tv",
-    "novidades"
-   ]
-  },
-  {
-   "id": "1bs964b",
-   "title": "Pedro Scooby abre o jogo sobre novo amor após fim do casamento",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNVTBNNHNSOXZEQlRMYlBZbzVNcExuRWV1OS1JaWhUNHluX253VHFWYWVCWWwtMEVVLVdfaGNYUERmSmdZM2RUWHBwOHExNXNWRGpVNHdiX0wwbm1tZm01QkUwT0l0MDlvNGhQM2x4U3p6ZDhTOXVkRFM1d2pVSnBrQl84X3ZWQ1FfRzZrVmtYYlNpcGlQLVRoNzRLMElTd0NSelcydTN2dFQ0V2RhQ0NudEcwSHZ4V3k3dzFjUnNlWXBSb1Z2a1pHam5QVHdYODRjeEVuSTRnVTFNT01yY21pM2h30gHiAUFVX3lxTE1EWExSckE4d3F6TmFlTWk2Tnl6X1NUV2YwMHE3TUlZb2wwWHdVb2hpODF3YjlJMnBOdmxUY2FEUWhKSUNDVTNleGpEZDc1eXE4VnRmRDJwRkYyYndzOWxielUycG0yaThNVE52aW9ZY3lIUVBNMXk4UDUwbmtkUEpHczJxTFFQUUNfUFhmT1ZVaFZUaDdzTXdHYXFCSi1NU3psRURtbVUzcnJMWWV2cTFHWkNOdHU0aUhrUmdpejcwOFNTeXEwWUJjRmliQTE1eVBQM2RDc09mdENIdVlMdEY1Z2c?oc=5",
-   "image": "",
-   "date": "2026-12-16T14:10:00.000Z",
-   "source": "Portal UAI",
+   "date": "2026-12-16T14:04:00.000Z",
+   "source": "Caras Portugal",
    "feed": "Google Notícias",
    "categories": [
     "romances",
+    "tv",
+    "festas",
     "novidades"
    ]
   },
   {
-   "id": "idbk2q",
-   "title": "13 kits de beleza especiais para presentear no Natal 2026",
-   "summary": "Reunimos as coleções 'Holiday' mais legais com conjuntos exclusivos, versões em miniatura e produtos consagrados de maquiagem e skincare",
-   "link": "https://capricho.abril.com.br/beleza/13-kits-de-beleza-especiais-para-presentear-no-natal-2026/",
-   "image": "https://capricho.abril.com.br/wp-content/uploads/2026/12/kits-holiday-beleza-natal-2026-05-1.jpg",
-   "date": "2026-12-16T14:00:15.000Z",
-   "source": "Capricho",
-   "feed": "Capricho",
+   "id": "o19adg",
+   "title": "Rafaella Santos posta fotos em clima de romance com Gabigol",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPczBMRDg0X0xtYmZKM2VwZ1ZIU21LS0tQS0NFeEZoQnB0WDhfZHU3YUtBTHp6bnZSZU9LSXBzUjVBOFUwV0tqQXlvNTlGejJ1bVRFOE9yZXBMaTU1YVRhM2xiSm1reUJfVFNjQmRSTnVjQUk0NzlUS1NXclZoSUc4OVlZRUpQaFZvbFY1MGhJV1lrbTVGbUpOcHJ0ZzFic2p6WG95QU5tNmVFd0NIZUtn?oc=5",
+   "image": "",
+   "date": "2026-12-16T14:00:00.000Z",
+   "source": "Portal do Holanda",
+   "feed": "Google Notícias",
    "categories": [
-    "teen",
+    "romances",
     "novidades"
    ]
   },
@@ -2141,6 +2251,20 @@
    ]
   },
   {
+   "id": "15rdeqb",
+   "title": "Atriz de ‘Quem Ama Cuida’, Haonê Thinar relata ‘dor descomunal’ antes de cirurgia de emergência",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxOLUJyb0d3VnlqY3dqLTFNUWI4T3BLYW01Q1F4U1lFRF9POC1FMzBwTWJFc2IybGhfN2dDVUFtYVhWd3FlTzZWUHpZUnVCX3d3elNPYUxpUHdCMFNEZW16U29pai1RcjFpX255bDVEbXh2RUQxbEd3YWk3bEZwUGNHSFM3OWFkbm1mSGpiUzNrYjlhWnpCQ3FNLV8zVVFTVmtWcmNpMkF0QmVVUkt2UVdKZnpIOEwxNFRnck04UWdwUTJycXBYTEJsM1BnNUpnWVYtOWZiWGxjNFhLTkZSNTlHVjVneEwzbENYdTVuQ3Z4dkF1Ml9JTm1nZW85MHdzOHVJWktfc1NQUUhuS2FUUU5kVw?oc=5",
+   "image": "",
+   "date": "2026-12-16T13:22:17.000Z",
+   "source": "Terra",
+   "feed": "Google Notícias",
+   "categories": [
+    "festas",
+    "novidades"
+   ]
+  },
+  {
    "id": "1byiqri",
    "title": "Após polêmica com Belo, musa da Tijuca turbina o bumbum para o Carnaval 2027: 'Vai dar o que falar'",
    "summary": "",
@@ -2151,34 +2275,6 @@
    "feed": "Google Notícias",
    "categories": [
     "festas",
-    "novidades"
-   ]
-  },
-  {
-   "id": "1boaupq",
-   "title": "O que dar de presente para cada signo? Veja dicas para acertar na escolha",
-   "summary": "O signo solar dá pistas valiosas, mas é a posição de Vênus no Mapa Astral que revela as vontades reais de quem você quer agradar.",
-   "link": "https://capricho.abril.com.br/comportamento/horoscopo-o-que-dar-de-presente-para-cada-signo-veja-dicas-para-acertar-na-escolha/",
-   "image": "https://capricho.abril.com.br/wp-content/uploads/2023/12/filha-dando-um-presente-para-o-pai.jpg",
-   "date": "2026-12-16T13:00:20.000Z",
-   "source": "Capricho",
-   "feed": "Capricho",
-   "categories": [
-    "teen",
-    "novidades"
-   ]
-  },
-  {
-   "id": "ykot0z",
-   "title": "Nem Danilo Mesquita, nem Bortolanza: Anitta retoma affair com famoso ex; antigo casal se relacionou por 3 meses em 2019",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNak5kS2Nnbi1kMUZadERLdTZQelU1a3VTOGpuZEdMZm5QUWxjUEdfM3RMWWJ3Rmxfc0dXRC14anM4bHUtUWtDMTU4NE5aVUNtXzlJemRfbVNXV21DcEdoZ2VfTVJzckZFYTVqZlpKLWx6dldpcy1LU09LZHkzQWdQSGEybUplRzBwd3hVOEdacEVrWlFKLVpPdmZDaXpMQzV5OGRNN3B6NG1mRXI4RkFUVHNkYzNCd2c2QWR3dHZDdmhwWkNWM3hWZnBEWDhmbHE0V2JuNEFDUXd5OWtBWGMyQlgtWDMxenRxWWpV0gHwAUFVX3lxTE5jbTJQUl9FNUdmTE5IR2lGOG1PZ0VXVzEtdUxkN1pHM0dwYmFnREdXdXpqbms1V29fNThaakVDVUExaFdHTG9uMzd2UWNXNzdibFgzdHY2YlBXd1ZmcFRiYUQ0YmNEUHFTUE9FRzRtSlZhQjBsdlFQU29WVWY0aHZtdEhCMHB2NWFvWktOdTVodVZldzN4OFJfcS12TnhKT2tjc1ZVbThlNE9faVp5WlZHclRua2ZGOGJhNjgtV0szSUVhVFdPZ2E0ZC1WZkZwb3VOWUdPeEZvWEk5UW9ud3pUTUtERVFDMFdxaFZ4WEhOVQ?oc=5",
-   "image": "",
-   "date": "2026-12-16T12:51:00.000Z",
-   "source": "Purepeople",
-   "feed": "Google Notícias",
-   "categories": [
-    "romances",
     "novidades"
    ]
   },
@@ -2206,34 +2302,6 @@
    "source": "www.radio96fmns.com.br",
    "feed": "Google Notícias",
    "categories": [
-    "novidades"
-   ]
-  },
-  {
-   "id": "1xzb1si",
-   "title": "Quem é a capixaba apontada como affair de Léo Pereira, do Flamengo",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQkJrUWZuQjRTdWF2bkJSTXBSRGxPQngwdXVrOGY4eGF2cWstQlk4NzdUMjRleWlRRkNqaF9ZZV9vQ3luOUtkWlhWY2NydEdrM0tYcjVWQ1pnd3ViYkN3dFNhTFVGQ05rdkdYUW83SS1LdlQ3SVl3bkdGNHhONVFPZUoydGNJQjZNRkM4SUhPU19Db1V2Um5RbXl3cUFxZWZaaC1WeEJ2OGY0ME9GcnY1Q3BhaUg?oc=5",
-   "image": "",
-   "date": "2026-12-16T12:16:34.000Z",
-   "source": "Folha Vitória",
-   "feed": "Google Notícias",
-   "categories": [
-    "romances",
-    "novidades"
-   ]
-  },
-  {
-   "id": "1enh2z",
-   "title": "Ebony adianta detalhes de Bebel, seu novo projeto musical para 2027",
-   "summary": "Em entrevista à CAPRICHO no Festival Psica, rapper falou sobre o fim da era KM2, as próximas parcerias musicais e seu amadurecimento nos palcos",
-   "link": "https://capricho.abril.com.br/entretenimento/ebony-adianta-detalhes-de-bebel-seu-novo-projeto-musical-para-2027/",
-   "image": "https://capricho.abril.com.br/wp-content/uploads/2026/12/CMAT-9.png",
-   "date": "2026-12-16T12:01:04.000Z",
-   "source": "Capricho",
-   "feed": "Capricho",
-   "categories": [
-    "teen",
     "novidades"
    ]
   },
@@ -2304,34 +2372,6 @@
    "feed": "Google Notícias",
    "categories": [
     "romances",
-    "novidades"
-   ]
-  },
-  {
-   "id": "13i99jh",
-   "title": "Arlindinho é visto com ex-mulher após término com Érika Januza",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOZGlSNnFGeTloSUR4aEd1ckZhWHpJS2dQaHc5c1hyOTJlbTZBS3FFX2xIWnFLcTlnUndXcFg1Um9rSkNLOWV5UENtc3JCelVRdHFha3dNdDJURVdNUEtOME9OVzV0TUJ5bm9jUmhTMVNXTmVncE5ncHVFOWNHQ2tlOGphb3RzQmh3dWFrdC1HWlZ0S3c5Tkl3QmVBUXhfOUNRZ1dCZ2NmNGM4ckpFbUdwRFQ3WWdCLW56TU1BTmlrS3lpczZqRjR0VW9IVkRMclktRXlPSlBZVjBYVWtvZV9iSVp30gHiAUFVX3lxTE1uM09USldsVVV2YjBMelJudzZBS0J0dGdqY0UxczRaVm1XRTY0SmpSQklUdkNEcUV2T0xKSzhYYWItWktlREdLV0JobUxkcDlOWDVMeWJXNDZkM3QwaEZHY0t5dDhHby1sdGxzc2JiQ0ZBYTlaNG9CbkxaUG1iTm5weGt5NnZmdlJFZGdvanliSktjVk1oV29YTXNyMlJBMDlXQzliRWhKdHZEY0h4UGxac3N4S0dCTFhWSVFwVG1PYk5va3pKZEd2OEVyWDJxeFc0VHpHWWNtRFFTc1lKOFFac0E?oc=5",
-   "image": "",
-   "date": "2026-12-16T10:33:00.000Z",
-   "source": "Portal UAI",
-   "feed": "Google Notícias",
-   "categories": [
-    "romances",
-    "novidades"
-   ]
-  },
-  {
-   "id": "1lh8fkm",
-   "title": "Juliette reúne famosos em festa intimista de 37 anos",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFAzVlRtVXhfSl9aWE9ORTBFNUtnQ1ZwRXBSM05KYTltbTlRQjVGQkZXS2NtSnF6Um9oa1dGcTl0UHZXNG1qcDNEN3BYcG1XVkVTQ0FUbVY1UlVGa2luUmVnU01lS3FHS0Z6ZGRuRVkwYTdkZldpSWRWVUdB0gF6QVVfeXFMUDNWVG1VeF9KX1pYT05FMEU1S2dDVnBFcFIzTkphOW1tOVFCNUZCRldLY21KcXpSb2hrV0ZxOXRQdlc0bWpwM0Q3cFhwbVdWRVNDQVRtVjVSVUZraW5SZWdTTWVLcUdLRnpkZG5FWTBhN2RmV2lJZFZVR0E?oc=5",
-   "image": "",
-   "date": "2026-12-16T10:17:58.000Z",
-   "source": "Paraíba Já",
-   "feed": "Google Notícias",
-   "categories": [
-    "festas",
     "novidades"
    ]
   },
@@ -2421,49 +2461,6 @@
    ]
   },
   {
-   "id": "1bggwcd",
-   "title": "'Vingadores: Doutor Destino' foca em fãs apaixonados e afasta quem está cansado do gênero; g1 já viu",
-   "summary": "'Vingadores: Doutor Destino' foca em fãs apaixonados e afasta quem está cansado do gênero Robert Downey Jr. é a melhor coisa de \"Vingadores: Doutor Destino\". Para a surpresa de ninguém. Dito isso, o filme que estreia nesta quarta-feira (16) no Brasil tem…",
-   "link": "https://g1.globo.com/pop-arte/g1-ja-viu/noticia/2026/12/16/vingadores-doutor-destino-foca-em-fas-apaixonados-e-afasta-quem-esta-cansado-do-genero-g1-ja-viu.ghtml",
-   "image": "https://s2-g1.glbimg.com/tKtHIBr8auKt8qMtOVZ3CsO37qc=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/o/4/IujjHLTAmzyE2gReJbhA/vingadores-doutor-destino.jpg",
-   "date": "2026-12-16T07:00:00.000Z",
-   "source": "g1 Pop & Arte",
-   "feed": "g1 Pop & Arte",
-   "categories": [
-    "tv",
-    "romances",
-    "novidades"
-   ]
-  },
-  {
-   "id": "1fftrwe",
-   "title": "Com elenco e diretor ideais, 'Rauls' acerta ao expor o impacto real por trás dos golpes virtuais",
-   "summary": "Parte do elenco da série 'Rauls' Divulgação/Netflix Há mais de uma década, a música paulistana vem mostrando, com poucas nuances, como vivem, do que se alimentam e como atuam os Rauls, apelido dado aos estelionatários especializados em golpes virtuais. A…",
-   "link": "https://g1.globo.com/pop-arte/noticia/2026/12/16/com-elenco-e-diretor-ideais-rauls-acerta-ao-expor-o-impacto-real-por-tras-dos-golpes-virtuais.ghtml",
-   "image": "https://s2-g1.glbimg.com/thPC9XFYQLHGx-IHWa9SSjLcoaU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/m/F/OsmNARSzeH3I0LBaI73w/fotos-g1-1920-x-1080-px-29-.png",
-   "date": "2026-12-16T07:00:00.000Z",
-   "source": "g1 Pop & Arte",
-   "feed": "g1 Pop & Arte",
-   "categories": [
-    "tv",
-    "novidades"
-   ]
-  },
-  {
-   "id": "1rn34s",
-   "title": "Marina Sena aceita convite de casamento em troca de caldo de cana e pastel: “Vida”",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQTTRpOXo5NVVZTU5oNF8ySUtGSGNQbmRlWlpUaVl3X01BN2pYRDhVbU11LU9hQ2VobGJQT3ZfUFRjczU1QlduUUxxaW9ManRBbDNPb3B5eVhFSzd3RldjRzlIOWoyMmI4T3JDbTdEOGdyOXFTb2hmeGpvNGtUSU11NkNEN0hqenVaeEYtdEdUVl9JdDZBYnpWRzE3MzU1ZG5zTHdTWENVckRYMlBVREdmWU5ERlkwVmtEaFRIellsYzNpUWhNRVQ3dTFZd2N1TFpxbXNQZNIB2gFBVV95cUxNM1NLNTNoS2ZNMTVuRzdEX1BiNjd4MzlpQlhCRGp1TjYtZ1dMNy1Yd01rQnN6aDBRSHV3ZzhuNVBXOGRiLXdqb0RCM0xMdlhqY05hZUZyUDl2MUQzWXpJZUtfbmFLd3FBMGFXX19Vb2w2aWpkOU5QWlhOSEJDQVJ1RDhfSXhSeE1qOWkxQ1Q5RVYyaHpJaVE4Y3JZbkVaNTZaNDBIX055eWlxUEJXNHNmRTkzajA4NVJtX3ctcUg5VEEwMnVERTUtZlN4SFRISTdmRmc0eEUzdXVSQQ?oc=5",
-   "image": "",
-   "date": "2026-12-16T02:10:00.000Z",
-   "source": "NaTelinha",
-   "feed": "Google Notícias",
-   "categories": [
-    "romances",
-    "novidades"
-   ]
-  },
-  {
    "id": "190kjke",
    "title": "O clima de Natal já chegou à família real! Meghan Markle e príncipe Harry compartilharam uma foto com os pequenos Archie e Lilibet para celebrar a data. “Um Feliz Natal da nossa família para a sua”, escreveu o casal. Que fofura! (📷: @chrisallertonphoto)",
    "summary": "",
@@ -2478,16 +2475,16 @@
    ]
   },
   {
-   "id": "1wodc3l",
-   "title": "Gaby Amarantos: fã organiza surpresa de aniversário durante turnê da cantora",
+   "id": "w4q1dv",
+   "title": "Em meio aos rumores de uma possível separação, uma fonte revelou ao @dailymail, nesta terça-feira (15), o atual status do relacionamento de Chris Hemsworth e Elsa Pataky. Pessoas próximas ao casal detalharam os bastidores da relação e apontaram um",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOZWhUTmQ5RVAwYVVSVno4bjJCd0kxVkdvcjNrbzVQeWhXaXBjLVZ4WkhIQ1k5d3JUZXBMSEtKLTRmT19lUGRSaUlqdURzaTU3OEtJOHBDWUZsRnhWVzdsaHVYNjhzb0ZwQWJQLWxSd0JyTU1ENEp0VG1JZnBicV9lb2gtdGttQmpwVS1veG84ZV9NY2tYVld0VzVsaFdWZXZBejhHaXN2N1dhZW4xVnJqVVlEcGc4a3lNSDBJcllkdzItRmFLX2hQRXVXMVBiQk9uaXN6T2t1MTQ4dXpVaDFSaDFWSWtWdmp5Y0hBSFI4RmxiUVlh?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1USUpGLWIxOGVzR2lmWG1sUGFKeFVYUWdjVVhKOW9TNXBFMmZ4ZkRzcmFPUFhOQ0ZTOWg4cUNHNWlXZF9zcUR1VHlxR1ZTcm1jSWc?oc=5",
    "image": "",
-   "date": "2026-12-15T21:38:05.000Z",
-   "source": "Terra",
+   "date": "2026-12-15T21:47:18.000Z",
+   "source": "Instagram",
    "feed": "Google Notícias",
    "categories": [
-    "festas",
+    "romances",
     "novidades"
    ]
   },
@@ -2506,27 +2503,13 @@
    ]
   },
   {
-   "id": "1hbt34s",
-   "title": "Pedro Scooby revela se está em busca de um novo amor após separação de Cintia Dicker",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNUU9BSElQSWRneFQxaFhvdFVRTDQzTzhqZUd3bVZpWW9idVNXZWtQUnZNdFNESW85Uk05NG5MYUVDU1ozbzkwNk83RVRXelJJSVAwVkt4QWdSSWlGLUhNeHNCT2QteFdFSU5iTXBPSUtvcEFjaVl4NTJwTENWbXh6WnRRMC1iQlg1Yk5OaGp5X191M0REdmFlM3oxZDZsZUxTN2VSMkY2dm9mS1hTaVh6WDZvblNiR0R3cFHSAb8BQVVfeXFMUEh2QnVPRGl2UklGVTNaSnlyeUxHMTU4TG1hVXpYNVRLeTYwa1AwXzVORVFwcHFmQ25sQlpOeE1IWlhtNkRpYU1iVDB3OEN3U3REaXhUQzVuRkNkX0RQWFBBMnlwUFE5OU1iSVJQVnIyeXFfY0RCNURrZHd2ZGlzY3JHS3k4UkxIaWFZbExqNHJLbXpFQzdsbFh1WFE3Q1E5TDNZZEtaRktwc0R4S014N2p2c1dmWUlTWUFDY2dUTHc?oc=5",
-   "image": "",
-   "date": "2026-12-15T20:57:07.000Z",
-   "source": "Portal Leo Dias",
-   "feed": "Google Notícias",
-   "categories": [
-    "romances",
-    "novidades"
-   ]
-  },
-  {
-   "id": "1v2pa0q",
+   "id": "3h1p59",
    "title": "Lula cobra países do G20 por ignorarem discussão sobre clima",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNUTZVN0JUWW03UXkxdnRlczFCTzJWQktNcy1GZXY5UHN5SkgtZXpJaEFGNkZhQXdncFpJbXlWNG5zeWxYcW1GWFNLejNxOTU3WllWYWY0Qk9WRkpwdDZDMjdlMXJjRGVpc0NrRFAxbXhycVJjODI3cnk3bTRYTXRjSWRfVHZ4dkEwRlNmN3BwaHdfdXhaV1RLbWw5SEpNckJHM0hEVnZnZWxudGpxb3pMel9KN2dPNXpfS1FPOHhKSDc0V3JhRE9J?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE0wcXA0U0NiOWZqMWwwS0N6YkZlSXEzY1JnY2Z5NHpodm1kOEx4ZkE2aDFnUlQwcWNLTnBGVXBTSG40Zy1aQ0xxZTVlLWxXU0R3bHpyM2VreDNaT3J0OHRnMWtjaXlVYzJ1bDAwd2J0Vm53MW85TTZZ?oc=5",
    "image": "",
-   "date": "2026-12-15T20:46:01.000Z",
-   "source": "UOL Notícias",
+   "date": "2026-12-15T20:44:41.000Z",
+   "source": "TradingView",
    "feed": "Google Notícias",
    "categories": [
     "politica",
@@ -2534,30 +2517,30 @@
    ]
   },
   {
-   "id": "1ya06u5",
-   "title": "Julia Mestre apresenta 'E com doçura', música de álbum previsto para 2027, no registro acústico de 'Ao vivo 824 Studio'",
-   "summary": "Julia Mestre lança o single triplo 'Ao vivo 824 Studio' às 20h de amanhã, 16 de dezembro Gabriel Eubank / Divulgação ♫ NOTÍCIA ♬ O quarto álbum solo de Julia Mestre tem lançamento previsto para 2027. Contudo, antes do fim de 2026, a cantora, compositora e…",
-   "link": "https://g1.globo.com/pop-arte/musica/blog/mauro-ferreira/post/2026/12/15/julia-mestre-apresenta-com-docura-musica-de-album-previsto-para-2027-no-registro-acustico-de-ao-vivo-824-studio.ghtml",
-   "image": "https://s2-g1.glbimg.com/vwIWEbibTzsvRyRfLeQ58WXVRZk=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/r/8/HLTK8STWe7hBDa52STqQ/juliamestre.jpg",
-   "date": "2026-12-15T19:44:33.000Z",
-   "source": "g1 Pop & Arte",
-   "feed": "g1 Pop & Arte",
+   "id": "1tg6n0j",
+   "title": "Novo affair? Modelo portuguesa publica registros no Brasil em meio a boatos com Zé Felipe",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPc1FEdmVzMDdjTnI2RFNIUmRYZWFvU1lqYzNWaGVmVVAxdE0tX1ZhUHRqZ1RLUElyVlY5amJaNExWWWNEaWJZZHV5bGhTSDJxMHRlb3ZrX1FmZHRLWXBwbjlqWjhsUmd3TU9fSEFfSXhmLWVleUtCVnZVTVd1cWMtY0djRUJTR0RYRS0xRENzU1ZtMGJ5czRIVjBaLUo2dXRXbkNZVTVLTWY3N1RLUExoQ1AwcmNwdzF6U21mWTM0VmNwSHB1bUJBdFo2SENHQjgyb0tTRGZxY01PUHNNRFh0LUxhSUZWX24yMW9MTERDQWEyXzlfaGhINUkyc2UySEtOMkYyQg?oc=5",
+   "image": "",
+   "date": "2026-12-15T20:08:00.000Z",
+   "source": "Terra",
+   "feed": "Google Notícias",
    "categories": [
-    "tv",
+    "romances",
     "novidades"
    ]
   },
   {
-   "id": "1nue1c5",
-   "title": "Veja a reação de Lucas Guedez após Livinho expôr problemas por trás da 'Dança dos Famosos'",
+   "id": "2azse0",
+   "title": "Bianca Andrade confirma affair com Giovana Cordeiro e fala sobre romance",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQbV95bkl4NnYxWGdrRlFURGJYV0FFZFNCZFk1clNfSkFpVEtMWUFwRUlILVV3WlVUYzZSVjVQcm5FRXJCLW9Sd0d4M2F4bk00dFFlbmN4ZzQ3X2NPOUhEbWRHRUVjUkJLOGk2SkQzVjNhMV9XWjNuZ0RsZVpZNVJxN25MQmVxT2J1R3F2Uk1XTGxuTXZrSjVxckNDYzRrUjZ1Qy0xR3FFYXUxV1Q3c2RTVkN5TDFmZWpGQnlPLU95b3FxT2UtUkJ1UXRVN2xub09ZS05hN2Q4ODVQbF83VlJpVWJzbGhra21tY0VtWVZ2RkJQa2EtQnRHVkE2bnJ3ei1FczZSUA?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPTWx2bk5xblJsa1Z1MXpFZ19qMGhGYkFCWmRYMWZkRmpNLWRlRnNObk8ySmk0X1VaTjFEMldvekRrNGdRa0hTU1N2TnZtZkV0ZkwyMHM1bmdTQmd2dm5OaUNaODVELVFOTlZ3N2NuRnlmWkpab2VnWl8zMy1aQnI5enBQVkowYUg0X0FKZVFYVUZORUJIRmJWQlZxbk9wQ3RSV0I0VkpZNkowQUVDbW5HY21ER3g2SElGb1hoZ3Q3Q0U5QWF1c29FbVQ1QQ?oc=5",
    "image": "",
-   "date": "2026-12-15T18:45:00.000Z",
-   "source": "Terra",
+   "date": "2026-12-15T18:54:10.000Z",
+   "source": "FM O Dia",
    "feed": "Google Notícias",
    "categories": [
-    "festas",
+    "romances",
     "novidades"
    ]
   },
@@ -2576,13 +2559,27 @@
    ]
   },
   {
-   "id": "1l6tsob",
-   "title": "Sósia de Marília Mendonça rebate críticas após participar de festa de Léo",
+   "id": "1qu8nb1",
+   "title": "Renata Saldanha revela nome do bebê, Matteo, durante casamento",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxORU1tbWJjRktrT0szWXhScU9oV0JUNzAyc3pIQnV6Wjk3QlltUHNTb0w4QzlaX1podW1qUmRfOEk4NmxKeEZsT3oxeHpDbzVxTXltQkdsSFVaYks5WjFKajVobGg2YXJ4Zm42QmtLX2xDWDJrMV9reEU5YTJOb1BFekNaRHFYSktYOTNPYXppTTRmcTRhLXhQWjJpZkNOaF9rV2tqRnhTZmhiSU16cVVlTUtrVGl4bGhPZnJkVmk0VDczVExM?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNV0RoeTFuSnRBY3RmQkVxYWdnaWtrYno2b3NESTNzZENFZUp4dmhOSGs1NXlObWFwU2U0TExKdVJ3RUNiaWtZZW5vbWd3ZVRueTQtSmVZZnFRYnQxN0pnUmluMTM5cExqVWxEOWFBRUdJRDVPNk1iUXJocmhtdkpRYkZ0TVpjOUVuV25pRWVXc3hDVTNHdUxESjFyVFNIeVJ3NUF5aWtfTFNhMnhxU05FY2JZVFNHNVJZT25mbm1R?oc=5",
    "image": "",
-   "date": "2026-12-15T17:33:00.000Z",
-   "source": "Clube FM Brasil",
+   "date": "2026-12-15T16:00:06.000Z",
+   "source": "Fashion Bubbles",
+   "feed": "Google Notícias",
+   "categories": [
+    "romances",
+    "novidades"
+   ]
+  },
+  {
+   "id": "1myx5kx",
+   "title": "Gracyanne Barbosa expõe dívidas de Belo e relata prejuízos financeiros",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZ0RsVHNDVG1KMUtkWDQxbVBUN01mMHpuVDNZaTlLeFFjV0dHVjFvaDk4cndKVTZuZ000VDRrdEdYQTBHX0VhZWJlMjhPOXo4V2thZE44T2JOWDlpcUdSMXhuN2N3SmtYTkExa2daakN5N0phSHJlQlJTQnNNZXc2Q3dsTG5jS0hYLXhkQ185MnNwNThkdFdodWRYUG9TOGM?oc=5",
+   "image": "",
+   "date": "2026-12-15T15:45:13.000Z",
+   "source": "Virgula",
    "feed": "Google Notícias",
    "categories": [
     "festas",
@@ -2603,19 +2600,6 @@
    ]
   },
   {
-   "id": "166lvc4",
-   "title": "MC Livinho rebate acusações de arrogância no Dança dos Famosos - A história tem sempre dois lados",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOSlJ1ZHpQaElhQzFqRElVZVp0dXoxZWoyYkNRU2dhTW5IRkRTNmFVS0JwRkZta2h6VHpucHBBU3NUbWpUd3F3bFJfSno5Nm5zVzhLeDM5ZWFEZnRaOWh6OE83bUhaRGNWRHFBczJXUVJYVDc3T0tZN0NUU3NXOFgzLXhWMnNxX2xWOTNLZkc0NjN1Z3MwRmdGU0xiSWFQZUl6eElMTUVldms4Z1oxSzhab1JrSjc5TV9yUGdzQ00xb2pHUHpCVVBETEZOTndzVmlqakRYNjhKNURnUlo1aWhkaWZSOUc?oc=5",
-   "image": "",
-   "date": "2026-12-15T15:03:00.000Z",
-   "source": "Estrelando",
-   "feed": "Google Notícias",
-   "categories": [
-    "novidades"
-   ]
-  },
-  {
    "id": "14dlj0m",
    "title": "O problema que Lula tenta tirar do foco com a discussão sobre supersalários",
    "summary": "",
@@ -2626,6 +2610,34 @@
    "feed": "Google Notícias",
    "categories": [
     "politica",
+    "novidades"
+   ]
+  },
+  {
+   "id": "1ptnzs0",
+   "title": "Climão nas redes! Rainha Matos e Jordana Morais trocam farpas após polêmica sobre falas da ex BBB 26",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNa1JUVXFjQUkxUWgwNlVsdkV5WE1tQkc2LVhTSWJHWXE3d3VsbnA1UTlCUzZINURjM1JJWGNPSEVvY25jWTctb29iSk5rUkxjdGtWSExmSldQYW1VTFhXdUl1VkVNS3V1WkVjQjA0RDdPNG1Ka0ZOYnBxYm5ZVVRZbWxYUm0wN1JwUEJNcTdFYko4cUVvSFREM28zRVNlMnlCa2lYM0tmcU96OHVsZGZRNEV4cVZNdXlsUXQxSGxtVmdOQlM4bTJkbnpBQ1pxUkduUXVQT2RCS1JCSGNjUERZdDY3Z3R5d3BxVTRiUHlENmJBdw?oc=5",
+   "image": "",
+   "date": "2026-12-15T14:30:00.000Z",
+   "source": "Jornal de Brasília",
+   "feed": "Google Notícias",
+   "categories": [
+    "tv",
+    "novidades"
+   ]
+  },
+  {
+   "id": "14923kj",
+   "title": "Jogador do Palmeiras assume namoro com rainha da Viradouro",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcG5IbEROOGlIVm84V0JQZ3VaLVBRS1J6d0k1NDd0MExWWTJNeVFFRXV1WnluN1Fhem0zSTk3Qzl6ZTdYaXhVNk5sNlZKU1djZWpnc00xU19iNE0yVXEyMzZORWUtaGgtWjVJaXhYZkt0R3I0aG5BeXV3ZW9YSDVVa0VWakZXdDFURGZOQkxrRzFrcHNrTEdxWHJ2Unlyb0FHR1pBOGtqdWRVemln?oc=5",
+   "image": "",
+   "date": "2026-12-15T14:18:14.000Z",
+   "source": "SRzd",
+   "feed": "Google Notícias",
+   "categories": [
+    "romances",
     "novidades"
    ]
   },
@@ -2658,16 +2670,16 @@
    ]
   },
   {
-   "id": "1njkopa",
-   "title": "MC Livinho acumulou desafetos nos bastidores do Dança dos Famosos; saiba detalhes",
+   "id": "13xz1s0",
+   "title": "Paulinho e Bellinha Delfim assumem namoro publicamente",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPVmthd0daYnZXbmpBWUxQMHVXRVluemxVOU9ja2NfTzAxSkI0eG5uU2NYY1ZOY2FGRnAyd3ZWMmg1VUp6c3lOMWJ3ZFNtc09sYU1pMjJNb1IyX0tVbW5jcmhnQ09qX1h5N0JyY1dsUXpLcjlLdkUtT29ZdVFJd25QaUEzaF9rRk90c2dwS2t6YXNYSkZYUy1kYWpxYy02VU11djZqc3dyWUM0XzRWWi1XZkNnRFFKTk5NVFpMQjR1UW5xTnRoNnlWNllOaw?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOWmxOaVhNM2Q1Um8zajh5TUthMi1la21XVXNtQkp5dWFKaDQ0dE1ucXJ4UGRKcG93TzNHc3NSVVpRVmlzUmk5X3VMUWZIWU1fOWhHenBmOWNtNDBEd2o2N0YwTmFtOTdpbXhlMUlWenkxVVVOcGg4NVEzdERyR0dvNkpGTmF0QmF6eTdFMkRfZjhpVkdQNmdCOUloTy1yU09KNmMxYS1DMldYaHRjOUIzNFFPdmxwTjQ2d1JPeXdqSG0zNFNF?oc=5",
    "image": "",
-   "date": "2026-12-15T12:35:00.000Z",
-   "source": "Portal do Holanda",
+   "date": "2026-12-15T12:00:00.000Z",
+   "source": "SBT",
    "feed": "Google Notícias",
    "categories": [
-    "festas",
+    "romances",
     "novidades"
    ]
   },
@@ -2679,33 +2691,6 @@
    "image": "",
    "date": "2026-12-15T11:43:06.000Z",
    "source": "Bahia Econômica",
-   "feed": "Google Notícias",
-   "categories": [
-    "festas",
-    "novidades"
-   ]
-  },
-  {
-   "id": "135qoku",
-   "title": "Quem fez, fez: Audiência da TV aberta já começou a despencar com o fim do ano",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOUDBHb19BR3RjTUM5WWIxQjdxVzRYTU5YbVNIWmNtUndOZWN3bGtCV1NKYTh4M05vZjBEQXlaVjJmRzRSNEhmekFIYU1GR3UwVWdPblptMFR3T29NT216THdZT3BsODhQMnpyYmhBN01YZDE0eDVkYVQ4TUdGdHRhWVI4MHJwc1A5UElIYXEzVTRqUXFJM3lVQWtnTGJGNV91aTJFRHNReGtLQmVoaTR5LTZFVnl1Y1lLdU5fVVZZRndPUWRUMjF1cl9fbEpzblFoTmxhTTJkZHdHVlgy0gHcAUFVX3lxTE5QMEdvX0FHdGNNQzlZYjFCN3FXNFhNTlhtU0haY21Sd05lY3dsa0JXU0phOHgzTm9mMERBeVpWMmZHNFI0SGZ6QUhhTUZHdTBVZ09uWm0wVHdPb01PbXpMd1lPcGw4OFAyenJiaEE3TVhkMTR4NWRhVDhNR0Z0dGFZUjgwcnBzUDlQSUhhcTNVNGpRcUkzeVVBa2dMYkY1X3VpMkVEc1F4a0tCZWhpNHktNkVWeXVjWUt1Tl9VVllGd09RZFQyMXVyX19sSnNuUWhObGFNMmRkd0dWWDI?oc=5",
-   "image": "",
-   "date": "2026-12-15T09:10:00.000Z",
-   "source": "Notícias da TV",
-   "feed": "Google Notícias",
-   "categories": [
-    "novidades"
-   ]
-  },
-  {
-   "id": "16iwwb9",
-   "title": "Sósia de Marília Mendonça sofre ataques após participar de aniversário do filho da cantora",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNV0lkLWdBVHM0aVI5WVJkZTEweFJrelRIb1Awam9yNXk5ZnRReW5leEFyWGJ1WE8td2poR29hNHI2ZVYzUkwyVVE5YkdCcm1mdThLSWkzTWVEQ0xGcXhQQ2QydEJzaGhUQV9vRVBiWDVPZURMMDVMT2xRako4bTQ2SkhpV3BTZ01v?oc=5",
-   "image": "",
-   "date": "2026-12-15T03:17:26.000Z",
-   "source": "Jornal Metropolitan",
    "feed": "Google Notícias",
    "categories": [
     "festas",
