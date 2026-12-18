@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T13:05:02.442Z",
+ "updated": "2026-12-18T22:21:34.652Z",
  "fontes": {
   "noticias": "Google Notícias / GDELT",
   "lideres": "Wikidata (P35 chefe de Estado, P6 chefe de governo)"
@@ -518,52 +518,22 @@
   ],
   "libano-hezbollah": [
    {
-    "titulo": "Notícias de Israel e do mundo judaico em espanhol",
-    "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNWjh4QUVWTzNvY1VSTlowS0JQSVFIXy1zMWxCckhvcDhPWU01S0xiYXFQeE81LWs4Y1hyel9QN3JjUXhGS2ZfMnU2VHB4cjRLQjhJVjRZaHYwbVlXNEw3amxLNnNLelFxMkV1dkRHWEhBcVVrMmJjVm9feHI2ei0yY0FXbHFjSWNlaXZfaE0tdGFTcGZoc3pFYUV3TG96dHlDbWJmajVPc25lX0wwSXZlZTRHNjBxQ2M0X0VpLVY0eFJnd0VVbzduU2k1Um1pMktSS2dxYlBWRGoyY1htWXZyQW5HT19QOVl6Z0JhVzM4a05veEdnZVMyd1JhdWxEQlhGTmRlWlRaNHVsWHg4VTRJWlB6MA?oc=5",
-    "fonte": "Aurora Israel",
-    "data": "2026-12-16T12:29:16.000Z"
+    "titulo": "DIRECT : Moyen - Orient : larmée israélienne a tué par erreur 4 soldats de lONU",
+    "link": "https://www.24heures.ch/direct-moyen-orient-tsahal-a-tue-par-erreur-4-soldats-de-l-onu-699417924760",
+    "fonte": "24heures.ch",
+    "data": "2026-12-16T21:15:00Z"
    },
    {
-    "titulo": "‘Presidente do Líbano está submetido aos EUA’, acusa conselheiro do Hezbollah",
-    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPb1ljZDNha2FSMExfNGdsZXY0bXphQm9FeDdwWDJhWHBqc0lWa09weWh3Tjh1bF9oN1BCRl9WTkNNQXR0N1Jmb21QeTVDcnlfdHdnVmM2UHBybUg5YnBzUXFmSHdnekFUZVZvd1R0dUEyWjZ0ZTRoTWdYMDJPNnVvckc5WE9RWUxFNVQ4U2NaTFowZHptM29FQUU3emhiNWRXb3hUbDhJWnBvZm55T3VvZFU1NzhHRUc5TzJuUzNrQWl0UHFRZ2picnZn?oc=5",
-    "fonte": "Opera Mundi",
-    "data": "2026-12-16T11:00:27.000Z"
+    "titulo": "Israel new government launches inquiry into Oct . 7 security failures",
+    "link": "https://www.wsbradio.com/news/world/israels-new/VLETWOWOJM2ODMEDY3VPT6VTXY/",
+    "fonte": "wsbradio.com",
+    "data": "2026-12-15T04:30:00Z"
    },
    {
-    "titulo": "Nas ruas de Beirute, Hezbollah desafia o Estado e resiste à pressão para entregar armas",
-    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNSjVVSm5OQlgweWpRX2xtUzJpSWVqNkRfRnRITDdYWDdHbDRaeU9kRUliNjZ5b2djQ3pTMmtFUDdNdmhGa1ZoR1d0SWltS0hvVGZyVVFSd01qTUNSeWRBWldpN3N0c0NuUVQ0dlRaYkY3ekFVRGdBYlVhRmtCRjU3YXhHcFIzNUR5RnpVWW9lZ29KdGd5ZGhNWDBEbHdBb2loOTRWaGd5bDJ5M1NQUzU1YWd5OTd2YWlWdUZhTw?oc=5",
-    "fonte": "A Referência",
-    "data": "2026-12-15T21:45:41.000Z"
-   },
-   {
-    "titulo": "Israel e EUA pressionam Hezbollah, que toma as ruas em protesto: o que está acontecendo no Líbano?",
-    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPelVEV2t2MVFBZ2JzbzY4dlRiTUFYel9ZcUdJVUNEbTh3dUszb2NaV3BfYzBYRGozTm5qNTVWck9FZFp6NzVEVzJ0VXowaUVYYS0xX2dGWTZ2WGE4SUNJcU9oNUpiX1h6ejVlYjkzdjhYY21PT05EdTVxUEFQOVkwS016T1o3dlN5NnZLc2NjUlZ4WG9jNmRyWDh3N0NGdTgzdWpjN3YteDZ1VjM5Q3Vtckh0djFXM29zd1VoOFpVUGtISlBnWG1OY09pRFdCbE5nOUNTbDdB?oc=5",
-    "fonte": "Brasil de Fato",
-    "data": "2026-12-15T15:24:00.000Z"
-   },
-   {
-    "titulo": "Israel lança os primeiros ataques aéreos contra o Hezbollah sob o comando do novo primeiro-ministro.",
-    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPSEx2REV3VkxPOEl0LXNCRkNocVZzU2tQUGxSUUZ4UlU2d2JYZlBDbFB5dUVsNTFuRmN1M2lUOXdRd0FlMVhqbmt0a0pVUzRvSTV1SUdFektnMS1ITnhGQkdhWlZSbU52VXZkUUl5R2x1ZjFVdEc3Q1dfOUs5MnFUcjFIS1gzeFZYa1hiTWZR?oc=5",
-    "fonte": "Vietnam.vn",
-    "data": "2026-12-15T08:03:56.000Z"
-   },
-   {
-    "titulo": "Israel lançou ataques aéreos contra o Hezbollah no leste do Líbano.",
-    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQa1VsTVN1NFZEMEh4ZmNfRkVKSWVRSXVMa1ZNV2lIVk1rRHNTdmhHTEpYeDlTSGRLWklsYXAzb3ZDUmZrT3pvQTV3dXg4cnRXZHZ6bkszdU56dUp2UTRCTDl2bGhKaUktbFA5eDV1cHNFbUdIVnJ6VUl2NDhDbUZGYllCcXVuQlBkUElDLVV4UQ?oc=5",
-    "fonte": "Vietnam.vn",
-    "data": "2026-12-15T06:19:20.000Z"
-   },
-   {
-    "titulo": "Movimentos militares notáveis ​​de Israel após a posse do novo governo.",
-    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRU5rVTJER0lORUxodTB2Z3hyaUdBR0xZbXY5N2lJQ1IzcElNY0tEVDkzT3VENmNTclRiVUh2R3Zfd2F2T0dHS0Vkb1Znbkg5RVBhOEpvUDBqRE55OXExQldCNE5nVkN0NGFEejBuazk3dG5PU1pKcmstcWdlVU5YOXFPcUNMRUtNekJ2TktwZmtXVUxESzdxbGRaNTdpdw?oc=5",
-    "fonte": "Vietnam.vn",
-    "data": "2026-12-15T06:13:25.000Z"
-   },
-   {
-    "titulo": "Exército israelense anuncia ataque a posições do Hezbollah no Líbano",
-    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNVmZQeTh1bVp3YWJCNTA0dG4teWJJRU1TZXV5VWZydEFxc0d0b3VaNWs4MGx0NkVrekFzSjd5VnpsTmk4QjJXRXZZajR3T1Q5OVdHbTV6UnhTNWNUMUNya1JsNV9yVndTVUVpYkJpNlhVenlBdlpuN3NJSkJiWmpOM3NWdTFNNHJBR21MQ3hjdlo4b0duOHFpa0RYdVpNRGVqaTVQa2tuRFpKMk5MNDhiWEJNb3ZRdlNpZWhwZ0tJNVJxcjN2dG5nY2JxRFU?oc=5",
-    "fonte": "UOL Notícias",
-    "data": "2026-12-15T00:46:35.000Z"
+    "titulo": "Israel new Foreign Minister Yair Lapid rules out Palestinian state  in coming years  ",
+    "link": "https://www.thenationalnews.com/news/mena/2026/12/13/israels-new-foreign-minister-yair-lapid-rules-out-palestinian-state-in-coming-years/",
+    "fonte": "thenationalnews.com",
+    "data": "2026-12-13T16:45:00Z"
    }
   ],
   "paquistao": [
