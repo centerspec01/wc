@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T05:57:44.654Z",
+ "updated": "2026-12-21T15:50:38.629Z",
  "fontes": {
   "noticias": "Google Notícias / GDELT",
   "lideres": "Wikidata (P35 chefe de Estado, P6 chefe de governo)"
@@ -7,6 +7,24 @@
  "lideresAtualizado": null,
  "noticias": {
   "russia-ucrania": [
+   {
+    "titulo": "Intermediário da paz: Uma missão para o presidente Lula | Por J. Carlos de Assis",
+    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPcWhRaVhqY0I2eWV3U3R2RDk3cS1nTldjb004eXhKaTRkSTBqYmZnR252QmpyRzBBcF9ONzJ2dS1DWjlmT1NhZVFyQWRJMm9FRmc5QU1xZ2V6Vlp1ZjRycjNTbXJNdmtxZ1F3LW0xQVp4N1R4dDNqTy1xWlZ2RXFGdmNKU3hNTVhzSzVz?oc=5",
+    "fonte": "Rede Estação Democracia",
+    "data": "2026-12-21T14:00:00.000Z"
+   },
+   {
+    "titulo": "Guerra na Ucrânia teve em 2026 seu mês mais mortal desde 2022. O que mudou no conflito?",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxORGRKdjZ0cWhHY19kbmFmcnNYeXVBZ1JWQm9LYUVhX3lNek41UkFtZkpoQkFPNnVQYm5OWlBkNkg1YTU2N0JrOTNiVHFKSHE0bGdnaHJLZW9POGlKLVBSNDU1dW00dkdXQzZhZWFWSFlzcFUycG1zU290MW5WNG9zbDljNjJkMExkSGs0ODF0ZU5SRVlReWpXSFQ3M2FKNHB1eTZSTDEyNFkweUFxN2hhMDZR?oc=5",
+    "fonte": "Exame",
+    "data": "2026-12-21T09:02:46.000Z"
+   },
+   {
+    "titulo": "Ucrânia volta a atacar ponte da Crimeia: tráfego suspenso",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQOW9vemQ0UkVOMllSX1lqWWhMNGxNb1h6VngwcmtaT3RZeXlvZTRfSFNTXzV0aDJvbXR0QXhOUmgyQ0xjcmJydWlnTDlfT2doWXNDaklSRHUwSmV0amN3bXJKRUFjVVdfZmFKU2FleEM4ZUpsUGdha05NVVdzR1ZRdTBhLVotODN3cFhOU0NBUlR1ZFllemc?oc=5",
+    "fonte": "Euronews.com",
+    "data": "2026-12-21T07:04:21.000Z"
+   },
    {
     "titulo": "Ucrânia volta a atacar ponte da Crimeia; Rússia reage e mata 4",
     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMGVZUEtWeWxXb2ZKWHRtcWkxRXdLSlVCb1JOeFRGdS0teUlqeVducGdESFBZVVB6T05fMUt0VlRtaXFpWldTMDFaRDN5U2dVcjBDRHYzYUhucFVqRFRubVhpakY4Zi1Kc2ZOLUsyY0lkRktQVllYMUNpVkVFOEV1TDVhQ25fdE9LXzUtVDVlVUZEQU41VVJyWWdfSG9KMHRQQ3hYV2VjX2w3WXNmV0Vz?oc=5",
@@ -36,27 +54,33 @@
     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNTlpfVS1VMy1iNWhRMUt2a2cxSjA5REc0c0ZxRDNybjE1R2x4NVJ4eGpNcld1a2cyTHRZWF8zZUxVUkFoNE9xRjlWUEVPZ2I5Y2E0MzJ3WW5mSnJlcEQxMlFTaWpyZ1BjaHpjQTZMOS1HUEFFYUtVZHRNYWlQSDBCRHNQazZrQXYxQVN3dE5XY0tpTkFZVHE5cDM3UWs0NzY4YTYwS0oybjYydldOYWpIZ0RoYUtUMU1oM3NkV0R6aWZ4WHJFM1VSUA?oc=5",
     "fonte": "Folha de S.Paulo",
     "data": "2026-12-20T14:50:00.000Z"
-   },
-   {
-    "titulo": "Zelenski diz que renunciaria se Rússia encerrasse guerra; enviados dos EUA estão na Ucrânia",
-    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNdWVGYlMxZDctRTVxLTRiR092MnNMQ2pyYTJNZ1cxZUxmekNWbG40QUhhVktNTUxfcjJMQjVMVTg3empvbXViUEJLRElIUVhLWWR0T3h2a1dSaDNVOFBGVi1pdmhseEdaaXczOHlEVjhuNDZ5SEFCYkZkaUdNLThkaEFXRUtLUVk0ajJtbFpfUk9ISjhmMnloWUR3ZjNWZlhFb0tKaFVWQ2ZucUlBaHV6czI4b0RybFNBcU5EeU9CckZtcXVzUTN5Y3JSWUE3RTd6amhma2F6c3lMTGtn?oc=5",
-    "fonte": "Estadão",
-    "data": "2026-12-20T13:25:22.000Z"
-   },
-   {
-    "titulo": "Guerra na Ucrânia: moradores de Kiev questionam trégua anunciada para o Natal",
-    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZ3drUHR3aW9Kc3N5N093Qm5WbTg3QkdRYmVrc2hNOGFCWjlMY1diZm9Ld245SVAwZ3VWWGRIMGVpTGFLR00zQm51SHJyY0JpSXh5WDB3SkNzSk9SdEIwdl9XOHU2eUJ4b0NVMDJZbFhsZ3dpR2gtZUgxWWZGODk5UURXRER0YmpvQlpOSlp0WmxYMWhBLTFPM1ZiNnBPWEtwR2NoNUJmOFlUOUpXdnJUUw?oc=5",
-    "fonte": "Rádio Itatiaia",
-    "data": "2026-12-20T12:43:31.000Z"
-   },
-   {
-    "titulo": "Rússia, Ucrânia, Cuba e Venezuela libertam presos às vésperas do Natal",
-    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQN0s4T2hiQmtEMzctXzMwdU03SHFVUkFFQlo5cE9Rb0wwNHNVYVRtd2hfbXRxdWh3VWdqemV3eU5xOGc5TmlYeW5SMDNseXFxOGh4cnB4al9rTGtaRDV6cUVvY3dhVUdHcWM1YVVwQXp1bThuTm5Xa1lNTTN4MS1wNHUzVGhJMXU3VnJ4UUxFdmk4eVpTNTIxVFZRUzF3NURoeGNlZnlMeHRUa3c?oc=5",
-    "fonte": "Notícias - Canção Nova",
-    "data": "2026-12-20T12:39:56.000Z"
    }
   ],
   "israel-gaza": [
+   {
+    "titulo": "Chanceler da França é o primeiro a entrar em Gaza desde início da guerra",
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPMVV1em9LV2FlWTFDT1hQWU1aR0VMUDNtOFRXT19vaXpRUWVQQ3FvUWswX09IeEhFcEJLSmFpN0M3S1lqOTR4MU4xUmZ2eUtwMVdYM2xzWldKR2J5OWFrY2RJUDRDeHhHb1h3MTZwQ2Frem9VT2VZYXExTDRTT1lXT2JTOTVMSW55T0lPcTlXRU84SFhKMm5KZ0lKY1VxbjhEdUhDT2M4OHlRQWU1U2IxMXNnZHl2NnN1OHprVW1EUQ?oc=5",
+    "fonte": "Folha de S.Paulo",
+    "data": "2026-12-21T11:57:00.000Z"
+   },
+   {
+    "titulo": "Israel mata oito palestinos em novos ataques à Faixa de Gaza",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxONmc1N3VsdDJfaVJWbXp4My1zSDdnVFgtVTg3Skw0UXM4WXMyZGh0bEV3MmllU1B5b2M4UEpNX1IwMDQxSERRcndvN0F2cjM1elRvSkpnSTBac0VxcWJ3cm5ONWJ0alVTMXNLUi1HdzctbW90QmNvRWdESlVTb1JuZzdsZXE2cGJTNWFxMUVaRXN6amVrNDRXYw?oc=5",
+    "fonte": "Brasil 247",
+    "data": "2026-12-21T11:38:58.000Z"
+   },
+   {
+    "titulo": "Israel dá prazo de três meses para a desmilitarização do Hamas",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPbzFPcVNobVA2U2dKUU1fQkQ1RDZSRldmVXlPUzhQckhtZEs3TlNjR2xBT2JQNmppZG5QcWhDa3RLMEFDQldlOXc2RWF4WXdxYUMxbW9RbWZHczhVMHV2VnQyWmVUVkJMVXY3YThBMlUtVm9WNV9yUTU4MkRqRGYyNjZya1JETXItaTdPSTJnaEZ2ZVBGMmJNNU54WTZvd09lUGRyamE3NzhET3Z5Q1HSAbMBQVVfeXFMTTRSWjZNY3NycmFmYmVfY3liN1IzZndYMVhXcDNYS3c0VTVydjdwMzZrLW9HZEVERG9Zd01BQlU4R01QN2ZQaWY0SHE1UDFsSEx0eXdmSWZZazNPWGRPZUJ1Q1pVQUVkNFdVam9hY2hFLURnbTRRdDZqbmpYRC1xeW1aeU9iNXRTRFlYa0s2aFJValRiNU1NU09nMW8wTUtZVjlZeXhGYlRGNTNSQm5JU0NONG8?oc=5",
+    "fonte": "Renascença",
+    "data": "2026-12-21T10:10:00.000Z"
+   },
+   {
+    "titulo": "Cerca de 35.000 manifestantes em Madrid apelam a um cessar-fogo na Faixa de Gaza",
+    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPd1Q0bTNndjhuTThHSlg1LTlIRFNxU1lvd3NOWlRHckNsZDY3eHNKLVpINWdXSmNOb1dJRkZRQXA0bm9MSGN2bXFFbi1tUUluLUpzazJTREU1NFpjSzV6a19NcmFOUUt4Q0k4enR4Q3lzWXlPcmQ2eTQ0RUc0UTh0Z3VfbzdLYmUtaG9tYzh1MlZLLXk4UDVFbHMwVVQxWGxPOTg0SEp6a3BsTDlOQWY1Rkk5OW9PRFlCR1R1NlZOMTY?oc=5",
+    "fonte": "RTP",
+    "data": "2026-12-20T21:39:12.000Z"
+   },
    {
     "titulo": "Milícias palestinas armadas por Israel operam na Faixa de Gaza",
     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPbWhNcFFBeWFScEpBZm1OcEY1X3lodVppTGZKSldXWGNuMG45NHM1UHpjOHBUVkFNOE9CbmJNOHkxNHA5QVV5RVlWNlQ0VFBqTDAxeW5nazYzNkRVNjgyNldBYWtmMk9MRDFvbE1Md2lfMzJvUTJnMGd2M1kydWp1ZHNxVkcyalY4S1VaRWdsUTlLbmFhNmJOV0RpdjdrNkFPYzNNZFh3?oc=5",
@@ -80,30 +104,6 @@
     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOUlJhZFB6emprYW1vMDZ0NXNzaEN6Nl8ydjQ5dGIxTWhBaDdlb0Z6MExvRWlCQmw4MnhMMWpiWlJLNlp6Y1ZwU0EwZjB5SFlaQXlqNnVxNGtSbDFzalo0NlZZbk5DMnRPc0ItM1ZOUkV2Y3g5b2p6M0U5SUlDdTFPdU4xaHByM2g2YVhYTE85OFNwVzhYUFVQUGxpZHRHYkhBcnV2VWZKOWNlb0NUeUwteHdveU0?oc=5",
     "fonte": "Jornal Diário do Povo",
     "data": "2026-12-20T14:32:00.000Z"
-   },
-   {
-    "titulo": "O Hamas acusa o novo primeiro-ministro de Israel de ignorar o acordo de cessar-fogo em Gaza.",
-    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQSFNtekw2cUktVzJYS3c0YnJyX3haRVVUMEgtaFBGYUw4VE1iYWdoRldGYmtLdm80Vl9Sd0U3c3JMdnNjVS1OWkZjVWNZYXRQeGJvTGRVNVgyMTk0dmY3eFlFS2F0YUl0YnhKSXhUcG9ubnAxZS11VVloTDN1aUtQQ0J2d2Z3NkNScEpOSTJMTklpRmZKY0RJb3BVTzlrcF9y?oc=5",
-    "fonte": "Vietnam.vn",
-    "data": "2026-12-20T08:40:55.000Z"
-   },
-   {
-    "titulo": "Faixa de Gaza tem 11 mortos, e Hamas acusa novo primeiro-ministro de Israel de ignorar trégua",
-    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNSTJheFNLb2E3N2hPcDRIZjNpZ1U2ZTIzX0JTcHgzMFRBRWRtZGlzbkJlREktLTgtTklLcmhQS3N1QUEwcURxQkZwR2hOWUFfdm0tcklVY3Q2U1Zkbk5ocG5zdFRQT092VW15c0pCVEdHQkhCY25MQUhwN0hmR2Fna2pIZURHNHJXTGkyTWV1cjI4MHpfeExhLVdEQzFqaTZtOFdBTnhzQWswRWw1ZVlMZTJKaVdqN1NFVXM3VURFaWlBcWV2NFRvMkx5dXdHMm0tU0F3a9IB2gFBVV95cUxQS0NLZnpUeFJsdE51eWF0emVPSFFtc1ZLcXNiQldtU3JCeGZYaFRDS2dOd3R3M1N1Y1VZNUpFR0d2dkxGYXRReC1ZX1NOVU01OEUycUxPSnNWMjQ1VGwxcXlyNGZNTTdwOFRhekJWNFUtX1BUQ0dPNzZsalY3RjNqSHZrbE1COXNyR083cUh5b0pNX1pyM1g1UG1rT0V0ODhfdW1sUzhmWVRjd2NRWUJaeUkyNW95STZWV0Yyd09YYzhHSHBCcTdkRnJvbFdCQVd6R3JtLWM5blNxUQ?oc=5",
-    "fonte": "Estadão",
-    "data": "2026-12-20T04:02:00.000Z"
-   },
-   {
-    "titulo": "Hamas aponta 'desprezo flagrante' a acordo de paz por parte de Israel, que ignora cessar-fogo",
-    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOREdxQjV0b0hteHZBNEN0TVRwVVlZRVJKNzVqcVpKQTVmVTljLS1tTkF3VDg1akEtRUxWajVWYWJYUFhnRFRHc19OT25Wb1B4VWYyR0tBbzlQNEJ6cEs5ZWVvUG5wVkFBY3dXRDdIN2hiSnl6ZFREamZid2M4ajhVSTVBMUhaNHRBZERBY0FDREY2OXNOanNwdkt2VFpmSmU2UWxVUm5YYjQyRmlxTC11dGV4VktVOTRORUxhek5TQTZrN21sVS1jQm9YRklnUQ?oc=5",
-    "fonte": "O Tempo",
-    "data": "2026-12-19T16:11:27.000Z"
-   },
-   {
-    "titulo": "Israel pretende manter presença militar em Gaza e cobra desarmamento do Hamas",
-    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONFg4VUEtZHBkS0JJYzFGQXF6bVR5U3EwalNpdzd0NDVDWlgzelFmNkZfQnVyZHM5WTNEXzlDNTRjdWZaenY3N0hzWWs3SXVId0VMdnRxTXVlOVNvUWZlY2REMk5aX1RFYnI1NmMwam1Od0tXelpIbG9BUXBXN1ZoNGZXY2Fva1BuV1NzdWIzd1VTaU5fdDVNQTBkZklTWjkzRFJDVFpvd28xYklLSFE?oc=5",
-    "fonte": "Vero Notícias",
-    "data": "2026-12-19T16:00:00.000Z"
    }
   ],
   "sudao": [
@@ -121,15 +121,9 @@
    },
    {
     "titulo": "Guterres alerta para risco de escalada regional do conflito no Sudão",
-    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOamVzOERNMEQzM1psdlRoMU1HZ2dhRlpoUGV1a1o1RkNQZW5uVHAyTGxZaTdkdGFmUmNfNGJCZGhPUTV2eWNRd3lQTE03Tm5hWkFEbk9mcDZzckNBOWtGeC1QVExpSGdtQkNsYnBpMzhSbXRHNUtadTI3NmtNWUNpeERVRVZBTUpETVdaUHd6N2U4aVg3cG0yeFJRcGd3Y2pUQTI4MldTRC1RQQ?oc=5",
-    "fonte": "Correio da Manhã Canadá",
-    "data": "2026-12-17T09:17:18.000Z"
-   },
-   {
-    "titulo": "Conflitos Convergem Enquanto Etiópia e Sudão se Arriscam a Entrar em Guerra",
-    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNRDZEQWo5UWIxemJicmE4RjdEb2Zrb25CTk54bE1jSGtYUHJmRUJvc0FZc3czUG9kR1h0dk1yWV9qS21lamxlU1N0VV8zTGVBOHp6c1BPeFVhNHl2bVdGMFlJTkNJVExOYnU1aV9MRUNWa1BzTl93c2FBRmY3SjF1V1dQX05wOGdtR3BoUnFqRzJzc3kwY256cnZZR1VDMENLQ2Q3X09JcjJlMGl6NHRrTTVmSWdvQQ?oc=5",
-    "fonte": "Africa Defense Forum",
-    "data": "2026-12-15T18:36:35.000Z"
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRmVJSVNuWWVsX0ltSFdqd3A0SW1ITXhJR0NlTWpJLUg2M3RyMndTb1NiZEtYZXZnNWZ2VlVVemFLdVFWa3VNVTVpeVNqSldyQ0otX2pCc0J2Wmt1TXo5VXI3N25mWWhvV3c3R2Y1QXNzSzUzc1g5VmhaRUtUbjQxWjRtTWJObkt3RlpuUWxBYmQzeWFCelM3TnA3eVQ5MGVWN0ctbFhvUmJwUTRrQ1hGZ1RXWE5Gblo1bTJJ0gG7AUFVX3lxTE9GZUlJU25ZZWxfSW1IV2p3cDRJbUhNeElHQ2VNakktSDYzdHIyd1NvU2JkS1hldmc1ZnZWVVV6YUt1UVZrdU1VNWl5U2pKV3JDSi1fakJzQnZaa3VNejlVcjc3bmZZaG9XdzdHZjVBc3NLNTNzWDlWaFpFS1RuNDFaNG1NYk5uS3dGWm5RbEFiZDN5YUJ6UzdOcDd5VDkwZVY3Ry1sWG9SYnBRNGtDWEZnVFdYTkZuWjVtMkk?oc=5",
+    "fonte": "Renascença",
+    "data": "2026-12-17T09:39:00.000Z"
    },
    {
     "titulo": "Sudão: Pelo menos 160 mortos em ataques de ‘drones’ no Darfur",
@@ -212,16 +206,16 @@
     "data": "2026-12-19T15:04:43.000Z"
    },
    {
-    "titulo": "Com apoio de tropas enviadas por Bukele, Haiti retoma áreas dominadas por gangues",
-    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQRmJxN3B4YU5pU0d0MzBuZEpVal9DS2xvRUdOcHZVZUlWZEhJV2FDdl9sUDd4bTF3cXlLa2RlRkpCM1RzUmR5MlVtVmgzMjB1WFcwSl9iNlhhU296Vi16S01HdmhnbEIzS2VhOHZVNGxDZ3RfSFpxRGhTZm9ZRmFsV3RrLVEtSmNvNXpFVW5hQWptc3lGaHJoNGZnMjh1WjlENnlSejQ3VHpheE9lNkJNclVlb0t2X296LUlndWVNWVhiYUJM?oc=5",
-    "fonte": "Folha do Estado",
-    "data": "2026-12-19T14:58:00.000Z"
-   },
-   {
     "titulo": "PRISÃO, FORÇA E ORDEM: BUKELE EXPORTA SUA GUERRA CONTRA AS GANGUES E AJUDA HAITI A RETOMAR TERRITÓRIOS",
     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNbEJrNWRUWGhrV0IxdVh5S0U0cFVvYmROaTVDQjQ0R1pUV2M1cUJhVzNzTS1Mc2lEZXFPTVlva2lWSEdpWnNJS2VUOENDak1fTXFIYWwwQVdTUTYwbWRwYzAxbkJrTzhfOUt0Z1pqRU5iaHBzWGQ5ZVpiUzZKdUpNX3ZCNUFTTUxOZmVKdWNvZ2gzWEFCQXlxVHY3YTdQeng2M0VLSEdMeW9nWmVtd0hCTXFSdlNybFdSNDZTTkk2Vk1CUDRFTTAwUjBhRFI3OHFud2Fz?oc=5",
     "fonte": "Diário 360 Notícias",
     "data": "2026-12-19T14:50:00.000Z"
+   },
+   {
+    "titulo": "Com apoio de Bukele, Haiti retoma áreas dominadas por gangues",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPNHVyYjZ0U3kxeXlnN0dCel9nSXh4LWRRWmZlREdaMFl1VzdWQThMeUlHVWY2aFE4Nkg4WFItby1rM0dBTXJjNmNicExzakpfRXBieWxiSkh6bEZNN2lNUVRzSWV6NGpJdnZBTlE3ZGNOY0tsUXdmNTNuTFNFRlFUYkVRS3hRWWEya3k2MTBVaElOMDczVHFV?oc=5",
+    "fonte": "Revista Oeste",
+    "data": "2026-12-19T14:38:26.000Z"
    }
   ],
   "iemen": [
@@ -338,6 +332,12 @@
     "data": "2026-12-19T18:32:00.000Z"
    },
    {
+    "titulo": "EUA abrem caminho para a deportação de mais de 4.400 refugiados somalis",
+    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSFU2VUZPZ0k4TlZZRWhoZVkzWE9yOFFnbGktRzA2eDFCSWRRMjB2RjAybkFjOU1UVWU3aExYVUdsNkJHVV9Xa0Z1emZoeTdXU3FCcmtBRFcwbWk4SWtyTnFHbTBkRkpfQUJJUDk2M1U2Nk1SaHdVY1g4aGxkNmhEM1Qwa1Nwa25weFQ3TUZSZ3JaSjRsR3k5bmVzSFN5Nm41NUI0ZVRuRGM5TkJWQlY3aEpiTVVRcEx2WFpCRGZsR0PSAcQBQVVfeXFMT3JIeEQ0YXViZm95T25xa3pmbjhjc1ltX0VtY19FZHV6VDF6UktJS19tUHk2YjFFQVdUcEZEUnYzbERqOURlMlc2Vm5FMFRpNmdxSl9TNW55Y05tN28tcEhRcE5YSnZuZ0VVNEs5UHE1TGNYQXFFaXRRMjJXdmtiQTF2SV9Fa1JtV0pnejdfUWVkNzRTU0x2ang3Z1pMOXB1cTAyOTltamFBa2tPZjJubmRXazV5VUM2V3hacnJKQjRuUjFiaQ?oc=5",
+    "fonte": "BOL",
+    "data": "2026-12-19T06:06:35.000Z"
+   },
+   {
     "titulo": "A campanha militar da Somália resultou na morte de vários comandantes de alto escalão do Al-Shabaab.",
     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZ0pEYjE0ZGJGT2ZnenAxMTBISFhmUGI5Tk9FZzYtT1hNSjNBYmdmY2pmejJHV1hLbFR4eHc5cW9VLWNWQm5uRG1DTTJOd3Z4U1RGaXVvS0l5S3RGb1FSNWhKallZT0FiZTl6M2FLanphdXJMRlpxN1dLQzQ5a1pqc2swRUpRNWl6OHBWTUVVYl9jekZaME93dVpuQk93OGxP?oc=5",
     "fonte": "Vietnam.vn",
@@ -354,12 +354,6 @@
     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQbjFRcnZFQ3BPYi02VzJNSEtzTTIzQjlBYTlhc2VMNmlfaUVPejhPMWhEUENzdDV6Q1hCTjdBRmhrcHlxRUhRUDR4V1d6ZWN2Ny00R1VYM2o0RkFDTjJUa2JyeUFDWkI0ZWlJYU1IeE1RdkNWcTcxam8xdGxXQjFaUFpYSm0yV1VNckVxTUtMTHhSUldFUndGc1pKd0ZWOVBSLVpoTWEwdEJYOUx1?oc=5",
     "fonte": "Africa Defense Forum",
     "data": "2026-12-15T18:49:11.000Z"
-   },
-   {
-    "titulo": "Somália anuncia a morte de um suposto alto cargo da Al Shabaab ao sul de Mogadíscio",
-    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOSXJfLVNlTlM5SUxDb3gySDFFVUlVMmxuS2UtazBrbXpOZC1LeTUxMV9LUFdwQV9vYnI5UWRLRnF6UzBweFM5ci1mSUtlcWtpaWFVNHkwS2E3SF8xQ2VsMWZwMFE1TTZjejd1YUxTdF9lRXp5Y1JzWkt3UGZYN2RoNWo0QlMwQTNreVFGZ2RLWFMyNzlfZXNCdDFmaTlrdzRHOXUxZTJrVkVvVDJHWldjdDNJMzlOSWdiaXloWDgxQWdUX2430gHKAUFVX3lxTE5zSDB5azh5RVdfemw0Wi1oNk8waEtsLWhlR1BpTDZEN0dHeTdGX1NFTVRBSHpRSWpsTlNSWGNLQnNGeV82a2RhYS1TM2VNOU9iY1ByTTdhSW1RTWlWWXUxQjBLZTlybkgycFo5alJUbDB1c2ZBVWZOcEowRUwwZGNpbVRDc1dXX2tfRGFYSm9ieFh6d0x4X3lUMnM0MWxNSmQ5NWpwTHptOXVkdm4wR2pMOWUyQXc2aDhRaXZCM0d3bDZNTkk0bGtzbUE?oc=5",
-    "fonte": "Demócrata",
-    "data": "2026-12-15T12:46:24.000Z"
    }
   ],
   "etiopia": [
@@ -371,6 +365,12 @@
    }
   ],
   "nigeria": [
+   {
+    "titulo": "Volta ao Mundo",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBWbUllblk0VjlIT1BpZFozZWFsUE90bWo5aXVyam1SLTIxQU1lYU9zSDMwZndVMUVkcHc1MURJcDBUcTA2VjBoaEtNN3RKcU5fdXg2bVBOY0FvZw?oc=5",
+    "fonte": "jtm.com.mo",
+    "data": "2026-12-21T12:49:48.000Z"
+   },
    {
     "titulo": "Ataque a pescadores no Chade deixa 17 mortos e cinco desaparecidas",
     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNa19GMG9IRHE2SjNfaHhYMU1Od0NKNzZXdUhaMVY3RkFMZnFnMEdsZC1DR2Q2LWhvdm9KTmdkZTVRVjV5YkRIeVdDdHJ1WTNpRDJEVHlXVkYtVktXSFZHN1hfTDJIa2oxdHY4OVMzQ2FYTFNmOGNqNm8wLUYxOFN0S1lpYjcxTE1aWXNJR0YyQ0NKZEhBRW9xQkN1a0w3TzVyWHAtQWt4S2RRZ1lDS001aFpYb0ZRNGtKOE1tblpSOGpyS05sQW42d1ZCWks1UXhJdF94WkY4QXM?oc=5",
@@ -432,18 +432,6 @@
     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOQUo1N3NwLTMzMUpkcl9hSDladWdsMHE1MndYME04S1VVZTIxMlFtWFlPNENOZGZaaC1kSWVJdUxFeDNzWGZIMTlqdXNWM09zVXRNVjdobThrbVhDS2htZ0pMREhzVWNWUHBKaXhYUnFHalJmMk5XOWVWNzNhbDhDWVljS1ZWeGhnVlp6SkdJQjhzdW9RQXVrRkRCczJWMDQzcGVKcXJUOWZGbURzY24zcXFZemRKMGN1aTcyQnZVUHRCWTRGc1lwRg?oc=5",
     "fonte": "UOL Notícias",
     "data": "2026-12-14T18:12:37.000Z"
-   },
-   {
-    "titulo": "Ataques de grupos armados deixam ao menos 19 mortos no fim de semana na Colômbia",
-    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQlFRNWRTTURQeFVlV1RpT0x2UFVOSVVmdTJXWFhObjJmZUxsX095aDVzZ2Q2Mlo1WlhQUHgtUHFfOUswMXRUYjZOdEFNLU51Mnh5cnVwczZacVM3QXFMdElsN1k5eVBvZTdnWkRyQkJXQ1YybnJZa1FoN3JFRGdpd09tN3pLWGxwRVNodjhoRlFiaVlINFBGbkthVkYxQWQ1cXVmTUU2eXY?oc=5",
-    "fonte": "Exame",
-    "data": "2026-12-14T14:36:52.000Z"
-   },
-   {
-    "titulo": "Ataques com drones explosivos matam seis militares e deixam nove feridos na Colômbia",
-    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOaTZDRldjbWpDeS1UU29QclZhcnpoVW1UM1k5MVFCNU9hcS16bk80anlWVkJMR0NMRHYycndSS010TW1rQUhhQzJzdy1lS1JybUVUclM1Q192eXk5a2h6R0cxOUJBVXcxejFqM0R4eF94WG10OG1MYWJBbEhza1plaEhGaWJqRzk4Z3ZPYU82cFRzU2taTVEzMEFaZnQ1cXdNOHFmZHVQS3YtdWRabHh2RVJyQllsbHlGZ2c?oc=5",
-    "fonte": "NCNews",
-    "data": "2026-12-14T10:18:05.000Z"
    }
   ],
   "mexico": [
@@ -451,19 +439,13 @@
     "titulo": "México mobiliza 10.000 soldados para acabar com violência após morte do chefe de um cartel",
     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQUFpSaWNrV0NFNUJoXzY1V09sMmFvUjZ5QlhGaTN0REhmU1c5ZEF6SDZEOWY0Y196WUd4SXNxd3g4ZW9xYXZaUmwyNXhPUTNHSFk0cHBPNkVMRml6Z0VHUTMzbm9FVDNIZmpZbTc3eTVmTWJpdGpfVHF4MlZiRDFxZzZ3NlVYcUZ0Zm5wY2w2N0VCeFJBVVZGcnpOSFlKX2VucUVwTXhSNWpCb3NDSHlMLUdibV8tdlNKNUowWnI1cm90ZjFmUmNlQnBma3h5Zw?oc=5",
     "fonte": "RTP",
-    "data": "2026-12-20T18:00:28.000Z"
+    "data": "2026-12-20T21:42:10.000Z"
    },
    {
     "titulo": "Costa Rica extradita aos EUA empresário chinês acusado de narcotráfico",
     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNTHpHM1F3X3RTR2ZuaUZhSlhQWHRvaVRvdlFQR3JDSklYNThHMHd5bU9Zclk0QkNMYXk1VmJYcFp2OWdyOWZHME50TkgwZnVRT1FRakR3ZXNkZDUtdUI3ZDlfbDhHT1JwbFM1OU1hUWNLWHdYZlVuUVFYeTgxVzd4Mk16QWl3MzNjWHdZZ0RJU3pMdDFudEVQaHd5NndzcmRITzNGLVpLbEd3RFNYSnVXdEpvd0VmcjQ3QWplYkhB0gHDAUFVX3lxTE1kZ29uaFlyWTlnZFpLMmxDRVVyZXRqODJ1emRIQTI1emxEYW4xaTVMOEY1QlZsQ0RKWmNrbkpHZVcxU0t5Sy1hQmdoSWl1LUtFZVBiY3E1YVVQSzlUYnZfY00zeVItZDVUT0I1eWlQU1d2REJ3cUp2UGlqZXlDa3Uwc3N0aHpKMnlibkdfb1RXSWhaTlBpcjktSWl5dFg4Vldha1ZKSjVNVnZMdmhNWkFySENJWmRVR25vSEdDVXNHekVfYw?oc=5",
     "fonte": "BOL",
     "data": "2026-12-19T17:47:24.000Z"
-   },
-   {
-    "titulo": "Rede ligada ao Cartel de Sinaloa escondia fuzis em árvores de Natal nos EUA",
-    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOZ3lUeG4yRHI2YXZSLVVYNlJsRkNvTWI4OExPUUJwQmxLc0FpZjhaUFJERE9lV1h6N0twRmpnbzY0TUZ3Y3JLZi1kU1NReWQ1aTRxQW5MNndSOHRvVGlheG9lb0stVlJOTHVkNDVsLUxJRFFKOUlhWkt4dWg3WmhyWmVhZGZJOHZBTTVZV2FsQm5xdFRzbGFJcm1kQkprQWlpTXN0Q1hQbnEwSzU2LU5ERXIxamtKMHdUbVZHTEQxZVZWY2xQc0xCVXdwZ3lZQndJeWZBYQ?oc=5",
-    "fonte": "UOL Notícias",
-    "data": "2026-12-18T21:16:39.000Z"
    },
    {
     "titulo": "Cartéis e influenciadores no México: violência e intimidação",
@@ -479,6 +461,24 @@
    }
   ],
   "ira-israel": [
+   {
+    "titulo": "Novo líder de Israel se reúne com Trump após desgaste na relação entre os países",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPN1VrcFJpS1lHM09GRHhDZ0JwQW5TS0VLck9MVDBvWTVFWkM0bFFkUWFxOU9XRmJhMmJ5Ylk3VzluRTBCZ1ZidzR0dEw4anYyVE1sVC1sWElNUkJPQjR6MkdtVndxdm5ScWxjMHpKYkVDbW9oRENOX2hkRXowVW1oZGx3eFZjRWhzX2R6VmVSeDF4SzZSYWxQN2pDWVUwdk4xMDNfMURBRk4zeVJFZGR5SDF5RkLSAbgBQVVfeXFMUDIyV2tRQ192V05wQ1U2aTlkamlIVnIyZFBkYkl3cFlTdW01bmhYdmZMZ0JQLWNodmZXckxSd19GQkdfM1ZMV0dKbW10SUNwY3pZMkoxMkFOQ2l4aVJZMEtkbjh0Q1N6OUdCdDRSLVdFd2M1MzdTMzNUek9lTzN1VXVyeXdkSlM5VXpiZ042a0YyQjdJMko3RjB3VzF3RTFfM2ZKYXloQ3BCSWdva3Y0RDFsWmRrNmJTdQ?oc=5",
+    "fonte": "Folha de Pernambuco",
+    "data": "2026-12-21T14:55:42.000Z"
+   },
+   {
+    "titulo": "Vali Nasr vê Trump sem saída diante da guerra com o Irã",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQUXhkQWIyaDJkOVVqc2hyR01aX3JRLUY0M3R1WVRhRGtjMWRZQ1FKZ08xazExWTVVQ2EwT1o5a3RKdzdVSFgxYWx3MkhLb0VqLTZMc05NOU1DY09wemRJbmtNOWtvbTJLT2ZtN2hNSHhPYkhscXVraGhDVlgzekNoMlhnV0ZaSlllamlULWVqdktHR3NQd1E0S2tQcWd0cG1QNzJWYmtyOGNYTFl5emRzY1JsSGNoLS1xdmkw0gHAAUFVX3lxTE9XOU9RbjctMUdaUWxIY29VM0FhNnVTNDctVjRMSnJLZzF5U20xVXpBdzZsWlBLejRBRF9yamNqaHh2anVpRzV0VGFpMVA1VUlrLWVvOFk0N1pHZjV6S0lHRE1kNlVoRjJyOEc5VnhRZDJnUUFZS2Fpbi1yYV93aTVPMzFtRHhZMkRRc1lvblZua1oxQnZIQUYyckpla2FFSmtuVGhMZnlyTDhSTTZPTC0tT25QV3lITWl0WktIXzd6SQ?oc=5",
+    "fonte": "O Cafezinho",
+    "data": "2026-12-21T10:50:00.000Z"
+   },
+   {
+    "titulo": "Israel: Novo governo, nova perspectiva para a resolução do conflito com o Irã.",
+    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNR3lKcHREa3RPbGFUU0lNbmRGVWRXOVdaVjdETmt1UDBRclU1cEtsUnRROFk2S2lMTG83ZWlpUXNoaW1SMkg2M1pFVjdpRDhTc2FPS01kbHdIN0xIZ3VSbXc4Y2hnM3dPTl9UVzlfbEVTai1yTWF3a0xXUkNXdTVzX18xdVBRVWNRS1RMQ01xcXQ?oc=5",
+    "fonte": "Vietnam.vn",
+    "data": "2026-12-21T08:28:40.000Z"
+   },
    {
     "titulo": "Explosão de carro perto de Teerã; \"especialista sênior\" iraniano é suspeito de ter morrido.",
     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQXzZnWVRHTGNickR2bjhLUWh2cmhveHJMNUJWaUM3QzBrbDNlajVhTC15QWotbnExcVViNXVDS2Y1cHlmTHR3ZFVTNjk0V3VjV21JUm5heXpxWFMwUzZKbkl0amFOS1U5WE0wQlVMVnVjQUpoc0c4Z2VKVVo5dTFiR25XUUhjXzJtRWc?oc=5",
@@ -508,27 +508,33 @@
     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPWVZfUUFzSzluY0FtOEkwOFh3WlV6QlRHcTYxa1VLVlI4dkxDY3lndjlCeHJhTjBzZVJ2Rjd6bjJ6QklVMjdsNzZOdE1PRFBOZm1sWWktQm1wQi1zQzdERWN2U2pXbUhzSi0ydi12TG9pMWlOT2dxeWdLajFLcWh3VVpTN1FhS2VJVU5lQ1R5UWktYWU2aTFYQXRFWHR2cjJJdVF6c2JScXQ5VTVnQ0R4aHBfdnRsdWxYMmd3?oc=5",
     "fonte": "Terra Brasil Notícias",
     "data": "2026-12-20T18:24:36.000Z"
-   },
-   {
-    "titulo": "Explosão em veículo mata 'especialista' ligado ao setor nuclear do Irã; incidente é tratado como 'assassinato seletivo'",
-    "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOU29iV2ZQMXhkQ1dQaDdvZXMxOHJUY2hDemJjbG9YMWlHTl9oUHFydy03WGJTWWY1a0RUT0ZsanR6WXZMZXdGa1FEUWZLRnJUYmZXZlNiV09GREJNQ0s5NE1HcW5fUWVXbUxSM2JIeldtNEtZQ193WkNQS2J3bGdpYWxOYnc4NFVteGhKdWhZNlQ1eDl6OVA5b3RxQmNKSUwxQTNOTWhLWWgtS1oza2NlX28zS0VDS0R6WXhrM0lLcTlXOWYzVVdHU0JDcXZwZ3BQSDlmMVZaSno2VmdBTFhxUU54TlcwbmtQVmdLSzlZZzQ5VTV2WmdmNkhwWVhhQlnSAY4CQVVfeXFMTTFPTkl2UU9UeWhCQklmRHQwVzh6X3c3SjB5SF96azJCdERtVTdubWVEWnVRYTU0VkxGelpRbmM5NklRSkdiMEMyQlg4b0V0bTU3NnQ0aEx2NWFUWUthRWNubk1iTlR5X3NwMzNtVDdhZEJaeTR1VmhKWjFBZjJ3UTNsTVh2RW1FNFhTUDkxREFiUzBpaGRKelVHLTV5dm85b0lpd0VKMmF6X2xOUHZGU0FBT0FIMmpZOHpoYmtNU1RwQU5hNXJJZEJ5eC1aZzl0ZUpGN0JiSGN2T0hWc2ZCVTFYQUJFa2l1Yml3ZUZPUVAydVZXT29YV0VLSGJrbi1XbnBBRlVySjBFaGY1aUZ3?oc=5",
-    "fonte": "O GLOBO",
-    "data": "2026-12-20T18:02:09.000Z"
-   },
-   {
-    "titulo": "Explosão mata especialista em tecnologia nuclear no Irã",
-    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOQ2NQakRNOUFnNHBPNHVXNmYzU3JyRXc0QnFNempvVUI3RmdjTkJndXh4UVB3SGotcmlNeEYwQWlHMDlRQWp6N090UGFWb2hLTXJ4NUc3ZTBtZGZLVmRNalJyd0FTU1R5UE1wSnc5LW9oX3JyY0Q2YmVLQ1NQTFV6enVEeHFmMm10QS1nLUtPUkVEOVlBbkRsMENEVDVKQ3BqYnN6T05HdFNlQmRXLTVSZWtxY184Nks3UHVJSlVialZ1TmJ5UUdzbWl0VHQ5aTg2VUxZWGpTbw?oc=5",
-    "fonte": "UOL Notícias",
-    "data": "2026-12-20T15:34:25.000Z"
-   },
-   {
-    "titulo": "Novo premiê de Israel diz a Trump que apoiaria ataques ao Irã, segundo Axios",
-    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOemE2dEV6amdTMk1uQjFOcUp1LXRiT3Q3LXVudHdJbW5wMlFpTTFYNnZGOFJiZFNaRnRsSUpUMU1EMzROWkxWcHNVcTFSZ01NVkF2TEtMWG1hWEk5THMyOURiQVJ2ek9Da0N1OWw4MHFjc21IdGpxeHFJQzJWcG53OGtxWVBQeWk1LTVPUmp3ckFWOXV2T1RkR1plbUdBUnVDeXI0d0pnLVNMM2RzQjNUVlg1Sl9oOFRBdWfSAboBQVVfeXFMTnphNnRFempnUzJNbkIxTnFKdS10Yk90Ny11bnR3SW1ucDJRaU0xWDZ2RjhSYmRTWkZ0bElKVDFNRDM0TlpMVnBzVXExUmdNTVZBdkxLTFhtYVhJOUxzMjlEYkFSdnpPQ2tDdTlsODBxY3NtSHRqcXhxSUMyVnBudzhrcVlQUHlpNS01T1Jqd3JBVjl1dk9UZEdaZW1HQVJ1Q3lyNHdKZy1TTDNkc0IzVFZYNUpfaDhUQXVn?oc=5",
-    "fonte": "O Cafezinho",
-    "data": "2026-12-20T13:25:00.000Z"
    }
   ],
   "libano-hezbollah": [
+   {
+    "titulo": "Macron efectua visita num Líbano sob alta tensão com Hezbollah",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNN1AwSXJiM3FxM0lFTHRPVmpQLWc5dEg4R1RkTWxobXRNb01VY2FKU040Nld3MzBxTURqTTZNdnI2cl9ieU56VF9tX01JRUxZVlk5eURyWW8xb1RDMG5nVjVQWmpvZ3dxZDZ1MzBhdXU2bDhLbXk3MGY4emYtalhFcWRXeGpIaGJLdDZvZzctMExIZlNyX1BaS3RoSEt3OWpEV0pxTlExNENIXy1ZY1E?oc=5",
+    "fonte": "RFI",
+    "data": "2026-12-21T15:22:57.000Z"
+   },
+   {
+    "titulo": "Macron comemora 49 anos com militares franceses no Líbano em meio a tensões com Hezbollah",
+    "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxObWtoYVF5VllTNmtpeExoQ3VlVGFsWTdsWXcwOF95S0puZXh3WVZFVGxLenl6VlBkYUJkS3VXdUdjQ21YSzVUR0c3QVk5Q2t0R2lzZ0oxd2lUeE8tT0x6TEcyaU56OFJOWjdHeHMyN3JsUWxNTW5iQ1BudjY1MUpFSWZpQkNqSXprOVptT2N0VjNtRFNQM0hJbVY0eUthY1Y3ZVZ5TVc4Z3JUYm5la0FVS3J6S0tIeVFXTkEwdGw3dEhqT2ZKU3F1MEk3a0pPbkswSTJ3T09TSTdrTjY3OWtROWFlR3YyMnBy?oc=5",
+    "fonte": "UOL Notícias",
+    "data": "2026-12-21T14:43:44.000Z"
+   },
+   {
+    "titulo": "Hezbollah promete protestos ‘sem limites’ em ato que termina com um morto em Beirute",
+    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNeDBzbDE4MDNQbEVxdVBJVm1zdnBZUmd4bWpHTDkyRnZPSG1MOVd6Z1FHNlZ4LU91bTIycl9ZQTdWNUpEamxnNE1yOW5tRmpycjJHQnZaZFpUWVFJQkt1RGh3T2pkdTZrS09US2JRbGo5UFRzdUFKVENaSG1GSW5BdlQ1czk2dERjd2FPY0lNUkoxVzFwX0pDRFgtSGRZbWZTVUpoaFZhcFFDeW0td1RTQk9zc2ZhclpwVFJ5Y2dDbjRISHpn?oc=5",
+    "fonte": "Brasil de Fato",
+    "data": "2026-12-21T14:17:00.000Z"
+   },
+   {
+    "titulo": "Protestos “sem limites” no Líbano: Estado é incapaz de conter Israel, diz o Hezbollah",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPWjROQy0zN0NfV01IM1kxQy1vcmlSMFJjeFVxRlQzN0g2WWd3YW1haVBwTGEtYTEwTGtzdmRRWG1GMU1mRHB1RWFHNzlVNVFVUzFMY3Uwck1Zd29wZlVhbFBNLTV4MUpoZWcwN0hfT1dwc0ZlSzU2VGczSjRCNVd4SkpYNXJQZEp2dVRfU3AwaGVHZXFsYlBlN01aaUVOTkRlRVoxVmExMFVOeFlOV3FfVl9jam9ITjNYRFlJ?oc=5",
+    "fonte": "Público",
+    "data": "2026-12-21T14:00:09.000Z"
+   },
    {
     "titulo": "Pelo menos duas pessoas morreram e várias outras ficaram feridas por disparos de autoria desconhecida em Beirute, capital do Líbano, pouco depois de começar a dispersão de uma manifestação do Hezbollah que reuniu dezenas de milhares neste domin",
     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9TZ0Y2QlpOSm9odzJBbWRob0xDWEJseHl0cGt3ejI5dWt0bnNoQ3RLM3I1dUlEaE5DU041YVB4RFNFTVNGMjhkWkJBdms5LTZBOERtSWdB?oc=5",
@@ -548,34 +554,10 @@
     "data": "2026-12-20T20:42:05.000Z"
    },
    {
-    "titulo": "Líbano: líder do Hezbollah promete protestos “sem limites” em Beirute",
-    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQMnhlTkFxUnZmS3JKNktaZDQ4cTExcGJOeFpGamdRNjVsOWRWZ2c4bWVFcDRRb0VXUVktcHFrTDgxUGU2UzFWcUV2bzB0Y0dNbU1yOG5yWGlFSVJybzEwTy1WSWpNSUF3WGttUHJCTGZoTm9SQWFHemFyelZkZzJ5a05yeXd3YnZGTUpVdWRHVnRNQTg1ejh0OXJHYTcwSHh5eVIw?oc=5",
-    "fonte": "Euronews",
-    "data": "2026-12-20T19:39:11.000Z"
-   },
-   {
-    "titulo": "Em desafio ao governo, Hezbollah leva quase 200 mil às ruas no Líbano; atirador mata duas pessoas em Beirute",
-    "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxObVJxSDMzT2ttNVBYR0VUNlNBYnRQSm9jeDg3WTRkQnlfV0pudk5xcDBuWl9SNkFLVmw2RGpOdk1wMVdKWmthVngwQ3h4ejJBaXNOaXkzZUQtWVJYVkc1RTlrN25rdUtlUXI2djAwbUxOVWducDM2d0YyVy1rRFN0TDgzaERxdV8wZnk5ZXpPVlluVzRldUY4MXM2WjVVN2hGc25aUmZURHZsMGpPREtTNmY4dXM3OFV6V2FzWlVqUmxkd3QtdUM2aUxhckMwbEhEQll3ZF84Z1pXMHRfMmUtdzBpampmYXYtOEhRekxNTHAyTTdU0gGDAkFVX3lxTE5uSGt5YTlnMmpLZ1dwNUlsMU9kbEFHTngwX0pXajU3dF9McVgzMXR5MVVLdVBQcnlvUjRLVGNJUWtmRUxRcXpIcHZ5N3c1QXR6YTRSTEhxZGhDVC1mUERiNlF2QlpBa290UE01TEw5Ty13ajJnWFE0eUVXTTdLREF4TWROZXdwQkhSWTk1NHlSQVZhVFg5dkNoRlBCODVTb2xhTU96Y2FSSWxDTjl0MGl1T2Jva2lhV3lLZDZBSVpLaFo4b2JZS3pkeHVBdmFkenk4ZTlSdTRpTkM0a2JwRDdKb3Zkc0hpZTdZZlNsVjBCRmhHcXR6R09BdDJILWpiZ3dqckk?oc=5",
-    "fonte": "O GLOBO",
-    "data": "2026-12-20T19:23:15.000Z"
-   },
-   {
-    "titulo": "Ato do Hezbollah reúne 200 mil apoiadores em Beirute e termina com 2 mortos",
-    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZzFnX21FdlV4dW56cWhfM2RmcUp3UXc1YXAwLTlXck5pTVFKOXc3Y2RZVHFqX0dzSmQ1ZkxOSFNIZml6RzNTWEhqZkhldkRlSS15Ykt0c1pMZ0ppTURkdHJMZ19SbkMwaTBEY3lBcTNQaTI1QzB2S1ByZjAxUmVuSDFSeHpfUEo2ZkgwTDdwLTBldVRaRVNCUnFnSWJtWHM2NzlRZFJGWUk1RXpX?oc=5",
-    "fonte": "Metrópoles",
-    "data": "2026-12-20T19:16:00.000Z"
-   },
-   {
-    "titulo": "Hezbollah intensifica pressão contra governo em protesto no Líbano",
-    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPbElESVUyS3ZOQnhPZGRvZE1GRHhtYlk2YnZnR1Y3U2FQNDlvdS0xMnlDMmFLUEhJa1puQ2tvRE5Tc2xrNldwdnZQUjlfUlpfVjJ5UEs1LWhpUXVzMFA3ZG8zVC02V1RmY3pjNzR4WlpjSGgyNkNBbFVRSTJzQlY4aXlMNXZrNzExMTlUQjh0N0NFRldhbUpMMGFwSkEweHl3V3N4NVhhZXpTUmpBd3dRTnlhc0l5LWRtQ1hpa215bDFLcEc10gHKAUFVX3lxTE9oZEtiUkhMbHNRS1NkNzlfLVVlYXdwQmsyRzNUTkJfR2dHRUtrcU9LeW82dkRfOXE2X3BnOTlhNjR2OVItNElLb3FjQWswaVJfNDBpUjlZMkgzWmhLUWs0d3B6MzZXSkFib1d1RWxqZXByeV9nMEFzMnVwUTBhSXJHcnNDY0xxMUo3bXRuc1FyVExiSGJXTWhwUWE5cl9RdTh6X25wb25Ob0RLa1pGN0Fxa2t2QjlCUHRQRlc4NXN6RkFBdGpoX3BNOUE?oc=5",
-    "fonte": "O Dia",
-    "data": "2026-12-20T18:08:19.000Z"
-   },
-   {
-    "titulo": "Milhares vão às ruas em Beirute em ato pró-Hezbollah; ao menos 2 morrem",
-    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQMUJFQVY0OFNJeVlOUHhJWG5VR1hNUmpLNTNEbDhDeVFSVXhZU29ncUpNdUpDRnY0dEtqaFRmcG1zX0kycEZ5bHJtYnpUazlZQjZReU52UUtYemxPVjJfemVvNTdyNVBiSEE2c0RFelluN29KdFRUejJpaTJoZDdDclE4emRFZThyMXBHRlJIVEdJN0dGQ1FuRGZqOUJ3RFdOZ0tVbXFLYnRGYWx5cVIxLTBEOFlQS0kzdEpJcQ?oc=5",
-    "fonte": "Folha de S.Paulo",
-    "data": "2026-12-20T17:46:00.000Z"
+    "titulo": "Protesto do Hezbollah em Beirute resulta em mortes e confrontos",
+    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNakU2QWYwWTRRVG41U3pnbHEyNVRjZGczeTJPekZBSkRTNFB4QTBMdlhCQVVUU04zS0FhOFJCSHliMklEY1hHTDBhLWpHODM2a1BZODZNX0poSFU0UWdzVU9PSTBlNmZGQUhnRXdsLUJMd1ZPcFE5T2FmbVFZMU8tRklGdmUtRmtrYzdhUzhLMi02SjJpZzQ1b3c2S1llYXdFVTNPcXVmcHVkY1NXdlRpR3gtVTZkMXFBY2FSZElpaTdMdw?oc=5",
+    "fonte": "Tribuna do Agreste",
+    "data": "2026-12-20T20:27:00.000Z"
    }
   ],
   "paquistao": [
@@ -594,12 +576,6 @@
     "data": "2026-12-21T02:35:01.000Z"
    },
    {
-    "titulo": "Fotogalerias",
-    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4tQ2U2LTVMTjZJaEpCMlZtMnh1dTZ6eXhwemV3X2g0ZFE4MmdjbExXSXl0Z2d0NGI3Njg2WEhfLUk5bWJtOE13cWtxd1RVeUtjaVU2REFmTFBaUmplX1c5M0NVaWI?oc=5",
-    "fonte": "Lusa",
-    "data": "2026-12-20T22:14:06.000Z"
-   },
-   {
     "titulo": "Índia e Paquistão convocam diplomatas por incidente com tiros na fronteira",
     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPMGRWZ2tKYVVqQS1ZZWlRM3pWeDhod09tNXhYQlJVcVpEOEpsMzU2TzB6cnNNMXVCOTRfREFWdTdra2hBZE05QUJYTUdPcVY0Y2hWYTFKX3ZzTTlXVHNyRE9RYmRUdUIzMjctWGZ5OFlkeU01V3RTcGx3RFdVbS1yeklsbS1HdWsya29vWGk2YzRnRi1oSlA3V0p2TXBkMVEzRExpVVJNMi1kTDAzeDVubkVzRXNTUFhvSGtXdkZZdzhNNk1XazZ4SWZuWGRJdnpVaVlqOFRfbVhYdw?oc=5",
     "fonte": "UOL Notícias",
@@ -613,6 +589,24 @@
    }
   ],
   "mocambique": [
+   {
+    "titulo": "Terroristas voltam a atacar distrito de Nipepe no Niassa",
+    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNc2VtRE9nM1p5WDU4NFR3d2ZraUFLYlhKTlYtWFJCd2JEdWp1bzd1SkNldWZjYnV5Y0JxcEVvLTdncnVjWFVYRkNIbDJpM0hXN2RoTUVZMjdmMklJQ3lEMDJTUTExRFhwTXFjNU1zSnlFeDM1VG5mWHJkZzZFQ1YxSXU3RQ?oc=5",
+    "fonte": "MZNews",
+    "data": "2026-12-21T13:02:36.000Z"
+   },
+   {
+    "titulo": "Terroristas atacam igreja e residências em Muipite, Niassa",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNa3FGSElxelJzLXlBcl9qZ3g5TlVuNGtKcWhJYUJ0OTB4QnZvT3c0Vm1LNjczMmhmRnhkOXJmUk10RkhOZWZTaVlZcXBHbHdxMEtYaGxaTno4QkRHcVFvR2lnaVEtVHhQY2k2TkROcVpzYjl4Sy04eGFGYjhncTBwZDZiVUUxaFFERWZMUXNHb1lPQjhpWjJIRGgxZ1lBQQ?oc=5",
+    "fonte": "MMO Notícias",
+    "data": "2026-12-21T12:20:53.000Z"
+   },
+   {
+    "titulo": "Terrorismo: insurgentes matam e raptam em Meluco e Macomia",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQeUk5MnJlcS12RDlpVEFaQWNSeWY2bk9LTnNoRVZ4angtZTljWkdGUkRaNEY5alNzMHYyd2dMem9feUNMdFJlWmJYaUlGc05seGNBdjhMajMxMDFfTi12ektxdDMxQWxvTEYxS25yUUhYdm5fM2dQeFI3UXB3ZW9hZXVfRmhobkpBNDlyeHIzdkVXTXlkQlNDQQ?oc=5",
+    "fonte": "Carta de Moçambique",
+    "data": "2026-12-21T09:03:22.000Z"
+   },
    {
     "titulo": "Cabo Delgado: Dois mortos em confrontos entre FDS e extremistas",
     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxON09hZ2NvcThqbEl1RnBpT3J0dUxva1hfNmhvSnVILXZlOExzUHRyX0FjSERQckJfN1dFOThnSnA3ZlVlU1ExUGgybmlZZnNXWXpkY29VLUlmYU1SWWFDb0VhWUxBZldvakhJTzNJQ0xTZHEtTGl3UDBTb0REUjNTRTNzN2t1R2NxM1BBaWpLRlJTNjJjYldZbkFxd19zdGV2?oc=5",
@@ -642,24 +636,6 @@
     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE11aUtUVzQtTklXeXBDNzMxdDJCOEQ0akJtX213YXVoLVJTeFN5elVCQ2lVX2t3RndKNVZCX0Z5OEdQcUdrR2dYWTE3UGRxU3dzR2NJRHBlQWVQd08zT05oYXUwMTJaM1BEak1tc0VzQnRsRmNaaFE?oc=5",
     "fonte": "Africa Monitor",
     "data": "2026-12-15T19:18:13.000Z"
-   },
-   {
-    "titulo": "Bispos condenam massacres no norte de Moçambique e exigem fim da violência",
-    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxORnhOQjN5Q0c4cFlmaWctSlM2bmtmbTdhQkhhRWNGczY2bVVQZVpHM3JNaEx6R2ljWEt0OG00V2l3dHpIcjR5MDZJdUNHVW5oYThaZ2dDclB2Tl9zdFphajdPYVh1b3VSZHg5RUloSjlnOE9ZWERqOWVRcFJRdHRrNDdISVVSY24zSkFsLXA5dnlOaWdjMkZ0eTQyV1NfeEtHZXJRWUxMVVdEa00?oc=5",
-    "fonte": "Consolata América",
-    "data": "2026-12-15T09:31:03.000Z"
-   },
-   {
-    "titulo": "Terrorismo: tropas que massacraram Namparamas integram pelotões treinados pela UE",
-    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOMHlDVXFzN2M0eUNFYmNDZXYtclJkbGh0TGQzaHhEemZYWURHR29MbFFnbkliejRfVFZMY1g2RXRMNUs1elZSei1sanF4TmNCYjJ0Z1dQTXY3M3Iyd2pwQzZUaXEzVmRlR0tIVjVSUVVrSDRuNjJEeUpRY2JPUm1Sa0xSOENEbWtpX3RXc25kbEhDMlBURkFEeU5od1E2Z1ZwbXF1QjVBa1FqeVZDN19lYTA5SzRlNkpH?oc=5",
-    "fonte": "Carta de Moçambique",
-    "data": "2026-12-15T06:50:53.000Z"
-   },
-   {
-    "titulo": "Cabo Delgado: OAM Exige Investigação Independente à Morte de Pelo Menos 25 'Naparamas'",
-    "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNUUVuYlV2Z1pQaW4wTzloS0t2QjRGS1QtTFJ3b2NOcUswQ2hwZ285djZ5cTFGVFdLMXlidXF1aE1xRkNpNzNxY3pOakZ5dEdlSkNDTW5hdFFDekRIa0J4VWFvOXBUUnFNZHB6cWItTjFQaXFKYmM3NElRSDVrd2NXNmpKTUsxWk4yRGxjX3BnQXFqUUxXcHl1WURJeG81TXViU0didnJGNk15akxPNFZMWThMWms3bFJtOHh0UmM0UENtZzZjQ19ob2N5aHpNVzlna3c5cWE0WE9MeDI0OTVJNA?oc=5",
-    "fonte": "Diario Economico",
-    "data": "2026-12-14T10:38:16.000Z"
    }
   ],
   "camaroes": [
@@ -675,57 +651,57 @@
     "titulo": "EUA anunciam 79,3 milhões de euros para apoiar resposta humanitária no Sudão do Sul",
     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNYXZBSmt4eHg0MVpFeW44ZWxXREw0NkRPY1Z2NF9uLUdLeHR1WlVjZTJHb0E2RUZVUGMzMFl1eE9hdUtkbk1ZNTVWdFhVV1lVa2h1Vkh0d0hadng3VG1pYzJmQ3V1MWdadFFtMWtsZS1SeUFVbDFsd3lua05QV1Z5YWREWVBsYnA3c1dhZVdjaWhaUWtpaXpXSjhocTRiSWxyc2ZLNDRRbEs4WEcxd293N0paaFNtMWxZSm5Ja2VSNWRrbjVi?oc=5",
     "fonte": "RTP",
-    "data": "2026-12-18T09:27:36.000Z"
+    "data": "2026-12-19T15:34:16.000Z"
    }
   ],
   "eua-venezuela": [
    {
-    "titulo": "Venezuela bombardeia acampamento do ELN em Apure e deixa ao menos 19 mortos",
-    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQk0xa08xSmd1VmIwYmVHZkNmWDlHTl82UkNYZlNQZ1JHc1l3azdqOVRXUGlwOXgtWDlVWThZdkUwSUxkb3JTZTZURjMwblBfZm9hOVY5M0ZiYmY2ZnktX29DeU1yZVctZ0hiR2E5VEI4QWYyZXNvOE5TMG9SN2NkS1d5NzQ1N2tFOURLeTZVMElSVjljbG1TbGp1RkNjNE0yYjkwZG5MOW5qQQ?oc=5",
-    "fonte": "sentidohorario.com.br",
-    "data": "2026-12-21T03:00:54.000Z"
+    "titulo": "Faleiro assume Itamaraty com desafios de tensão com EUA e crise no Mercosul",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcERNbTRMM05faHhRVzdaQkZDX0N2WEJCY3NkQ2ZIaGpKNmUzLVBCb2NiX3pzV1gtMXB6cVJGY1NpNDFIN0R1Q09UMUdkRzBBVkpRN0FFLTFXaGM2OWJHOTM4OUx5Ym5SamVIdTZtWkxndXZNaFJkbkJrWlBXT2lBeDc3dU1rNHQ5MksyWFU4YTJzMEtfMDFhdUtuc0hTSDJpUXRtOTVZNFdYU0tEUUg1TjJYRXnSAboBQVVfeXFMTUFFX1pXcUc4d3ZsUVRIa1hRb3RMM2k3UGxZbEt6a2Rtcnl0QjAzVHRmeF9KemVweFBQaEFmZXhtaXVRb1ZpUDJoc0x2czh6NzVZNTBLUlB0TXYtVWFxdjNjRU1mZHdFNEMxVXg1Nzc4T2U2ZTVINnNJOHEtS1dLWElYZ2FXN0xzc1g0TnhuWEtyaGx6c0FRekxiVVQtaXJsYXRPQUY0ZGF2WUp6Qk5TUFNIY0w4WV9YbGR3?oc=5",
+    "fonte": "InfoMoney",
+    "data": "2026-12-21T15:26:41.000Z"
    },
    {
-    "titulo": "Trump quer 'ressuscitar' a Doutrina Monroe na América Latina, diz especialista",
-    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOTFJJNkk4LXAxTnlUQXFManBaVktpdkdsQUs5LWduR1UtTmpSY2NWVF92QS13dzRUWGdoalFLZHBCU0pJQWlGTUFmazJtblZ4RzZNR1RpbFNCdVJrZE1hWnZaQWJ0UGdvZ1YxM0o5OWFjLTJHN215SVlJWDYwRjd6ZGhpYmY1WXVfRlNlU1pjd09ja3h0RHJlRHhrX0dweXZGaUZTZHpsOFhPbmNfOHFHekg3S21kQQ?oc=5",
-    "fonte": "bra1.com.br",
-    "data": "2026-12-20T18:20:47.000Z"
+    "titulo": "Trump amplia pressão sobre Cuba, e temor de uma nova ‘Operação Maduro’ ronda a ilha. Em Havana, a população convive com apagões e fome, enquanto o embargo dos EUA vira instrumento de dependência. ⁣ ⁣ Confira a reportagem completa no site es",
+    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5tOTFWaG5pVmxPcG9WWFJsSVBsdzI2MW8tdHowUlhlTEZVNDRTZmhBd3B6eEZYNE1qQmRtNWVwck1MWV90SjlReHB2TjZSVUVKZFE4UE13?oc=5",
+    "fonte": "Instagram",
+    "data": "2026-12-21T15:01:31.000Z"
    },
    {
-    "titulo": "Trump revive Doutrina Monroe; Brasil fica de fora de aliança",
-    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNWW4yNUpDb2tFY29oSm5TYWFZNTdyVkRBQXJCd2ZCeEtVR1U4aHR6Z1VRZWNjQlROc25kOHlzUUVEdkZjUmhnZ3M4TXotOVlLZXQtWFQ2dVNqaEtlQzdHSHl0bDJjVkdEU0RkV2U1bmp1d2RJWVdjekJkdGN5T29PM0NHR0lNbXN3cVNvZEJMd2x6dE5wY0RSbW50YnppekxOcURVS1loQ19TZkU1dGd2NUkzMnByZw?oc=5",
-    "fonte": "TV Sim Brasil",
-    "data": "2026-12-20T17:44:29.000Z"
+    "titulo": "Audo Faleiro assume o Itamaraty em meio a tensões com os EUA e crise no Mercosul",
+    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQN3JvWHV4X3V4cURYb3VRTGl4ejJEeXhBZUpFaHJOOG56cDFxdlJvWTJhY1k3ZWFTakgtb0pYdnoxdXFVWjVmYWpRbkZTVWdjLTloLThTU1d4Q2tiQjVZNTZhTWNIU3ZtZzNkOFprNEhqMlFhRzh2SjlObnNmVTR2UWJXSWNSYWMtcGNUNlhmWWZ2UTFyN1JHc2V5WXZXdV81VHZXT3gwOTJnV3dSQ0M2VktDWHI3dkpEWTVybXliQUlaUWRveWxhMHNZNHE1bTJhZXBEUkFtUQ?oc=5",
+    "fonte": "Tribuna do Sertão",
+    "data": "2026-12-21T14:19:00.000Z"
    },
    {
-    "titulo": "Intervenções militares dos EUA na América Latina voltam ao debate em meio a tensões com Cuba",
-    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQN0tZZmg1WDBTZkhLc2w1akNsY2htOFU4b3lGSkxCLUFYWHpObWc1cTk4NVcyYlBGcU1hMU9PNjB6Z3Zxb29hU2I0LTRVV1htcDVyeV9yUEtvZmFIamNneDJWOVlBTjJ3ZmVMT1l4ZkI2ZGptaVBRUE45SGJhNlRsOF9Ydy0yYjJqOFBGcnRCcU9SN3pnWjR6RTdmSU81Q3lxUjE3STJJSHF2TGVMZktuZTh2c19xQzVrZ0hWalZ1aEtRQQ?oc=5",
-    "fonte": "Vero Notícias",
-    "data": "2026-12-20T17:30:00.000Z"
+    "titulo": "Como a queda de Maduro elevou a pressão dos EUA sobre Cuba",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPV1hsdnFlbEh3UDBuM3l0N2RsaUE5LXQxSWlrVlZERklJck94YnBaNjE4d1VCNWF0NXFYZnB6b2RjWjBqclNYQ1dqcndlR2N1THR6SzRhQ1ZNdjR4YWtwSnBobmFaVC1fZER5djdTMmVNQ2JDdlE1MFRKcGZ1ZHpGUEZLUVhTZWd3M0FMSkItTTc1QW1xdkZPaDhWNkNBSUN5enFQaUtDaU42Zw?oc=5",
+    "fonte": "R7",
+    "data": "2026-12-21T12:49:12.000Z"
    },
    {
-    "titulo": "Familiares de presos indultados desmontam acampamento junto à embaixada dos EUA",
-    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRWFPQy1wWnl3TWk5OEM2Q0V4QVM1V251RXA5NGoySkVLQzFhb1V4Tlc0YTlPeEE0ZXZiYzU0eFN3clF5a1c1ZlJhVGtxM0J5Sk1qRU51X0owUTctOGlraC1PQXJ4UmxXNWd5aUhKRUNXZlFlMzZ2QWNTRmFNaDJ1b2k1MHhGUnQ4bjF2bnBiRkZTNWQ0QjFnazRkcHdrVlBMMy1GOVpHZF9rWGdLTmV3S1EteGU3YjkweDdvY3dHdVM?oc=5",
-    "fonte": "dnoticias.pt",
-    "data": "2026-12-20T16:11:00.000Z"
+    "titulo": "Produtoras de petróleo na Venezuela terão enorme desafio para recuperar infraestrutura em 2027",
+    "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPZHV4YkZmQnI0aldvS0RadW94YXBiQ3dLWWRlSmJqU2NwR1FNVHExM2RPZy1ueWZkZWRkTjJuc0x3R1dNTmVzaGFJemowWndnazduQ2RHd1ZDV0RfOGlCeGFyT1lCU2NRdmVvT2RwTVB6akJYaXE4RjZrTkRuTzZJTmtuMXpRVEhVVDJUM2EyMkdiY21sX1hSTVdDemU2aTU2R3BLYjVXdWwwRUY3VTRrM0pZSEp1cF9zSmZZdDg3dzVjT3U0a3dENzlEUnpoM3JrV19UUFRPenVZWUt6U05IYlZRNDdUM3hOWDdrdkZHQUI2ZUFyOUtsVi1MNEVPbHZaa0s5dDhlQWNrb0Rx?oc=5",
+    "fonte": "Terra",
+    "data": "2026-12-21T12:15:00.000Z"
    },
    {
-    "titulo": "Panamá, Granada e Venezuela: como foram as últimas intervenções militares dos EUA na América Latina",
-    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPQ2Iza2VrNU9xMmdmZ2gyYnROUUhrRDN0b3hYUzF4NFNfQWFrS1MxNHRVaDg0ZS13WDhxeUhMdnBsdl94ZU9XdUVKcWRQcUpwelFJbVIyXzB2RjJLNy01TmxrVGFmVHBZY3NScmFlMW9hQ3ptaXlWcG1ZRExNdzRTbjNzSWJ6MEVtMW9YVnNHRnVhNGRPVV9jNzlNTGNHdzdmV0VmQm5LU01NeGVzVHplT1l4WW5yYW5Hb3VKcUNIZWtrY2swR1BvbGtRVVd4aF8zaHJKYjlvVHQ?oc=5",
+    "titulo": "Ficheiros Epstein e derrota de Trump no Congresso: \"Quem não deve, não teme\"",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOXzBfTm0yaEZrNWQ5UTVBZW9HUUpyYmdkaUx6WnotcTNRZFZUY0lqR1F1S3FQVUhEMjNWZ2dpeHRzR2VIbHdhOEtybTlkWktFenN1X2p6NVZ6NFNGNWlwVDA1LVplVGFrSTJHTlRGd0dBUVZoRjh2VW13QnVrMTlfVklTbFNISTMwRENMaHZtRC1Ma3FDU2hIM3VLa19yUnBqWXdDVGtRUlB5M3l0V3Uw?oc=5",
+    "fonte": "Now Canal",
+    "data": "2026-12-21T11:03:00.000Z"
+   },
+   {
+    "titulo": "Risco militar por parte dos EUA: \"Cuba é um país mais complexo, não é propriamente a Venezuela\"",
+    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQaFhwMGxsTExzU2xMOXVTV2FfdlRQRFBoZHZ2Z1pkY1E5Tk1OMjZtN2NTbi1HVFREWjQxbHltNlFEYkpwN0R3YWNQUXFnTy1FbGRhMHU4ZGFOU25sd2lMZkJ4SmJSY0RWbEFTWE9YWk5wcHBFcU5ndDROXzJUUXVNY0lOeHVqVmF5UFhhVGhaWHU4aE4wVURQYVhTSXQzUkRSZ1ZlRl9Kcm9MVERYUnVfY0tTOXVvTkszTnA3UVlDX3phanF5bXRHdQ?oc=5",
+    "fonte": "Now Canal",
+    "data": "2026-12-21T10:57:00.000Z"
+   },
+   {
+    "titulo": "De Caracas a Havana: como Trump aumentou a pressão sobre Cuba desde a captura de Maduro",
+    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPY3RXd0RWS2hld3N0bEdxVE1mWHZLUE94TE8xMU4zZ0RLMTFoLUdPY09HNmJEQVdya21ZRnJrVjd5NkZUcVpNT3MxaE9aaTdEUDFQSDJzMV9wMVFYV2g5QVFvOFJFblNlVjhNVmp2NDE3bnNpUjlhbnhiS01DYXFtUlNrbVNMV1hRQjVXUzd6a2J1WFMycFUxeTZqaGRGbGJDcFlMZmtZeThSRTZKWGd3NlNDd3owMGViNG1OTl9zd3NDNmt2OGNadVRR?oc=5",
     "fonte": "CNN Brasil",
-    "data": "2026-12-20T15:03:51.000Z"
-   },
-   {
-    "titulo": "Pressão de Trump sobre Cuba tem diferenças em relação à estratégia usada na Venezuela",
-    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOYnlVdFBCSFF1WV9UZWJ4c3VPcU55NzUzX0c4Y2VNV2tKZ0xKQXE1SkhRRkJaVndiYi1OYmpwNGlZRC1LampuQ1hUaGNhc1VndnY4VTYxbHEtRVVfYW9WRzg2SHdEMG13MHM2VVU3UFktRzgwWjhYSTBJLVRaX0k0MzlTYUlrQjktTDV1LU9GcVhkakNNZU9aZ3BIZmRhdVpCTHdSLXY0SUtGRkJsSE1Ec0FQWWdfQVZ2?oc=5",
-    "fonte": "Folha de Curitiba",
-    "data": "2026-12-20T13:35:28.000Z"
-   },
-   {
-    "titulo": "Trump busca investidores para ouro em região de grupos armados na Venezuela",
-    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPNUQ5R3lka3N5VWp5Qms4MVBDQ2JXZi13X296d25CR1lGSGNhUjRvUjhWU1YxUnBWVC03VjhGNFVGcTdyMnVxdG5XRWllUHJlejA2TmktZEx5Y0o3cjZSQWJ5YkE0UnJCdGsycTJLdHdTYmdoVXY4SER6RmgybWRfeVNwcEszT0VXOWt2MFlxejVXY3JiUTJQNnFRZDRRMkJFa3J0b1ZGczl3LTN3M1F4eTZrSWVwU05QeHIzbDVPazl1VnMzY180UHZsaW0tLVdMbTJF?oc=5",
-    "fonte": "UOL Notícias",
-    "data": "2026-12-20T11:36:21.000Z"
+    "data": "2026-12-21T09:13:48.000Z"
    }
   ],
   "tailandia-camboja": [
